@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.0 - 2026-12-14
+- Character Generator: all 14 careers (incl. Prisoner and Psion), education, draft, events with clickable effects, mishaps, injuries, commissions, ageing, mustering out, medical bills, pensions, skill packages, roster saved in the browser, optional 3D dice.
+
 ## 1.1.4 - 2026-12-14
 - No page numbers in headings, nav or search results. Links point to named sections; every chapter and Quick Reference card ends with a small "Source: Core Rulebook p./pp." line.
 - Table cells centred; illustrations centred in their areas.
