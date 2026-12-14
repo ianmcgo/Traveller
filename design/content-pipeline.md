@@ -7,7 +7,7 @@ Page numbering: book1 PDF index k -> book page k-1 (cover = page 0). book2 index
 ## Steps (run from a work dir containing `jpg/`)
 1. `pdfimages -j -p <pdf> pages/b1` (and b2), convert PPM to `jpg/bX-III-PPP.jpg`.
 2. Art: `python3 tools/art.py jpg art` finds large non-text regions (downsample x8, non-background mask, opening/closing, components >4% page). `python3 tools/filt.py` drops light-blue sidebar boxes, salmon flowchart boxes, mostly-white crops, credits page.
-3. `python3 tools/pages.py` writes `site/assets/pages/pNNN.jpg` (1000px q60) and `site/assets/images/pNNN-K.jpg` (900px q70).
+3. `python3 tools/pages.py` writes `site/assets/images/pNNN-K.jpg` (900px q70). It also writes local-only page scans to site/assets/pages; never copy those into the repo.
 4. OCR: `python3 tools/split2.py <basename>` per page (xargs -P4). Finds the column gutter near page centre, marks horizontal bands where the gutter is crossed (full-width tables/art) and OCRs those full-width, everything else as left column then right column. tesseract `--psm 3 -c preserve_interword_spaces=1`. Output in `tools/ocr/*.txt` (kept in repo so rebuilds need no OCR).
 5. `python3 tools/build.py tools/ocr site /x` writes `site/book.json` (see data-format.md).
 6. `python3 tools/assemble.py site X.Y.Z` writes `site/index.html`.

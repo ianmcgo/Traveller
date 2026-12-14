@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2026-12-14
+- Removed the title splash screen; version and build time now sit in the header next to the logo.
+- Removed the Book Page Viewer, the per-page "Show book page" buttons and all full page scans (assets/pages), and purged the scans from git history.
+
 ## 1.1.0 - 2026-12-14
 - 3D dice ported from Mantic Portal: D6 with glowing pips on a starship deck-plate table under a starfield. Used by the Dice Roller (Boon/Bane dropped die dims, D66 uses a dark tens die). three.js vendored in assets/js.
 

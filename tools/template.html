@@ -10,14 +10,6 @@
 html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:16px/1.6 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 a{color:var(--or2);cursor:pointer;text-decoration:none}
 a:hover{text-decoration:underline}
-#title{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#1a2230 0,#05070a 70%);overflow:hidden}
-#title .stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff8,transparent),radial-gradient(1px 1px at 70% 80%,#fff6,transparent),radial-gradient(2px 2px at 40% 70%,#fff5,transparent),radial-gradient(1px 1px at 85% 20%,#fff9,transparent),radial-gradient(1px 1px at 10% 85%,#fff7,transparent),radial-gradient(1px 1px at 55% 15%,#fff8,transparent);background-size:300px 300px;animation:drift 120s linear infinite}
-@keyframes drift{to{background-position:300px 600px}}
-#title .box{position:relative;text-align:center;max-width:560px;padding:24px}
-#title img{width:min(320px,70vw);border-radius:6px;box-shadow:0 10px 50px #000c,0 0 0 1px #fff2}
-#title h1{font-size:44px;letter-spacing:6px;margin:18px 0 0;color:var(--or);font-weight:800;text-transform:uppercase}
-#title h2{margin:0 0 14px;font-weight:400;color:var(--bl);letter-spacing:3px;font-size:16px;text-transform:uppercase}
-#title .ver{color:var(--mu);font-size:13px;margin:10px 0 20px}
 .btn{background:var(--or);color:#fff;border:0;border-radius:4px;padding:10px 22px;font-size:15px;font-weight:600;cursor:pointer;letter-spacing:1px}
 .btn:hover{background:var(--or2)}
 .btn.sm{padding:4px 10px;font-size:12px;letter-spacing:0}
@@ -56,9 +48,6 @@ tr:nth-child(even) td{background:#ffffff06}
 table.rl td{border-width:0 0 1px 0}
 .arts{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 12px}
 .arts img{max-height:260px;max-width:100%;border-radius:4px;cursor:zoom-in;box-shadow:0 4px 14px #0008;background:#fff1}
-.scan{display:none;margin:10px 0}
-.scan.open{display:block}
-.scan img{width:100%;max-width:900px;border-radius:4px;border:1px solid var(--ln)}
 mark{background:var(--hl);color:#000;border-radius:2px}
 .flash{animation:fl 2s}
 @keyframes fl{0%{background:#f26a2133}100%{background:transparent}}
@@ -78,10 +67,6 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 #lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:60;cursor:zoom-out}
 #lb.open{display:flex}
 #lb img{max-width:95vw;max-height:95vh}
-.viewer{display:flex;flex-direction:column;align-items:center;gap:10px}
-.viewer .ctl{display:flex;gap:8px;align-items:center}
-.viewer input{width:70px;background:var(--pn2);border:1px solid var(--ln);color:var(--tx);padding:4px 6px;border-radius:3px}
-.viewer img{max-width:100%;width:900px;border:1px solid var(--ln)}
 .dice{background:var(--pn);border:1px solid var(--ln);border-radius:6px;padding:16px;max-width:620px}
 .dice label{display:inline-block;margin:4px 12px 4px 0;font-size:14px}
 .dice select,.dice input{background:var(--pn2);border:1px solid var(--ln);color:var(--tx);padding:4px 6px;border-radius:3px}
@@ -112,13 +97,6 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 </style>
 </head>
 <body>
-<div id="title"><div class="stars"></div><div class="box">
-<img src="assets/images/p000-0.jpg" alt="Traveller Core Rulebook cover">
-<h1>Traveller</h1>
-<h2>Solo Companion &middot; Rules Wiki</h2>
-<div class="ver">Version <b id="vnum"></b> &middot; Built <span id="vdate"></span></div>
-<button class="btn" id="enter">Enter the Wiki</button>
-</div></div>
 <header><button id="menu">&#9776;</button><div class="logo" id="home">Traveller<small id="hver"></small></div><input id="q" type="search" placeholder="Search the rulebook... (press /)"></header>
 <nav id="nav"></nav>
 <main id="main"></main>
@@ -134,24 +112,22 @@ const B=JSON.parse(document.getElementById('book').textContent);
 const CH=B.chapters,PG=B.pages,byP={};PG.forEach(p=>byP[p.p]=p);
 const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav');
 const fmt=new Date(BUILT).toLocaleString(undefined,{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
-$('#vnum').textContent=VERSION;$('#vdate').textContent=fmt;$('#hver').textContent='v'+VERSION;
-const enter=()=>{$('#title').style.display='none';sessionStorage.setItem('in','1')};
-$('#enter').onclick=enter;if(sessionStorage.getItem('in')||location.hash.length>1)enter();
-$('#home').onclick=()=>{$('#title').style.display='flex'};
+$('#hver').textContent='v'+VERSION+' · '+fmt;
+$('#home').onclick=()=>{location.hash='qr'};
 function chEnd(i){return i+1<CH.length?CH[i+1][0]-1:PG[PG.length-1].p}
 function buildNav(){let h='<div class="grp">Play</div><a class="it" href="#qr">Quick Reference</a><a class="it" href="#dice">Dice Roller</a><div class="grp">Rulebook</div>';
 h+='<a class="it" href="#front">Front Matter<span class="pg">1-2</span></a>';
 CH.forEach(([s,n],i)=>{h+=`<a class="it" data-c="${i}" href="#c${i}">${n}<span class="pg">${s}</span></a><div class="sub" id="sub${i}">`;
 PG.filter(p=>p.c===i).forEach(p=>p.hd.forEach(([k,t,id])=>h+=`<a href="#c${i}/${id}">${t}</a>`));h+='</div>'});
-h+='<div class="grp">Browse</div><a class="it" href="#gallery">Art Gallery</a><a class="it" href="#scan/1">Book Page Viewer</a>';
+h+='<div class="grp">Browse</div><a class="it" href="#gallery">Art Gallery</a>';
 nav.innerHTML=h}
 function pageHTML(p,terms){let h=p.h;if(terms&&terms.length)h=hl(h,terms);
 const arts=p.a.length?'<div class="arts">'+p.a.map(a=>`<img loading="lazy" src="assets/images/${a}" alt="Illustration from page ${p.p}">`).join('')+'</div>':'';
-return `<div class="page" id="pg${p.p}"><div class="pbar"><span class="n">Page ${p.p}</span><button class="btn sm gh" data-scan="${p.p}">Show book page</button><a href="#scan/${p.p}">open in viewer</a></div><div class="scan" id="sc${p.p}"></div>${arts}${h}</div>`}
+return `<div class="page" id="pg${p.p}"><div class="pbar"><span class="n">Page ${p.p}</span></div>${arts}${h}</div>`}
 function hl(h,terms){const re=new RegExp('('+terms.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');return h.replace(/>([^<]+)</g,(m,t)=>'>'+t.replace(re,'<mark>$1</mark>')+'<')}
 let curTerms=[];
 function showCh(i,anchor){const [s,n]=CH[i];const ps=PG.filter(p=>p.c===i);
-let h=`<h2 class="ch">${n}</h2><div class="note">Pages ${s}-${chEnd(i)} &middot; text read from the scanned book by OCR, so check the book page for exact tables.</div>`;
+let h=`<h2 class="ch">${n}</h2><div class="note">Pages ${s}-${chEnd(i)} &middot; text read from the scanned book by OCR, so some tables may contain errors.</div>`;
 h+=ps.map(p=>pageHTML(p,curTerms)).join('');
 h+=`<div class="chnav">${i>0?`<a href="#c${i-1}">&larr; ${CH[i-1][1]}</a>`:'<span></span>'}${i<CH.length-1?`<a href="#c${i+1}">${CH[i+1][1]} &rarr;</a>`:''}</div>`;
 main.innerHTML=h;setOn(`[data-c="${i}"]`);document.querySelectorAll('nav .sub').forEach(e=>e.classList.remove('open'));$('#sub'+i).classList.add('open');
@@ -163,9 +139,6 @@ function showQR(){main.innerHTML=$('#qr').innerHTML;setOn('[href="#qr"]');window
 function showGallery(){let h='<h2 class="ch">Art Gallery</h2><p class="note">Illustrations extracted from the Core Rulebook. Click to enlarge, or use the page link to read the rules around it.</p><div class="gal">';
 PG.forEach(p=>p.a.forEach(a=>h+=`<figure><img loading="lazy" src="assets/images/${a}" alt="Page ${p.p}"><figcaption><a data-p="${p.p}" class="pl">Page ${p.p}</a> &middot; ${p.c===null?'Front':CH[p.c][1]}</figcaption></figure>`));
 main.innerHTML=h+'</div>';setOn('[href="#gallery"]');window.scrollTo(0,0)}
-function showScan(n){n=Math.max(0,Math.min(PG[PG.length-1].p,n));const p=byP[n];
-main.innerHTML=`<h2 class="ch">Book Page Viewer</h2><div class="viewer"><div class="ctl"><button class="btn sm" id="pv">&larr; Prev</button>Page <input id="pn" type="number" value="${n}" min="0" max="${PG[PG.length-1].p}"><button class="btn sm" id="nx">Next &rarr;</button>${p?`<a class="pl" data-p="${n}">read text</a>`:''}</div><img src="assets/pages/p${String(n).padStart(3,'0')}.jpg" alt="Book page ${n}"></div>`;
-$('#pv').onclick=()=>location.hash='scan/'+(n-1);$('#nx').onclick=()=>location.hash='scan/'+(n+1);$('#pn').onchange=e=>location.hash='scan/'+e.target.value;setOn('[href="#scan/1"]');window.scrollTo(0,0)}
 function search(q){const terms=q.toLowerCase().split(/\s+/).filter(t=>t.length>1);if(!terms.length){route();return}
 const res=[];PG.forEach(p=>{const t=p.t.toLowerCase();let sc=0;for(const w of terms){const c=t.split(w).length-1;if(!c){sc=0;break}sc+=c}if(sc){const hdHit=p.hd.some(h=>terms.every(w=>h[1].toLowerCase().includes(w)));res.push([sc+(hdHit?50:0),p])}});
 res.sort((a,b)=>b[0]-a[0]);
@@ -200,13 +173,11 @@ const show=()=>{$('#dout').innerHTML=out;$('#dlog').insertAdjacentHTML('afterbeg
 roll3D({waves,sum,good,hud:'Ship\'s gaming table &middot; grav plate nominal',again:()=>roll()}).then(ok=>{show()})}
 function route(){const h=decodeURIComponent(location.hash.slice(1));curTerms=curTerms||[];
 if(!h||h==='qr')return showQR();if(h==='dice')return showDice();if(h==='gallery')return showGallery();if(h==='front')return showFront();
-let m=h.match(/^scan\/(\d+)/);if(m)return showScan(+m[1]);
-m=h.match(/^c(\d+)(?:\/(.+))?/);if(m)return showCh(+m[1],m[2]);showQR()}
+let m=h.match(/^c(\d+)(?:\/(.+))?/);if(m)return showCh(+m[1],m[2]);showQR()}
 document.addEventListener('click',e=>{const t=e.target;
-if(t.dataset.scan){const n=t.dataset.scan,box=$('#sc'+n);if(!box.innerHTML)box.innerHTML=`<img src="assets/pages/p${n.padStart(3,'0')}.jpg" alt="Book page ${n}">`;box.classList.toggle('open');t.textContent=box.classList.contains('open')?'Hide book page':'Show book page'}
-else if(t.classList.contains('pl')&&t.dataset.p){e.preventDefault();curTerms=[];goPage(+t.dataset.p)}
+if(t.classList.contains('pl')&&t.dataset.p){e.preventDefault();curTerms=[];goPage(+t.dataset.p)}
 else if(t.closest('.r')){goPage(+t.closest('.r').dataset.go)}
-else if(t.tagName==='IMG'&&(t.closest('.arts')||t.closest('.gal')||t.closest('.scan'))){$('#lb img').src=t.src;$('#lb').classList.add('open')}
+else if(t.tagName==='IMG'&&(t.closest('.arts')||t.closest('.gal'))){$('#lb img').src=t.src;$('#lb').classList.add('open')}
 else if(t.closest('#lb'))$('#lb').classList.remove('open')});
 let st;$('#q').addEventListener('input',e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value.trim()),250)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';curTerms=[];route()}});

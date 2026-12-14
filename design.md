@@ -1,10 +1,10 @@
 # Traveller Solo Companion - Design Index
 
-Current version: 1.1.0 (2026-12-14). Read only the design/ file you need.
+Current version: 1.1.1 (2026-12-14). Read only the design/ file you need.
 
 | File | Read when |
 |---|---|
-| design/architecture.md | Changing page layout, routing, nav, search, title screen |
+| design/architecture.md | Changing page layout, routing, nav, search, header |
 | design/content-pipeline.md | Re-running OCR, fixing text/tables, art extraction, rebuilding index.html |
 | design/data-format.md | Touching the embedded book JSON or page/chapter numbering |
 | design/quick-reference.md | Editing the hand-curated Quick Reference tables |
@@ -13,4 +13,4 @@ Current version: 1.1.0 (2026-12-14). Read only the design/ file you need.
 | design/dice3d.md | Changing the 3D dice or calling them from other tools |
 | design/changelog.md | Version history; add an entry on every update |
 
-Rules for every update: no comments in code; bump version in `tools/assemble.py` call (`python3 tools/assemble.py site X.Y.Z`); version + build time show on the title screen; copy new index.html to the project files folder; push to github.com/ianmcgo/Traveller.
+Rules for every update: no comments in code; bump version in `tools/assemble.py` call (`python3 tools/assemble.py site X.Y.Z`); version + build time show in the header (no splash screen); never publish full page scans or the PDFs; copy new index.html to the project files folder; push to github.com/ianmcgo/Traveller.
