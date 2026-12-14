@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 - 2026-12-14
+- No page numbers in headings, nav or search results. Links point to named sections; every chapter and Quick Reference card ends with a small "Source: Core Rulebook p./pp." line.
+- Table cells centred; illustrations centred in their areas.
+
 ## 1.1.3 - 2026-12-14
 - Removed the note at the top of Quick Reference.
 

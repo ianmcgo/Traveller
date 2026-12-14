@@ -32,3 +32,4 @@ Dark theme, orange `--or #f26a21` accents to match the book's chapter tabs, ligh
 
 - No splash screen: the app opens on the Quick Reference. The header logo shows `v{VERSION} · {build time}` (`#hver`); clicking the logo returns to Quick Reference.
 - Full page scans are deliberately not published (Ian's choice, v1.1.1). Only the cropped art in `assets/images` is shipped.
+- Style rules (Ian, v1.1.4): never show page numbers in headings, nav or link text; link to sections by name; cite source pages only in a `.src` line at the end of a block. Centre table text and images where possible.
