@@ -20,3 +20,4 @@ runGen phases: characteristics (order / assign / manual, optional 3D dice) → b
 
 ## Testing
 Random-click Playwright bot (`/tmp/cgt/bot.js` pattern): 40 full lives, 0 page errors, none stuck.
+- cgr(n,label,dm,tg,res): res(tot,ok,raw) returns the result line shown in the 3D overlay and the log. nextRankTxt(c) describes the next promotion.

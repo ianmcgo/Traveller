@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.2 - 2026-12-14
+- Dice overlay shows the table result for every table roll (events, life/unusual events, mishaps, injuries, skill tables, cash, benefits, draft, ageing) before the event panel and options.
+- Pass/fail rolls show their outcome (qualification, survival, commission, advancement with the new rank and bonus, education, transfers).
+- Pre-career event 7 now shows "Life Event" before the Life Event roll.
+- Removed leftover book page references from career and rules data.
+
 ## 1.3.1 - 2026-12-14
 - 3D dice on by default for every chargen roll (untick "Roll with 3D dice" to turn off); each roll waits for Confirm.
 - Dice overlay header shows what is being rolled for and the target needed; flavour HUD text removed; general Dice Roller rolls show no header.
