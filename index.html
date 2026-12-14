@@ -81,8 +81,12 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 .roll3d.open{display:block}
 .roll3d canvas{width:100%;height:100%;display:block}
 .roll3d::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,4,12,.75)),repeating-linear-gradient(0deg,rgba(47,208,255,.035) 0 1px,transparent 1px 3px)}
-.r3-hud{position:absolute;top:14px;left:16px;font:12px/1.5 monospace;color:#7fe3ff;text-shadow:0 0 6px #2fd0ff;z-index:2;pointer-events:none;letter-spacing:1px;text-transform:uppercase;opacity:.8}
-.r3-banner{position:absolute;top:22px;left:0;right:0;text-align:center;font-size:28px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7fe3ff;text-shadow:0 0 14px #2fd0ff,0 2px 12px #000;opacity:0;z-index:2;pointer-events:none}
+.r3-hud{position:absolute;top:14px;left:50%;transform:translateX(-50%);max-width:calc(100% - 32px);text-align:center;background:rgba(8,14,24,.88);border:1px solid #2fd0ff66;border-radius:6px;padding:10px 22px;z-index:2;pointer-events:none;box-shadow:0 0 24px #2fd0ff33;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.r3-hud:empty{display:none}
+.r3-for{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7fe3ff;font-family:monospace}
+.r3-what{font-size:22px;font-weight:800;color:#e9eef5;margin:2px 0}
+.r3-need{font-size:16px;color:var(--or);font-weight:700}
+.r3-banner{position:absolute;top:118px;left:0;right:0;text-align:center;font-size:28px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7fe3ff;text-shadow:0 0 14px #2fd0ff,0 2px 12px #000;opacity:0;z-index:2;pointer-events:none}
 .r3-banner.on{animation:bann 1.8s ease forwards}
 @keyframes bann{0%{opacity:0;transform:translateY(-8px)}15%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0}}
 .r3-hint{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#8b96a5;font-size:13px;z-index:2;pointer-events:none;font-family:monospace;letter-spacing:2px;text-transform:uppercase}
@@ -131,7 +135,7 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 .cgroster>div{padding:4px 0;border-bottom:1px solid var(--ln)}.cgroster small{color:var(--mu)}
 @media (max-width:900px){.cgwrap{grid-template-columns:1fr}.cgsheet{position:static}}
 @media print{header,nav,.cgleft,.cgtools{display:none!important}main{margin:0!important}.cgwrap{display:block}.cgsheet{border:0}}
-body.nonav nav{display:none}body.nonav main{margin-left:0;max-width:1300px;margin-right:auto}
+body.nonav nav,body.nonav #q,body.nonav #menu{display:none}body.nonav main{margin-left:0;max-width:1300px;margin-right:auto}
 header .hm{margin-left:auto;margin-right:4px}body.athome header .hm{visibility:hidden}
 nav .navhome{color:var(--or2);font-weight:700}
 .home{min-height:calc(100vh - 140px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at center,#1a2433 0,transparent 70%)}
@@ -1337,9 +1341,10 @@ if(splitTop(e,'or').length>1||splitTop(e,',').length>1){const o=splitTop(e,'or')
 m=e.match(/^(.+?) (\d)$/);if(m)return addSkill(m[1],+m[2],why);
 return addSkill(e,zero?0:undefined,why)}
 async function cgr(n,label,dm=0,tg=null){const ds=[];for(let i=0;i<n;i++)ds.push(cgd6());const raw=ds.reduce((a,b)=>a+b,0),tot=raw+dm;const ok=tg===null?null:(n===2&&raw===2?false:tot>=tg);
-if(cgUse3D()){await roll3D({waves:[{label,dice:ds.map(v=>({v}))}],sum:`<b>${tot}</b>${ok===null?'':` <span class="${ok?'ok':'bad'}">${ok?'Success':'Failure'}</span>`}<small>${esc(label)}${dm?` (DM ${dm>0?'+':''}${dm})`:''}${tg?` vs ${tg}+`:''}</small>`,good:ok!==false,hud:'Personnel records office · fate generator online'})}
+if(cgUse3D()){await new Promise(res=>roll3D({onClose:res,waves:[{label:'',dice:ds.map(v=>({v}))}],sum:`<b>${tot}</b>${ok===null?'':` <span class="${ok?'ok':'bad'}">${ok?'Success':'Failure'}</span>`}<small>${esc(label)}${dm?` (DM ${dm>0?'+':''}${dm})`:''}${tg?` vs ${tg}+`:''}</small>`,good:ok!==false,hud:cgHud(label,n,dm,tg)}))}
 L(`<span class="rl">${esc(label)}</span> [${ds.join(', ')}]${dm?` ${dm>0?'+':''}${dm}`:''} = <b>${tot}</b>${tg?` vs ${tg}+ <span class="${ok?'ok':'bad'}">${ok?'success':'fail'}</span>`:''}`);return{ds,raw,tot,ok}}
-function cgUse3D(){return localStorage.getItem(CG_PREF)==='1'&&typeof D3PREF!=='undefined'&&D3PREF.on}
+function cgHud(label,n,dm,tg){const d=dm?` DM ${dm>0?'+':''}${dm}`:'';let need;if(tg===null)need=`Roll ${n}D${d} · result is read from the table`;else{const raw=tg-dm;need=`Need ${tg}+ on ${n}D${d}`+(dm?` (${raw<=n?'any roll':raw>6*n?'impossible':raw+'+ on the dice'})`:'')+(n===2?' · a natural 2 always fails':'')}return`<div class="r3-for">Rolling for</div><div class="r3-what">${esc(label)}</div><div class="r3-need">${need}</div>`}
+function cgUse3D(){return localStorage.getItem(CG_PREF)!=='0'&&typeof D3PREF!=='undefined'&&D3PREF.on}
 function ask(html,btns){return new Promise(res=>{const nested=cgDepth>0;const p=nested?document.getElementById('cgm2'):document.getElementById('cgstep');if(!p)return;if(nested)p.classList.add('open');p.innerHTML=(nested?'<div class="cgm-box">':'')+html+'<div class="cgbtns">'+btns.map(b=>`<button class="btn${b[2]?' gh':''}" data-a="${esc(b[0])}">${b[1]}</button>`).join('')+'</div>'+(nested?'</div>':'');p.onclick=e=>{const b=e.target.closest('[data-a]');if(b&&p.contains(b)){p.onclick=null;if(nested){p.classList.remove('open');p.innerHTML=''}res(b.dataset.a)}}})}
 function charDMof(c){return c==='PSI'?cdm(S.psi||0):cdm(S.ch[c])}
 function checkDM(name){name=name.trim();if(CH6.includes(name)||name==='PSI')return charDMof(name);return skDM(name)}
@@ -1417,7 +1422,7 @@ await resolveText('Mishap',t)}
 async function cgRoll(c,label,dm=0,tg=null){return cgr(2,label,dm,tg)}
 async function rollChars(){const m=await ask(`<h3>1 · Characteristics</h3><p>Roll 2D for each characteristic.</p>`,[['order','Roll in order (STR to SOC)'],['assign','Roll six and assign'],['manual','Enter manually',1]]);
 if(m==='manual'){const p=document.getElementById('cgstep');await new Promise(res=>{p.innerHTML=`<h3>Enter characteristics</h3><div class="cgassign">${CH6.map(c=>`<label>${c} <input type="number" min="1" max="15" value="7" data-c="${c}" style="width:60px"></label>`).join('')}</div><div class="cgbtns"><button class="btn" id="cgmn">Confirm</button></div>`;document.getElementById('cgmn').onclick=()=>{p.querySelectorAll('input[data-c]').forEach(i=>S.ch[i.dataset.c]=Math.max(1,Math.min(15,+i.value||7)));res()}});renderSheet();return}
-const vals=[];if(cgUse3D()){const ds=CH6.map(()=>[cgd6(),cgd6()]);await roll3D({waves:CH6.map((c,i)=>({label:m==='order'?c:`Roll ${i+1}`,dice:ds[i].map(v=>({v}))})),sum:`<b>${ds.map(d=>d[0]+d[1]).join(' · ')}</b><small>Characteristics</small>`,good:true,hud:'Personnel records office · gene scan'});ds.forEach((d,i)=>{vals.push(d[0]+d[1]);L(`${m==='order'?CH6[i]:'Roll '+(i+1)} [${d.join(', ')}] = <b>${d[0]+d[1]}</b>`)})}
+const vals=[];if(cgUse3D()){const ds=CH6.map(()=>[cgd6(),cgd6()]);await new Promise(res=>roll3D({onClose:res,waves:CH6.map((c,i)=>({label:m==='order'?c:`Roll ${i+1}`,dice:ds[i].map(v=>({v}))})),sum:`<b>${ds.map(d=>d[0]+d[1]).join(' · ')}</b><small>Characteristics</small>`,good:true,hud:`<div class="r3-for">Rolling for</div><div class="r3-what">Characteristics</div><div class="r3-need">2D for each of ${m==='order'?CH6.join(', '):'six scores'}</div>`}));ds.forEach((d,i)=>{vals.push(d[0]+d[1]);L(`${m==='order'?CH6[i]:'Roll '+(i+1)} [${d.join(', ')}] = <b>${d[0]+d[1]}</b>`)})}
 else for(let i=0;i<6;i++)vals.push((await cgr(2,m==='order'?CH6[i]:`Roll ${i+1}`)).tot);
 if(m==='order'){CH6.forEach((c,i)=>S.ch[c]=vals[i]);renderSheet();return}
 const p=document.getElementById('cgstep');await new Promise(res=>{p.innerHTML=`<h3>Assign your rolls</h3><p>Rolled: <b>${vals.join(', ')}</b></p><div class="cgassign">${CH6.map((c,i)=>`<label>${c} <select data-c="${c}">${vals.map((v,j)=>`<option value="${j}"${j===i?' selected':''}>${v}</option>`).join('')}</select></label>`).join('')}</div><div class="cgbtns"><button class="btn" id="cgas">Confirm</button></div><p class="note" id="cgaserr"></p>`;
@@ -1557,7 +1562,7 @@ document.getElementById('cgsheet').onclick=e=>{const t=e.target.closest('[data-t
 if(S&&S.done){showFinal();return}
 const p=document.getElementById('cgstep');S=null;
 p.innerHTML=`<h3>Create a Traveller</h3><p>Step through the Core Rulebook creation sequence: characteristics, background, optional education, career terms with survival, events, advancement and ageing, then mustering out. Events show their effects as buttons; use the sheet tools for anything the generator can't do itself.</p><p class="src">Source: Core Rulebook pp. 8-57, 236-237</p>
-<label>Name <input id="cgnm" placeholder="Name your Traveller first"></label> <label><input type="checkbox" id="cg3d" ${localStorage.getItem(CG_PREF)==='1'?'checked':''}> Roll with 3D dice</label>
+<label>Name <input id="cgnm" placeholder="Name your Traveller first"></label> <label><input type="checkbox" id="cg3d" ${localStorage.getItem(CG_PREF)!=='0'?'checked':''}> Roll with 3D dice</label>
 <div class="cgbtns"><button class="btn" id="cggo">Start</button>${ck?'<button class="btn gh" id="cgres">Resume unfinished Traveller</button>':''}</div>
 ${roster.length?`<h3>Roster</h3><div class="cgroster">${roster.map((r,i)=>`<div><a data-r="${i}">${esc(r.name||'Unnamed')}</a> <small>${CH6.map(c=>hex(r.ch[c])).join('')} · age ${r.age} · ${r.careers.map(c=>CBY[c.id].name).join(', ')}</small> <button class="btn sm gh" data-d="${i}">Delete</button></div>`).join('')}</div>`:''}`;
 document.getElementById('cg3d').onchange=e=>localStorage.setItem(CG_PREF,e.target.checked?'1':'0');
@@ -1570,7 +1575,7 @@ p.querySelectorAll('[data-d]').forEach(b=>b.onclick=async()=>{if(await pick('Del
 <script>
 const WIKI=JSON.parse(document.getElementById('wiki').textContent);
 const WU=[];Object.entries(WIKI).forEach(([c,ss])=>ss.forEach(s=>WU.push({w:1,c:+c,id:s.id,n:s.t,t:s.h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ')})));
-const VERSION="1.3.0",BUILT="2026-12-14T07:47:43Z";
+const VERSION="1.3.1",BUILT="2026-12-14T07:54:13Z";
 const B=JSON.parse(document.getElementById('book').textContent);
 const CH=B.chapters,PG=B.pages,byP={};PG.forEach(p=>byP[p.p]=p);
 const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav');
@@ -1658,7 +1663,7 @@ const lab=`${n}D${dm?(dm>0?'+':'')+dm:''}${tg?' vs '+tg+'+':''}${bb===1?' · Boo
 waves=[{label:lab,dice:r.ds.map((v,i)=>({v,dim:i===r.drop}))}];
 sum=`<b>${r.total}</b>${r.ef!==null?` <span class="${good?'ok':'bad'}">${good?'Success':'Failure'}</span><small>Effect ${r.ef>=0?'+':''}${r.ef} · ${effLabel(r.ef)}</small>`:`<small>${lab}</small>`}`}
 const show=()=>{$('#dout').innerHTML=out;$('#dlog').insertAdjacentHTML('afterbegin','<div>'+new Date().toLocaleTimeString()+' &middot; '+out.replace(/class="big"/,'')+'</div>')};
-roll3D({waves,sum,good,hud:'Ship\'s gaming table &middot; grav plate nominal',again:()=>roll()}).then(ok=>{show()})}
+roll3D({waves,sum,good,again:()=>roll()}).then(ok=>{show()})}
 function route(){const h=decodeURIComponent(location.hash.slice(1));curTerms=curTerms||[];
 const rules=!(!h||h==='home'||h==='dice'||h==='chargen'||h.startsWith('wiki'));document.body.classList.toggle('nonav',!rules);document.body.classList.toggle('athome',!h||h==='home');
 if(!h||h==='home')return showHome();if(h==='rules'||h==='qr')return showQR();if(h.startsWith('wiki'))return showWiki();if(h==='dice')return showDice();if(h==='chargen')return showChargen();if(h==='gallery')return showGallery();if(h==='front')return showFront();
@@ -1670,7 +1675,7 @@ else if(t.tagName==='IMG'&&(t.closest('.arts')||t.closest('.gal')||t.classList.c
 else if(t.closest('#lb'))$('#lb').classList.remove('open')});
 let st;$('#q').addEventListener('input',e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value.trim()),250)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';curTerms=[];route()}});
-document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('#q').focus()}if(e.key==='Escape')$('#lb').classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.body.classList.contains('nonav')&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('#q').focus()}if(e.key==='Escape')$('#lb').classList.remove('open')});
 $('#menu').onclick=()=>nav.classList.toggle('open');
 window.addEventListener('hashchange',()=>{if(!$('#q').value)curTerms=[];route()});
 buildNav();route();

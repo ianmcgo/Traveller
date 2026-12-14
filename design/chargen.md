@@ -10,7 +10,7 @@ runGen phases: characteristics (order / assign / manual, optional 3D dice) → b
 
 - Events, mishaps and life events go through `resolveText`, which turns text into effect buttons via `fxButtons` regexes (skills "X 1", characteristic changes, associates, DMs to advancement/benefit/qualification, extra/lost benefit rolls, Prisoner/Drifter next term, leave career, parole changes, skill checks "Roll X 8+", injury rolls, mishap, life event, auto promotion). Anything not covered uses the sheet tools (+Skill, ±Characteristic, +Associate, +Item/Note, ±Cash).
 - Nested prompts raised while an event panel is open render in the `#cgm2` overlay (cgDepth counter) so the outer Continue still works. `pick()` uses the `#cgm` overlay on top.
-- Saves: roster `trav_cg_roster` (max 40), unfinished checkpoint `trav_cg_ckpt` saved at phase boundaries (resume restarts the current step), 3D pref `trav_cg_3d`.
+- Saves: roster `trav_cg_roster` (max 40), unfinished checkpoint `trav_cg_ckpt` saved at phase boundaries (resume restarts the current step), 3D pref `trav_cg_3d` (on unless set to 0). cgr awaits the overlay onClose so every roll is shown; cgHud builds the "Rolling for / Need X+" header.
 
 ## Simplifications
 - Connections rule not modelled (solo). Skill package: two skills at level 1.

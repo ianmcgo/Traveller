@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 - 2026-12-14
+- 3D dice on by default for every chargen roll (untick "Roll with 3D dice" to turn off); each roll waits for Confirm.
+- Dice overlay header shows what is being rolled for and the target needed; flavour HUD text removed; general Dice Roller rolls show no header.
+- Search bar and sidebar menu button only show in the Rules section.
+
 ## 1.3.0 - 2026-12-14
 - Home screen with Character Generator, Rules, Wiki (under construction) and Dice Roller; Main Menu button in the header and sidebar everywhere. Sidebar shows only in Rules.
 - Traveller Creation and Skills and Tasks rewritten as clean summaries; career tables shown by an interactive career browser. Lore kept in tools/lore.

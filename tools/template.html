@@ -81,8 +81,12 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 .roll3d.open{display:block}
 .roll3d canvas{width:100%;height:100%;display:block}
 .roll3d::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,4,12,.75)),repeating-linear-gradient(0deg,rgba(47,208,255,.035) 0 1px,transparent 1px 3px)}
-.r3-hud{position:absolute;top:14px;left:16px;font:12px/1.5 monospace;color:#7fe3ff;text-shadow:0 0 6px #2fd0ff;z-index:2;pointer-events:none;letter-spacing:1px;text-transform:uppercase;opacity:.8}
-.r3-banner{position:absolute;top:22px;left:0;right:0;text-align:center;font-size:28px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7fe3ff;text-shadow:0 0 14px #2fd0ff,0 2px 12px #000;opacity:0;z-index:2;pointer-events:none}
+.r3-hud{position:absolute;top:14px;left:50%;transform:translateX(-50%);max-width:calc(100% - 32px);text-align:center;background:rgba(8,14,24,.88);border:1px solid #2fd0ff66;border-radius:6px;padding:10px 22px;z-index:2;pointer-events:none;box-shadow:0 0 24px #2fd0ff33;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.r3-hud:empty{display:none}
+.r3-for{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#7fe3ff;font-family:monospace}
+.r3-what{font-size:22px;font-weight:800;color:#e9eef5;margin:2px 0}
+.r3-need{font-size:16px;color:var(--or);font-weight:700}
+.r3-banner{position:absolute;top:118px;left:0;right:0;text-align:center;font-size:28px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7fe3ff;text-shadow:0 0 14px #2fd0ff,0 2px 12px #000;opacity:0;z-index:2;pointer-events:none}
 .r3-banner.on{animation:bann 1.8s ease forwards}
 @keyframes bann{0%{opacity:0;transform:translateY(-8px)}15%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0}}
 .r3-hint{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#8b96a5;font-size:13px;z-index:2;pointer-events:none;font-family:monospace;letter-spacing:2px;text-transform:uppercase}
@@ -131,7 +135,7 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 .cgroster>div{padding:4px 0;border-bottom:1px solid var(--ln)}.cgroster small{color:var(--mu)}
 @media (max-width:900px){.cgwrap{grid-template-columns:1fr}.cgsheet{position:static}}
 @media print{header,nav,.cgleft,.cgtools{display:none!important}main{margin:0!important}.cgwrap{display:block}.cgsheet{border:0}}
-body.nonav nav{display:none}body.nonav main{margin-left:0;max-width:1300px;margin-right:auto}
+body.nonav nav,body.nonav #q,body.nonav #menu{display:none}body.nonav main{margin-left:0;max-width:1300px;margin-right:auto}
 header .hm{margin-left:auto;margin-right:4px}body.athome header .hm{visibility:hidden}
 nav .navhome{color:var(--or2);font-weight:700}
 .home{min-height:calc(100vh - 140px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at center,#1a2433 0,transparent 70%)}
@@ -260,7 +264,7 @@ const lab=`${n}D${dm?(dm>0?'+':'')+dm:''}${tg?' vs '+tg+'+':''}${bb===1?' · Boo
 waves=[{label:lab,dice:r.ds.map((v,i)=>({v,dim:i===r.drop}))}];
 sum=`<b>${r.total}</b>${r.ef!==null?` <span class="${good?'ok':'bad'}">${good?'Success':'Failure'}</span><small>Effect ${r.ef>=0?'+':''}${r.ef} · ${effLabel(r.ef)}</small>`:`<small>${lab}</small>`}`}
 const show=()=>{$('#dout').innerHTML=out;$('#dlog').insertAdjacentHTML('afterbegin','<div>'+new Date().toLocaleTimeString()+' &middot; '+out.replace(/class="big"/,'')+'</div>')};
-roll3D({waves,sum,good,hud:'Ship\'s gaming table &middot; grav plate nominal',again:()=>roll()}).then(ok=>{show()})}
+roll3D({waves,sum,good,again:()=>roll()}).then(ok=>{show()})}
 function route(){const h=decodeURIComponent(location.hash.slice(1));curTerms=curTerms||[];
 const rules=!(!h||h==='home'||h==='dice'||h==='chargen'||h.startsWith('wiki'));document.body.classList.toggle('nonav',!rules);document.body.classList.toggle('athome',!h||h==='home');
 if(!h||h==='home')return showHome();if(h==='rules'||h==='qr')return showQR();if(h.startsWith('wiki'))return showWiki();if(h==='dice')return showDice();if(h==='chargen')return showChargen();if(h==='gallery')return showGallery();if(h==='front')return showFront();
@@ -272,7 +276,7 @@ else if(t.tagName==='IMG'&&(t.closest('.arts')||t.closest('.gal')||t.classList.c
 else if(t.closest('#lb'))$('#lb').classList.remove('open')});
 let st;$('#q').addEventListener('input',e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value.trim()),250)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';curTerms=[];route()}});
-document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('#q').focus()}if(e.key==='Escape')$('#lb').classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.body.classList.contains('nonav')&&document.activeElement.tagName!=='INPUT'){e.preventDefault();$('#q').focus()}if(e.key==='Escape')$('#lb').classList.remove('open')});
 $('#menu').onclick=()=>nav.classList.toggle('open');
 window.addEventListener('hashchange',()=>{if(!$('#q').value)curTerms=[];route()});
 buildNav();route();
