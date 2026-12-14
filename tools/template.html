@@ -127,7 +127,7 @@ return `<div class="page" id="pg${p.p}"><div class="pbar"><span class="n">Page $
 function hl(h,terms){const re=new RegExp('('+terms.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');return h.replace(/>([^<]+)</g,(m,t)=>'>'+t.replace(re,'<mark>$1</mark>')+'<')}
 let curTerms=[];
 function showCh(i,anchor){const [s,n]=CH[i];const ps=PG.filter(p=>p.c===i);
-let h=`<h2 class="ch">${n}</h2><div class="note">Pages ${s}-${chEnd(i)} &middot; text read from the scanned book by OCR, so some tables may contain errors.</div>`;
+let h=`<h2 class="ch">${n}</h2><div class="note">Pages ${s}-${chEnd(i)}</div>`;
 h+=ps.map(p=>pageHTML(p,curTerms)).join('');
 h+=`<div class="chnav">${i>0?`<a href="#c${i-1}">&larr; ${CH[i-1][1]}</a>`:'<span></span>'}${i<CH.length-1?`<a href="#c${i+1}">${CH[i+1][1]} &rarr;</a>`:''}</div>`;
 main.innerHTML=h;setOn(`[data-c="${i}"]`);document.querySelectorAll('nav .sub').forEach(e=>e.classList.remove('open'));$('#sub'+i).classList.add('open');
