@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1 - 2026-12-14
+- Spacecraft Construction (7 sections) and Common Spacecraft (18 sections: shipyards, outdated ships and quirks, comparison tables, a page per starship with art, small craft) rewritten as summaries.
+- Spacecraft quirk 2 (Military) corrected to -1 Hull.
+
 ## 1.5.0 - 2026-12-14
 - Vehicles (7 sections incl. catalogue and critical hit table), Spacecraft Operations (14 sections incl. running costs, D66 space encounters, salvage, jump, passengers, sensors, software, security, computed travel times) and Space Combat (10 sections incl. missiles, dogfights, boarding) rewritten as summaries.
 - Lore saved to tools/lore/spacecraft.md.

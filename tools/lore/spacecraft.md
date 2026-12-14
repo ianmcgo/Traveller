@@ -21,3 +21,12 @@
 - Pirates: ambush ships heading to outlying moons, lurk at the 100-diameter limit, or use starport spies; often armed free traders or scout/couriers.
 - Low passage lottery: Cr10 per low passenger goes into a pool; each guesses how many will survive. If the winner dies the captain keeps it.
 - Space combat at range is like submarine warfare: slow, calculated, shots aimed where the enemy is predicted to be. Close fights are knife-fight dogfights.
+
+## Common spacecraft flavour
+- Holographic hulls: nobles' yachts sometimes change their colour schemes daily; pirates use them to fake battle damage while sending distress calls.
+- Older ships fly for decades or centuries; tramp traders often buy them second-hand with quirks, famous reputations or dark pasts.
+- Gazelle close escorts are built in their hundreds for the Imperial Navy; good at anti-piracy, but they suffer heavy losses against real warships.
+- System defence boats are moved between systems inside 10,000- or 20,000-ton bulk carriers, or with jump shuttles.
+- The Donosev-class survey scout is named for famous scouts of the Imperial service.
+- The subsidised merchant is nicknamed the "fat trader".
+- Lab ships spin their ring hull for gravity so grav plates do not upset sensitive experiments.
