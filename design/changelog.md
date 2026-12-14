@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.3 - 2026-12-14
+- Removed the note at the top of Quick Reference.
+
 ## 1.1.2 - 2026-12-14
 - Removed the OCR warning under chapter titles.
 
