@@ -1,0 +1,146 @@
+@@ Sectors and directions
+kind: item
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), setting chapters; Traveller Wiki (wiki.travellerrpg.com), Charted Space
+---
+Charted Space is the region of the galaxy mapped and settled by the major races: a few thousand light years across, centred on the Third Imperium. Space is divided into sectors of 32 by 40 hexes (parsecs), each split into sixteen subsectors of 8 by 10 hexes. Directions are named for the galaxy: coreward towards the centre, rimward away from it, spinward in the direction of rotation and trailing behind it.
+
+Around the Imperium lie the Zhodani Consulate (spinward), the Vargr Extents (coreward), the Aslan Hierate (rimward of the spinward end), the Solomani Confederation (rimward), the Two Thousand Worlds of the K'kree and the Hive Federation (trailing).
+
+@@ Spinward Marches
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Spinward Marches; Traveller Core Rulebook 2022 (Mongoose Publishing), setting chapters
+---
+The Spinward Marches is the most famous sector in Traveller, the frontier region at the spinward edge of the Third Imperium where most published adventures happen. It sits between the Imperium and the Zhodani Consulate, with Vargr states coreward, the Sword Worlds and Darrian Confederation in its own borders, and the Aslan to rimward in the Trojan Reach.
+
+Its sixteen subsectors include Regina, Lunion, Mora, Rhylanor, Jewell, Glisten, District 268, Five Sisters, Sword Worlds and Darrian. Beyond the Imperium's reach, client states and independent worlds offer adventure for free traders and mercenaries. The Marches have been the battleground of all five Frontier Wars.
+
+@@ Regina
+kind: place
+aka: Regina subsector
+src: Traveller Wiki (wiki.travellerrpg.com), Regina
+---
+Regina is a world in the Spinward Marches and the seat of the subsector duke. Its highport and downport are among the busiest in the region, and the world is often where new Travellers start, which is why the default starting point in many Traveller books sits around it. The Regina subsector is the classic starter map.
+
+@@ Glisten
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Glisten
+---
+Glisten is a major industrial and trade world of the Spinward Marches, known for its asteroid belt economy and big shipyards. It is the subject of a GURPS Traveller planetary survey.
+
+@@ Mora
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Mora
+---
+Mora is a rich, heavily populated world in the Spinward Marches and the seat of the Duchess of Mora, who governs the sector for the Imperium in 1105. It is a major hub of trade and politics.
+
+@@ Rhylanor
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Rhylanor
+---
+Rhylanor is a high-technology world in the Spinward Marches, seat of the subsector duke and a major target in the Frontier Wars.
+
+@@ Efate
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Efate
+---
+Efate is a world in the Regina subsector of the Spinward Marches with a naval base. It saw heavy fighting in the Fifth Frontier War.
+
+@@ District 268
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), District 268
+---
+District 268 is a subsector of the Spinward Marches that is not part of the Imperium but administered as a protectorate. It is a lawless frontier where megacorporations, smugglers and Zhodani agents all operate, and many classic adventures are set there.
+
+@@ Trojan Reach
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Trojan Reach
+---
+The Trojan Reach is the sector rimward of the Spinward Marches, where the Imperium, the Aslan Hierate and many small human states meet. It is a pirate-haunted region of broken empires and Aslan clan holdings, and the setting of Mongoose's Pirates of Drinax campaign.
+
+@@ Deneb
+kind: place
+aka: Deneb sector, Domain of Deneb
+src: Traveller Wiki (wiki.travellerrpg.com), Deneb
+---
+Deneb is the sector trailing of the Spinward Marches and the seat of the Domain of Deneb, one of the great administrative regions of the Imperium, which includes the Marches. Archduke Norris rules it.
+
+@@ Core
+kind: place
+aka: Core sector, Capital
+src: Traveller Wiki (wiki.travellerrpg.com), Core; Traveller Wiki (wiki.travellerrpg.com), Capital
+---
+Core is the central sector of the Third Imperium. Its chief world, Capital (once called Sylea), is the seat of the Emperor and the Iridium Throne, a world-wide city of government and nobility. Most Traveller campaigns are far from Capital, but its politics reach everywhere.
+
+@@ Terra
+kind: place
+aka: Earth, Sol
+src: Traveller Wiki (wiki.travellerrpg.com), Terra
+---
+Terra, the planet Earth, is the homeworld of the Solomani humans and the only world where humans evolved naturally. It built the Rule of Man and later led the Solomani movement. The Imperium captured it in the Solomani Rim War, and in 1105 it is an Imperial world in the Solomani Rim sector.
+
+@@ Vland
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Vland
+---
+Vland is the homeworld of the Vilani and the capital of the old First Imperium. It is still an important and very traditional world in the Vland sector of the Third Imperium.
+
+@@ Zhdant
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Zhdant
+---
+Zhdant is the homeworld of the Zhodani and the capital of the Zhodani Consulate, far spinward of the Imperium.
+
+@@ Kusyu
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Kusyu
+---
+Kusyu is the homeworld of the Aslan, where the Tlaukhu, the council of the great Aslan clans, meets.
+
+@@ Lair
+kind: place
+aka: Grnouf
+src: Traveller Wiki (wiki.travellerrpg.com), Lair
+---
+Lair is the world in Provence sector where the Ancients placed the Vargr. It is the Vargr homeworld, though it has never ruled Vargr space.
+
+@@ Kirur
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Kirur
+---
+Kirur is the homeworld of the K'kree and capital of the Two Thousand Worlds.
+
+@@ Guaran
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Guaran
+---
+Guaran is the homeworld of the Hivers and the heart of the Hive Federation.
+
+@@ Solomani Rim
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Solomani Rim
+---
+The Solomani Rim is the sector containing Terra, at the rimward edge of the Imperium. It was fought over in the Solomani Rim War and part of it was taken by the Imperium. It was described in Classic Traveller Supplement 10.
+
+@@ Great Rift
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Great Rift
+---
+The Great Rift is a vast region of nearly empty space spinward-rimward of the Imperium, with very few stars to refuel at. Crossing it needs ships with long jump range or extra fuel tankage. Mongoose's Deepnight Revelation campaign sends an expedition across and beyond it.
+
+@@ Dark Nebula
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Dark Nebula
+---
+The Dark Nebula is a region of dust clouds near the Aslan and Solomani borders, where human and Aslan expansion collided. It gave its name to an early GDW board game.
+
+@@ Foreven
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Foreven
+---
+Foreven is the sector spinward-rimward of the Spinward Marches, beyond Imperial control. It has traditionally been left mostly undetailed so referees can fill it with their own worlds.
+
+@@ Sylea
+kind: place
+src: Traveller Wiki (wiki.travellerrpg.com), Sylea
+---
+Sylea was the world at the heart of the Sylean Federation, the state that survived the Long Night with spaceflight intact. When Cleon I founded the Third Imperium there, Sylea was renamed Capital.

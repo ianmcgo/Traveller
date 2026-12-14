@@ -6,3 +6,4 @@
 
 - Book typo: vehicle Drive System critical Severity 2 says DM+2; the wiki uses DM-2 (the table worsens with Severity).
 - Some gallery crops (mostly early chapters) include sidebar text boxes from the book.
+- Traveller Wiki book lists come from wiki.travellerrpg.com and may miss the newest Mongoose releases. Fiction list follows its Novel page and is not exhaustive. Some edition release years (TNE, GURPS, T20 titles) are left out where they could not be checked.

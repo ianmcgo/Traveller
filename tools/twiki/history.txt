@@ -1,0 +1,150 @@
+@@ Timeline of Charted Space
+kind: topic
+aka: Timeline, Imperial history
+src: Traveller Wiki (wiki.travellerrpg.com), Timeline; Traveller Core Rulebook 2022 (Mongoose Publishing), setting chapters
+---
+Dates use the Imperial calendar, counted from the founding of the Third Imperium in year 0. Negative years are before the founding.
+
+| Date | Event |
+| --- | --- |
+| about -300,000 | The Ancients dominate Charted Space, scatter humans and uplift the Vargr, then destroy themselves in the Final War |
+| about -9235 | The Vilani discover the jump drive |
+| about -5400 | The Vilani found the First Imperium, the Ziru Sirka |
+| -2431 | Terrans reach jump drive |
+| -2408 to -2219 | The Interstellar Wars between Terra and the Vilani |
+| -2204 | The Rule of Man (Second Imperium) is proclaimed |
+| -1776 | The Rule of Man collapses and the Long Night begins |
+| 0 | Cleon Zhunastu founds the Third Imperium at Sylea |
+| 0 to about 200 | The Pacification Campaigns spread Imperial rule |
+| 589 to 604 | The First Frontier War |
+| 604 to 622 | The Civil War, the time of the Barracks Emperors |
+| about 800 | The Psionic Suppressions begin |
+| 990 to 1002 | The Solomani Rim War, Terra taken by the Imperium |
+| 1107 to 1110 | The Fifth Frontier War |
+| 1116 | Emperor Strephon assassinated; the Rebellion begins |
+| 1130 | Virus is released |
+| about 1200 | The New Era |
+
+The default date for Mongoose Traveller is 1105, on the eve of the Fifth Frontier War. The table gives the dates the Traveller Wiki uses; a few early dates differ slightly between editions.
+
+@@ Final War
+kind: event
+aka: Final War of the Ancients
+src: Traveller Wiki (wiki.travellerrpg.com), Final War
+---
+The Final War was the conflict that destroyed the Ancients about 300,000 years ago. It seems to have been a civil war among the Ancients themselves, fought with weapons that cracked planets, boiled oceans and left belts of debris where worlds once orbited. When it ended the Ancients were gone, their sites wrecked or sealed, and the humans and Vargr they had moved around were left to develop on their own. Ancient ruins found today are mostly the leftovers of this war.
+
+@@ First Imperium
+kind: event
+aka: Ziru Sirka, Grand Empire of Stars
+src: Traveller Wiki (wiki.travellerrpg.com), Ziru Sirka
+---
+The First Imperium, the Ziru Sirka or Grand Empire of Stars, was the Vilani empire. It grew over thousands of years after the Vilani discovered jump drive and was formally founded around -5400. At its height it ruled some 27 sectors.
+
+The Vilani ran it through three great bureaux and a culture that prized tradition above change. Technology barely moved for millennia, and alien and human client races were absorbed into Vilani ways. When the Terrans arrived with new ideas and better tactics, the stiff old empire could not adapt and fell to them in the Interstellar Wars.
+
+@@ Interstellar Wars
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Interstellar Wars
+---
+The Interstellar Wars were a series of wars between Terra and the Vilani First Imperium, from about -2408 to -2219. Terra had only just discovered the jump drive, but it was hungry, inventive and willing to take risks. Over two centuries Terran fleets pushed deeper into Vilani space, winning through better tactics and faster adaptation, until the Vilani administration finally collapsed and the Terrans took over its remains as the Rule of Man.
+
+GURPS Traveller: Interstellar Wars is a whole game line set in this period.
+
+@@ Rule of Man
+kind: event
+aka: Second Imperium
+src: Traveller Wiki (wiki.travellerrpg.com), Rule of Man
+---
+The Rule of Man, or Second Imperium, was the Terran-led empire built on the ruins of the Vilani Ziru Sirka after the Interstellar Wars, proclaimed in -2204. Terrans took the top posts while the Vilani bureaucracy kept running underneath. It never solved the problem of ruling such a vast and resentful territory, and its economy fell apart. By -1776 it had collapsed, starting the Long Night.
+
+@@ Long Night
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Long Night
+---
+The Long Night was the dark age between the fall of the Rule of Man in -1776 and the founding of the Third Imperium in year 0. Interstellar trade broke down, many worlds lost their technology and fell back to barbarism, and colonies that depended on imports died out. Small pocket empires rose and fell. Some worlds kept spaceflight alive, notably the Sylean Federation, which became the seed of the Third Imperium. Ruined colonies and lost technology from this era are a common source of adventure.
+
+@@ Founding of the Third Imperium
+kind: event
+aka: Year 0
+src: Traveller Wiki (wiki.travellerrpg.com), Third Imperium; Traveller Wiki (wiki.travellerrpg.com), Cleon I
+---
+In year 0 Cleon Zhunastu, president of the Sylean Federation, proclaimed himself emperor and founded the Third Imperium, the date from which the Imperial calendar counts. He built on the Sylean Federation's economic strength and on the old Vilani bureaucracy, and invited other worlds to join, by trade and persuasion where possible and by force where not. Marc Miller's Traveller (T4) is set in this period.
+
+@@ Pacification Campaigns
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Pacification Campaigns
+---
+The Pacification Campaigns were the wars and negotiations by which the young Third Imperium spread across its future territory in its first centuries. Some worlds joined willingly for trade and security; others were brought in by the Imperial Navy and Marines. By the time they ended the Imperium had roughly the shape it has in the default setting.
+
+@@ Civil War
+kind: event
+aka: Imperial Civil War, Barracks Emperors
+src: Traveller Wiki (wiki.travellerrpg.com), Civil War
+---
+The Imperial Civil War, from 604 to 622, was a long struggle over the Iridium Throne. After the line of emperors broke down, a series of military commanders seized power one after another, and so this period is called the time of the Barracks Emperors. It ended when Arbellatra, a grand admiral who had defended the Spinward Marches, was named regent and then empress, restoring stability.
+
+@@ Frontier Wars
+kind: event
+aka: First Frontier War, Second Frontier War, Third Frontier War, Fourth Frontier War
+src: Traveller Wiki (wiki.travellerrpg.com), Frontier Wars
+---
+The Frontier Wars are five wars between the Third Imperium and the Zhodani Consulate, fought over the Spinward Marches. The Zhodani are usually allied with Vargr states and the Sword Worlds; the Imperium with the Darrians.
+
+| War | Dates | Notes |
+| --- | --- | --- |
+| First Frontier War | 589 to 604 | Fought while the Imperium slid into civil war; Arbellatra rose to fame |
+| Second Frontier War | 615 to 620 | During the Civil War; the Imperium lost ground |
+| Third Frontier War | 979 to 986 | Inconclusive, overlapping the start of the Solomani tensions |
+| Fourth Frontier War | 1082 to 1084 | Short war, ended in stalemate |
+| Fifth Frontier War | 1107 to 1110 | The war at the start of the default Traveller setting |
+
+@@ Fifth Frontier War
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Fifth Frontier War; Traveller Wiki (wiki.travellerrpg.com), Fifth Frontier War (Classic Traveller board game)
+---
+The Fifth Frontier War began in 1107, when the Zhodani Consulate and its allies attacked the Imperium in the Spinward Marches. Archduke Norris of Deneb, given special powers, led the Imperial defence. The war lasted until 1110 and ended with the Imperium holding most of its territory. It is the backdrop of the Classic Traveller setting and the GDW board game Fifth Frontier War, and Mongoose Traveller's default date of 1105 sits just before it.
+
+@@ Psionic Suppressions
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Psionic Suppressions
+---
+The Psionic Suppressions were a campaign, starting around 800, in which the Imperium turned against psionics. Fuelled by fear of the Zhodani and by public horror stories, the government and the media drove psionics institutes out of business and made psionics shameful and, in places, illegal. Psionics went underground. Ever since, psions in the Imperium hide their gifts, and the Psionics Institute survives in secret. This is why psionics in the default setting are rare and dangerous to admit to.
+
+@@ Solomani Rim War
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Solomani Rim War
+---
+The Solomani Rim War was fought between the Imperium and the breakaway Solomani Confederation from 990 to 1002. The Solomani movement, convinced that Solomani humans were superior and should rule, had grown into a powerful political force and finally a separate state. The Imperium won the war and took Terra, which became an Imperial world, though the Confederation survived further rimward. Bitterness from the war still shapes Imperial politics.
+
+@@ Aslan Border Wars
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Aslan Border Wars
+---
+The Aslan Border Wars were a long series of clashes, from about -1120 to 380 on the Imperial calendar, between Aslan clans and human states. Landless Aslan males seeking territory pushed into human space, and the result was centuries of small wars, raids and treaty-making. Imperial and Aslan worlds are still intermixed along the border as a result.
+
+@@ Julian War
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Julian War
+---
+The Julian War was a conflict between the Third Imperium and the Julian Protectorate, a mixed alliance of humans and Vargr coreward of the Imperium, in the 170s to 190s. The Imperium failed to conquer the Protectorate, and the war set the long-term coreward border.
+
+@@ Assassination of Strephon
+kind: event
+aka: Rebellion, The Rebellion, Assassination of Emperor Strephon
+src: Traveller Wiki (wiki.travellerrpg.com), Rebellion; Traveller Wiki (wiki.travellerrpg.com), MegaTraveller
+---
+In 1116 Archduke Dulinor of Ilelish shot Emperor Strephon dead in the throne room on Capital, claiming the right of assassination as a path to the throne. The Imperium broke apart. Several claimants emerged: Dulinor himself, Lucan (Strephon's nephew, who seized Capital), Margaret (a relative backed by the Solomani), Archduke Norris of Domain of Deneb and others, while border powers took advantage. This is the Rebellion, the setting of MegaTraveller. In GURPS Traveller's alternate history the assassination fails and none of this happens.
+
+@@ Virus
+kind: event
+aka: Virus outbreak, The Collapse
+src: Traveller Wiki (wiki.travellerrpg.com), Virus; Traveller Wiki (wiki.travellerrpg.com), Traveller: The New Era
+---
+Virus was an artificial intelligence created as a weapon and released in 1130, late in the Rebellion. It spread through starship computers and infected anything with enough computing power, then turned machines against their makers. Some versions were suicidal, some murderous, some simply strange. Within a few years interstellar civilisation had collapsed across the old Imperium. This is the background of Traveller: The New Era.
+
+@@ Hard Times
+kind: event
+src: Traveller Wiki (wiki.travellerrpg.com), Hard Times
+---
+Hard Times is the name for the period around 1120 to 1125, late in the Rebellion, when the factions had bled each other dry and trade, industry and law collapsed in many regions. The MegaTraveller book Hard Times explores how worlds and travellers survive as the economy falls apart.

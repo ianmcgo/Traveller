@@ -1,0 +1,199 @@
+@@ Aslan
+kind: species
+aka: Aslan race
+img: p053-0.jpg | The Aslan Hierate's sunburst emblem
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Aliens and Major Races; Traveller Wiki (wiki.travellerrpg.com), Aslan
+---
+The Aslan are one of the major races of Charted Space: tall, maned, carnivorous people descended from pouncing hunters of the world Kusyu. Early human explorers thought they looked like lions, and words such as "pride" stuck, though Aslan behave nothing like big cats.
+
+## Biology
+
+Aslan are larger and heavier than humans, with a dewclaw on each hand that folds away when not in use and is used as a weapon. They see well at night, hear keenly and can move in sudden bursts of great speed. Females outnumber males about three to one.
+
+## Society
+
+Aslan life revolves around the clan and the family. Males care about land, honour and war; females handle trade, science, industry and almost everything else, and are often the real power behind a clan. Owning land is the measure of a male's worth, which drives Aslan expansion: younger sons with no inheritance head out to win land of their own. Honour is everything, and insults are settled by duel. Aslan speak Trokh, a language full of fine shades of status and respect.
+
+## Politics
+
+The Aslan Hierate is less an empire than a web of thousands of rival clans bound by the Tlaukhu, a council of the twenty-nine most powerful clans. The Hierate borders the Imperium in the Trojan Reach and Dark Nebula regions, and the two have clashed in the Aslan Border Wars. Aslan mercenaries and clan outposts are common across the spinward and trailing frontiers.
+
+@@ Vargr
+kind: species
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Aliens and Major Races; Traveller Wiki (wiki.travellerrpg.com), Vargr
+---
+The Vargr are the descendants of Terran wolves or dogs that the Ancients carried off and genetically uplifted about 300,000 years ago, settling them on the world Lair in Provence sector. They are the only major race created by the Ancients, and many are proud of it.
+
+## Biology
+
+Vargr are shorter and lighter than humans, walk on their toes with a slight forward lean, and have a keen sense of smell and sharp teeth. They are fast, agile and live in packs at heart.
+
+## Society
+
+Vargr society runs on charisma. A leader commands because others choose to follow, and that loyalty can shift overnight if a better leader appears. Governments, corporations and pirate bands rise and fall as charisma ebbs and flows, so Vargr politics are lively and short-lived. Outsiders see Vargr as raiders and corsairs, and some certainly are, but Vargr culture is as varied as any human one.
+
+## The Vargr Extents
+
+Vargr space, the Vargr Extents, lies coreward of the Imperium and Zhodani Consulate. It has never been unified; instead there are hundreds of small states, from tiny pirate kingdoms to large empires. Vargr also live inside the Imperium in large numbers, especially in the Spinward Marches and Deneb, and Vargr raids on the frontier are a constant worry.
+
+@@ Zhodani
+kind: species
+aka: Zhodani people
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Aliens and Major Races; Traveller Wiki (wiki.travellerrpg.com), Zhodani
+---
+The Zhodani are a branch of humanity transplanted by the Ancients to the world Zhdant, far spinward of the Imperium. They look like tall, slim humans. What sets them apart is their open embrace of psionics.
+
+## A psionic society
+
+In the Zhodani Consulate psionic talent is identified and trained from childhood, and psionic ability is the mark of the ruling class. The nobility and the intendant class (candidates for nobility) are psions; proles, the common people, are not, but any prole child who shows talent is raised into the upper classes. Because the Thought Police can read minds, the Zhodani believe their society has no crime worth speaking of and is the most honest and contented in space. Outsiders see something closer to a gentle tyranny.
+
+## Rivalry with the Imperium
+
+The Zhodani and the Imperium have fought five Frontier Wars over the Spinward Marches. To Imperial eyes the Zhodani are mind-reading manipulators; to the Zhodani the Imperium is a cruel state that persecutes psions and leaves its people to suffer crime and unhappiness. Zhodani agents and sympathisers operate across the Marches, and every Imperial noble suspects them of meddling.
+
+@@ Droyne
+kind: species
+aka: Chirper, Chirpers
+src: Traveller Wiki (wiki.travellerrpg.com), Droyne; Traveller Core Rulebook 2022 (Mongoose Publishing), Aliens and Major Races
+---
+The Droyne are small winged reptilian beings scattered across hundreds of worlds in Charted Space, usually living quietly in small communities. They are one of the major races even though they have no empire of their own.
+
+Every Droyne is born into a caste, chosen at adolescence in a ritual using small carved tokens called coyns: leaders, sports (scouts and explorers), warriors, technicians, workers and drones. Each caste changes the body as the young Droyne matures, so a warrior grows stronger and a leader shows a gift for psionics.
+
+The Droyne are almost certainly connected to the Ancients, the vanished race that reshaped Charted Space 300,000 years ago. Many scholars suspect the Droyne are the Ancients' fallen descendants, and the Droyne themselves have ancient secrets they rarely share. Some isolated groups, known as Chirpers, have slipped back to a primitive way of life.
+
+@@ Hivers
+kind: species
+aka: Hiver, Hive Federation people
+src: Traveller Wiki (wiki.travellerrpg.com), Hivers
+---
+Hivers are among the strangest of the major races: six-limbed radially symmetric beings that look somewhat like a starfish walking on five arms with a head on the sixth. They come from the world Guaran and run the Hive Federation, trailing of the Imperium.
+
+Hivers have no instinct for violence and dislike direct conflict. They prefer to manipulate other races into doing what they want, a habit they treat as an art form, and they have been known to nudge whole alien societies for centuries. Their society is loose and nested, built on consensus, and they reproduce by budding, leaving young to fend for themselves at first. Hivers are endlessly curious about other races, which some find charming and others find creepy.
+
+@@ K'kree
+kind: species
+aka: Kkree, Centaurs
+src: Traveller Wiki (wiki.travellerrpg.com), K'kree
+---
+The K'kree are massive six-limbed herbivores from the world Kirur, looking a little like armoured centaurs. They rule the Two Thousand Worlds, rimward and trailing of the Imperium.
+
+## Herd and fear of meat-eaters
+
+The K'kree evolved as herd animals hunted by predators, and they never shook off a deep horror of carnivores. Their faith holds it a sacred duty to rid the universe of meat-eaters, so they have historically wiped out or forced vegetarianism on carnivore races they reached. Humans eat meat, which makes for tense relations, and the Imperium and K'kree once fought a long border war that ended in an uneasy peace.
+
+## Society
+
+K'kree hate enclosed spaces and solitude: they live, travel and work in large herds, and their ships and buildings are huge open halls. A K'kree alone is in genuine distress. Their society is rigidly ranked, with the steppelord at the top of each herd.
+
+@@ Solomani
+kind: species
+aka: Terrans, Solomani humans
+src: Traveller Wiki (wiki.travellerrpg.com), Solomani
+---
+The Solomani are humans from Terra and its colonies, one of the major human groups of Charted Space. They are the only humans who evolved on their own homeworld; the Ancients transplanted every other human race from Terra long ago.
+
+Terra reached jump drive around the year -2431 of the Imperial calendar and soon fought the Interstellar Wars against the Vilani. Terra won and founded the Rule of Man, the Second Imperium, which collapsed into the Long Night. When the Third Imperium rose, Solomani worlds joined it, but a movement claiming Solomani superiority, the Solomani Hypothesis, grew into a political cause. It ended with the Solomani Confederation breaking away and the Solomani Rim War, in which the Imperium captured Terra. Many Solomani still live peacefully inside the Imperium.
+
+@@ Vilani
+kind: species
+aka: Vilani people
+src: Traveller Wiki (wiki.travellerrpg.com), Vilani
+---
+The Vilani are the humans of Vland, transplanted there by the Ancients. They were the first humans to find the jump drive, around -9235 of the Imperial calendar, and they built the First Imperium, the Ziru Sirka, the Grand Empire of Stars, which ruled much of Charted Space for thousands of years.
+
+Vilani culture prizes stability, tradition and order. The First Imperium was run by three great bureaux, merchant houses that each controlled part of the economy, and its people valued consensus and caution so much that their technology barely advanced for millennia. When the Terrans arrived, their brash and inventive style broke the old empire. The Third Imperium is in many ways a Vilani state again: its language of government, many noble families and the megacorporation Sharurshid trace back to the Ziru Sirka.
+
+@@ Darrians
+kind: species
+aka: Darrian
+src: Traveller Wiki (wiki.travellerrpg.com), Darrians
+---
+The Darrians are a minor human race from the Darrian subsector in the Spinward Marches, another group of humans transplanted by the Ancients. They are known for elegant manners and very advanced technology: the Darrian Confederation fields some of the highest tech levels in the Marches.
+
+Their history includes a terrible disaster. Around -924 Darrian scientists experimenting with their star triggered a huge flare that scorched their homeworld and set their civilisation back for centuries, the Maghiz. Survivors rebuilt, and the Darrians remain wary of tampering with stars. In the Frontier Wars they are usually allies of the Imperium.
+
+@@ Geonee
+kind: species
+src: Traveller Wiki (wiki.travellerrpg.com), Geonee
+---
+The Geonee are a minor human race from Shiwonee in the Massilia sector. They founded a small interstellar state before the Vilani arrived and still remember those days with pride, holding fast to ancient formality and ceremony. They are known as solid, stubborn and tradition-bound people.
+
+@@ Suerrat
+kind: species
+src: Traveller Wiki (wiki.travellerrpg.com), Suerrat
+---
+The Suerrat are a minor human race from Ilelish sector. They had a complex hierarchical society before the Vilani came and absorbed much Vilani culture. During the Rebellion, Ilelish under Archduke Dulinor became the heart of a breakaway faction.
+
+@@ Luriani
+kind: species
+src: Traveller Wiki (wiki.travellerrpg.com), Luriani
+---
+The Luriani are a minor human race from Daramm sector, adapted by the Ancients to life in water. They are excellent swimmers who can hold their breath for a long time and are comfortable at sea. Their homeland, the Luriani Cultural Region, is famous for its relaxed people and its love of personal freedom.
+
+@@ Sword Worlders
+kind: species
+aka: Sword Worlds people
+src: Traveller Wiki (wiki.travellerrpg.com), Sword Worlds
+---
+Sword Worlders are a Solomani-descended people who settled the Sword Worlds subsector of the Spinward Marches during the early Third Imperium, naming their worlds after famous swords of legend. Their culture borrows from Germanic and Norse tradition. They are proud, quarrelsome, fiercely independent, and lean towards the Zhodani in the Frontier Wars out of dislike for the Imperium.
+
+@@ Bwap
+kind: species
+aka: Bwaps, Newts
+src: Traveller Wiki (wiki.travellerrpg.com), Bwap
+---
+Bwaps are small amphibious minor race whose skin must stay moist. Their homeworld is in the old Vilani heartland, and they have spread throughout the Imperium as clerks and bureaucrats. Bwaps are obsessed with order, precision and recording everything exactly, which makes them ideal for paperwork. Humans nickname them newts.
+
+@@ Githiaskio
+kind: species
+src: Traveller Wiki (wiki.travellerrpg.com), Githiaskio
+---
+The Githiaskio are an aquatic minor race of the spinward regions. Their outlook is very unlike a human one, and dealing with them takes patience.
+
+@@ Ithklur
+kind: species
+src: Traveller Wiki (wiki.travellerrpg.com), Ithklur
+---
+The Ithklur are a reptilian minor race from the Hive Federation region, large, powerful and quick to anger. The Hivers recruited them as their soldiers, since the Hivers dislike violence themselves. Ithklur warriors make formidable mercenaries.
+
+@@ Virushi
+kind: species
+src: Traveller Wiki (wiki.travellerrpg.com), Virushi
+---
+The Virushi are a huge minor race, far larger than a human and strong enough to crush armour. Despite their size they are gentle, peaceful and stubbornly independent, and they dislike being told what to do. Many of them become doctors or scholars, and a Virushi surgeon is a reassuring sight.
+
+@@ Llellewyloly
+kind: species
+aka: Dandelions
+src: Traveller Wiki (wiki.travellerrpg.com), Llellewyloly
+---
+The Llellewyloly are a minor race of the Spinward Marches whose radial, many-limbed shape earned them the human nickname dandelions. They are known as thoughtful, unhurried people.
+
+@@ Ancients
+kind: species
+aka: The Ancients, Grandfather
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), setting chapters; Traveller Wiki (wiki.travellerrpg.com), Ancients
+---
+The Ancients were a race of enormous power who dominated Charted Space about 300,000 years ago. They moved humans from Terra to dozens of worlds, uplifted the Vargr from Terran canines and left behind ruins and artefacts that still defy understanding. Their civilisation destroyed itself in the Final War, a conflict that left shattered worlds and orbital scars across the region.
+
+Most scholars believe the Ancients were Droyne, or that the Droyne are their degenerate descendants. Their leader is remembered in Droyne lore as Grandfather. Ancient sites are among the most valuable and dangerous discoveries a Traveller can make, and corporations and governments race to claim them.
+
+@@ Sophonts of Charted Space
+kind: topic
+aka: Major races, minor races
+src: Traveller Wiki (wiki.travellerrpg.com), Major Race; Traveller Core Rulebook 2022 (Mongoose Publishing), Aliens and Major Races
+---
+A sophont is any thinking, self-aware being. Charted Space divides them into major races and minor races.
+
+## Major races
+
+A major race is one that developed the jump drive on its own. Historically these are the Aslan, Droyne, Hivers, Humans (Vilani and Solomani), K'kree and Vargr. The Zhodani are human but count as a major human power. The Vargr are the odd case, uplifted rather than evolved, yet they found jump on their own.
+
+## Minor races
+
+A minor race reached space by learning jump from someone else, or has never left its homeworld. There are thousands of them, including the human minor races such as the Darrians, Geonee and Suerrat, and alien minor races such as the Bwap, Virushi and Llellewyloly.
+
+## Human races
+
+The Ancients scattered humans across at least forty worlds. Only Solomani humans evolved on their own homeworld, Terra. All the others, including the Vilani and Zhodani, are transplanted humans who evolved for 300,000 years on their new homes.

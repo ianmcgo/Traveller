@@ -1,0 +1,113 @@
+@@ Jump drive
+kind: item
+aka: Jump, Jumpspace, Jump drives
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Spacecraft Operations; Traveller Wiki (wiki.travellerrpg.com), Jump Drive
+---
+The jump drive is the faster-than-light drive of Traveller. A ship punches into jumpspace and spends about a week there, roughly 168 hours give or take a few, before emerging up to its jump rating in parsecs away. A jump-1 ship can cross one parsec per jump, a jump-2 ship two, and so on up to jump-6 at the highest tech levels.
+
+Jumping takes a lot of fuel: 10% of the ship's tonnage per parsec. Ships must also be well clear of large masses, at least 100 diameters from a world, before they can jump safely. During the week in jump the ship is cut off from the universe, which is why news and messages can only travel as fast as ships do. Misjumps, from bad fuel or poor astrogation, can throw a ship off course or destroy it.
+
+@@ Manoeuvre drive
+kind: item
+aka: M-drive, Thrust
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Spacecraft Operations
+---
+The manoeuvre drive moves ships in normal space by reactionless thrust, rated in gravities (Thrust 1 is 1G). It lets ships cross a star system in hours or days and land on worlds if streamlined. It needs power but no reaction mass.
+
+@@ Gravitics
+kind: item
+aka: Grav, Grav vehicles
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Vehicles chapter
+---
+Gravitics is the technology of controlling gravity, available from tech level 9. It gives artificial gravity on ships, inertial compensators and the grav vehicles such as the air/raft and grav APC that are common across the Imperium.
+
+@@ Tech level
+kind: item
+aka: TL, Tech levels
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), World and Universe Creation
+---
+Tech level, or TL, measures how advanced a world or item is, on a scale from 0 (stone age) to 15 and above. Roughly: TL 1-3 is pre-industrial, TL 4-6 is industrial up to early 20th century, TL 7-8 covers modern Earth and early spaceflight, TL 9 brings the jump drive and gravitics, TL 12 is the typical Imperial level for good equipment, and TL 15 is the best the Imperium can make. Worlds differ wildly, so Travellers can buy wonders on one world that are impossible to repair on the next.
+
+@@ Universal World Profile
+kind: item
+aka: UWP
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), World and Universe Creation
+---
+The Universal World Profile is the short code that describes a world, for example A788899-C. In order it gives the starport class, size, atmosphere, hydrographics, population, government, law level and, after the dash, tech level, each as one digit or letter. Bases and trade codes are listed alongside. See the World and Universe Creation chapter in the Rules for how to roll one.
+
+@@ Starport
+kind: item
+aka: Starports, Starport classes
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), World and Universe Creation
+---
+Starports are graded A (excellent, with shipyards able to build starships) through B, C and D to E (a bare landing area) and X (none). The class sets what fuel, repairs and services are available. Many starports have a highport in orbit and a downport on the surface, and an extraterritorial zone where Imperial law, not local law, applies.
+
+@@ Travel zones
+kind: item
+aka: Amber zone, Red zone
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), World and Universe Creation
+---
+The Travellers' Aid Society warns travellers about dangerous worlds. An Amber zone means travellers should be careful: war, unrest, dangerous wildlife or hostile laws. A Red zone means the world is interdicted and ships are forbidden to land, enforced by the Imperial Navy.
+
+@@ Psionic powers
+kind: item
+aka: Psionic, Psion
+img: p231-0.jpg | A psion
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Psionics chapter
+---
+Psionics are the powers of the mind: telepathy, clairvoyance, telekinesis, awareness and teleportation. Characters test for psionic strength (PSI) and then train talents, spending PSI points to use them. The Zhodani embrace psionics; the Imperium distrusts them since the Psionic Suppressions. The Rules section has the full Psionics chapter.
+
+@@ Anagathics
+kind: item
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Characters chapter
+---
+Anagathics are expensive drugs that slow ageing. Characters can take them during character creation to avoid ageing rolls, but they cost money every term and stopping them suddenly is dangerous.
+
+@@ Low berth
+kind: item
+aka: Low passage, Cold sleep
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Trade chapter
+---
+A low berth is a cryogenic capsule that freezes a passenger for the journey. Low passage is the cheapest way to travel, but there is a real chance of not waking up, and passengers who gamble on low passage are a classic Traveller image. High and middle passage put the passenger in a stateroom instead.
+
+@@ Credits
+kind: item
+aka: Credit, Cr, MCr
+src: Traveller Core Rulebook 2022 (Mongoose Publishing)
+---
+The Imperial credit (Cr) is the currency of the Imperium. KCr means a thousand credits and MCr a million. A starship costs tens of millions of credits, so most Travellers carry a mortgage or work off a debt.
+
+@@ Battle dress
+kind: item
+aka: Powered armour
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Equipment chapter
+---
+Battle dress is full powered armour, a sealed suit that boosts strength and protection to tank-like levels. It is military issue and tightly controlled, and Imperial Marines in battle dress are among the deadliest soldiers in Charted Space.
+
+@@ Meson gun
+kind: item
+aka: Meson guns
+src: Traveller Wiki (wiki.travellerrpg.com), Meson Gun
+---
+A meson gun fires particles that decay at a set distance, so the blast happens inside the target, ignoring armour. Big meson spinal mounts are the main weapon of Imperial capital ships.
+
+@@ Black globe
+kind: item
+aka: Black globe generator
+src: Traveller Wiki (wiki.travellerrpg.com), Black Globe
+---
+A black globe generator wraps a ship in a field that absorbs all energy that hits it, including its own sensor signals. Rare and secret, it appears in Classic Traveller's High Guard as an advanced defence, and some Ancient artefacts work on similar principles.
+
+@@ Fuel and refining
+kind: item
+aka: Refined fuel, Unrefined fuel, Fuel scoop
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), Spacecraft Operations
+---
+Ships burn hydrogen. Refined fuel bought at a good starport is safe. Unrefined fuel, skimmed from gas giants or taken from water with fuel scoops, is free but raises the risk of a misjump unless the ship has fuel processors to purify it. Wilderness refuelling at gas giants is a classic way for poor traders to save money.
+
+@@ Hex map and parsecs
+kind: item
+aka: Parsec, Subsector, Sector
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), World and Universe Creation
+---
+Traveller maps space as flat hex grids where each hex is one parsec (about 3.26 light years). A subsector is 8 by 10 hexes and a sector is 4 by 4 subsectors. A ship's jump rating is how many hexes it can move in one jump.

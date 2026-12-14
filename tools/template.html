@@ -152,8 +152,6 @@ nav .navhome{color:var(--or2);font-weight:700}
 .hbtn:hover{text-decoration:none;border-color:var(--or);transform:translateY(-2px);box-shadow:0 0 24px #f26a2133}
 .hbtn .hi{font-size:34px;color:var(--or2)}.hbtn b{font-size:20px;letter-spacing:1px}.hbtn small{color:var(--mu)}
 .hver{margin-top:30px;color:var(--mu);font-size:12px}
-.lintro{color:var(--mu);max-width:720px}.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:18px}.lcard{display:flex;flex-direction:column;background:linear-gradient(160deg,#1b222c,#11161d);border:1px solid var(--ln);border-top:3px solid var(--or);border-radius:6px;overflow:hidden;color:var(--tx);transition:.15s}.lcard:hover{text-decoration:none;border-color:var(--or);transform:translateY(-2px);box-shadow:0 0 24px #f26a2133}.lcard img{width:100%;height:150px;object-fit:cover;background:#0b0f14}.lcard b{font-size:18px;color:var(--or2);padding:12px 14px 4px}.lcard small{color:var(--mu);padding:0 14px 14px}
-.lore{max-width:820px;margin:0 auto;line-height:1.65}.lore h4{color:var(--or2);font-size:19px;margin:22px 0 8px}.lore li{margin:6px 0}.lnav{margin-bottom:6px}.lpn{display:flex;justify-content:space-between;max-width:820px;margin:30px auto 10px;padding-top:12px;border-top:1px solid var(--ln)}
 .uc{text-align:center;padding:60px 20px}.ucb{display:inline-block;padding:10px 26px;font-weight:800;letter-spacing:.3em;color:#111;background:repeating-linear-gradient(45deg,#f2c94c 0 18px,#222 18px 36px);border-radius:4px;margin-bottom:20px;text-shadow:0 0 6px #f2c94c}
 .uc p{color:var(--mu);max-width:520px;margin:0 auto 20px}
 section.wk{margin:0 0 30px;padding-bottom:6px;border-bottom:1px solid var(--ln)}section.wk h3{color:var(--or2);font-size:22px;margin:0 0 10px}
@@ -174,7 +172,6 @@ ol.steps li{margin:4px 0}
 <div id="lb"><img alt=""></div>
 <script id="book" type="application/json">__BOOK__</script>
 <script id="wiki" type="application/json">__WIKI__</script>
-<script id="lore" type="application/json">__LORE__</script>
 <template id="qr">__QR__</template>
 <script>
 __DICE3D__
@@ -183,7 +180,7 @@ __DICE3D__
 __CHARGEN__
 </script>
 <script>
-const WIKI=JSON.parse(document.getElementById('wiki').textContent);const LORE=JSON.parse(document.getElementById('lore').textContent);
+const WIKI=JSON.parse(document.getElementById('wiki').textContent);
 const WU=[];Object.entries(WIKI).forEach(([c,ss])=>ss.forEach(s=>WU.push({w:1,c:+c,id:s.id,n:s.t,t:s.h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ')})));
 const VERSION="__VERSION__",BUILT="__BUILT__";
 const B=JSON.parse(document.getElementById('book').textContent);
@@ -221,13 +218,9 @@ function goPage(n){const p=byP[n];if(!p)return;const w=wikiAt(n);if(w){location.
 function showHome(){main.innerHTML=`<div class="home"><div class="hlogo">TRAVELLER</div><div class="hsub">Solo Companion</div><div class="hgrid">
 <a class="hbtn" href="#chargen"><span class="hi">&#9737;</span><b>Character Generator</b><small>Roll up a Traveller, term by term</small></a>
 <a class="hbtn" href="#rules"><span class="hi">&#9776;</span><b>Rules</b><small>Quick reference and rules summaries</small></a>
-<a class="hbtn" href="#wiki"><span class="hi">&#10022;</span><b>Wiki</b><small>Lore of Charted Space</small></a>
+<a class="hbtn" href="wiki.html"><span class="hi">&#10022;</span><b>Wiki</b><small>Encyclopedia of Traveller</small></a>
 <a class="hbtn" href="#dice"><span class="hi">&#9856;</span><b>Dice Roller</b><small>3D dice, Boon and Bane, Effect</small></a>
 </div><div class="hver">v${VERSION} · ${fmt}</div></div>`;window.scrollTo(0,0)}
-function showWiki(h){const id=(h||'').split('/')[1];const a=LORE.find(x=>x.id===id);
-if(!a){main.innerHTML=`<h2 class="ch">Wiki</h2><p class="lintro">The lore of Charted Space: the setting, its peoples, ships and worlds, gathered from the Core Rulebook.</p><div class="lgrid">${LORE.map(x=>`<a class="lcard" href="#wiki/${x.id}">${x.img?`<img src="assets/images/${x.img}" alt="" loading="lazy">`:''}<b>${x.t}</b><small>${x.b}</small></a>`).join('')}</div>`;window.scrollTo(0,0);return}
-const k=LORE.indexOf(a),pv=LORE[k-1],nx=LORE[k+1];
-main.innerHTML=`<div class="lnav"><a href="#wiki">&#8592; All topics</a></div><h2 class="ch">${a.t}</h2><article class="lore">${a.img?`<img class="wimg" src="assets/images/${a.img}" alt="">`:''}${a.h}</article><div class="lpn">${pv?`<a href="#wiki/${pv.id}">&#8592; ${pv.t}</a>`:'<span></span>'}${nx?`<a href="#wiki/${nx.id}">${nx.t} &#8594;</a>`:'<span></span>'}</div>`;window.scrollTo(0,0)}
 function careerBrowser(el){const draw=id=>{const c=CBY[id];const as=c.assign;const rk=a=>(c.ranks[a.id]||c.ranks.all);
 const tab=(title,rows)=>`<table><tr class="hd"><td>1D</td><td>${title}</td></tr>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${r}</td></tr>`).join('')}</table>`;
 let h=`<p class="cdesc">${c.desc}</p><p><b>Qualification:</b> ${c.qual?`${c.qual[0].replace('|',' or ')} ${c.qual[1]}+, DM-1 per previous career${c.ageDM?`, DM${c.ageDM[1]} if age ${c.ageDM[0]}+`:''}${c.autoQual?`; automatic with ${c.autoQual[0]} ${c.autoQual[1]}+`:''}`:'none'}${c.comm?` · <b>Commission:</b> ${c.comm[0]} ${c.comm[1]}+`:''}</p>`;
@@ -279,7 +272,7 @@ const show=()=>{$('#dout').innerHTML=out;$('#dlog').insertAdjacentHTML('afterbeg
 roll3D({waves,sum,good,again:()=>roll()}).then(ok=>{show()})}
 function route(){const h=decodeURIComponent(location.hash.slice(1));curTerms=curTerms||[];
 const rules=!(!h||h==='home'||h==='dice'||h==='chargen'||h.startsWith('wiki'));document.body.classList.toggle('nonav',!rules);document.body.classList.toggle('athome',!h||h==='home');
-if(!h||h==='home')return showHome();if(h==='rules'||h==='qr')return showQR();if(h.startsWith('wiki'))return showWiki(h);if(h==='dice')return showDice();if(h==='chargen')return showChargen();if(h==='gallery')return showGallery();if(h==='front')return showFront();
+if(!h||h==='home')return showHome();if(h==='rules'||h==='qr')return showQR();if(h.startsWith('wiki')){location.replace('wiki.html');return}if(h==='dice')return showDice();if(h==='chargen')return showChargen();if(h==='gallery')return showGallery();if(h==='front')return showFront();
 let m=h.match(/^c(\d+)(?:\/(.+))?/);if(m)return showCh(+m[1],m[2]);showQR()}
 document.addEventListener('click',e=>{const t=e.target;
 if(t.classList.contains('pl')&&t.dataset.p){e.preventDefault();curTerms=[];goPage(+t.dataset.p)}

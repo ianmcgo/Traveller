@@ -1,0 +1,108 @@
+@@ Traveller novels and fiction
+kind: topic
+aka: Traveller fiction, Novels
+src: Traveller Wiki (wiki.travellerrpg.com), Novel
+---
+Traveller has inspired a modest shelf of fiction, from GDW-era novelettes to Marc Miller's own novel. This list follows the Traveller Wiki's fiction list, which is the most complete public list I could find; it is probably not every story ever written.
+
+| Year | Title | Author | Era or edition | Notes |
+| --- | --- | --- | --- | --- |
+| 1993 | Again, Oytritsyu'aby | Charles E. Gannon | The New Era | Novelette |
+| 1993 | Count or Country | Charles E. Gannon | The New Era | Novelette |
+| 1993 | The Trap of Triton | Gary A. Kalin | The New Era | Novelette |
+| 1995 | The Intendant | Gregory P. Lee | The New Era | Novel |
+| 1995 | Death of Wisdom | Paul Brunette | The New Era | Book 1 of a trilogy |
+| 1995 | To Dream of Chaos | Paul Brunette | The New Era | Book 2 of the trilogy |
+| 1998 | Gateway to the Stars | Pierce Askegren | Marc Miller's Traveller | Novel |
+| 2004 | Diaspora Phoenix | Martin J. Dougherty | Third Imperium | Novel |
+| 2005 | The Force of Destiny | Dale Kemper | Third Imperium | Novel |
+| 2006 | Tales of the New Era 1: Yesterday's Hero | Martin J. Dougherty | The New Era | Novel |
+| 2010 | The Backwards Mask | Paul Brunette | The New Era | Book 3 of the trilogy |
+| 2011 | The Backwards Mask (alternate version) | Matthew Carson | The New Era | Alternate book 3 |
+| 2012 | A Long Way Home: Tales of Congressional Space | Terrance McInnes | Third Imperium | Stories |
+| 2014 | Shadow of the Storm | Martin J. Dougherty | Third Imperium (Solomani Rim) | Novel |
+| 2015 | Agent of the Imperium | Marc Miller | Third Imperium | Novel |
+| 2016 on | Ol' Doris | Samuel Budak | Third Imperium | Short fiction |
+
+The wiki also lists Fate of the Kinunir and The Usual Suspects (a Cirque tie-in) as Traveller fiction. Outside the official settings, Jefferson Swycaffer wrote several novels in his own Concordat universe, which grew out of his Traveller campaign, and Gregory P. Lee has credited Traveller as an influence on his Laughing Lip series.
+
+Short fiction has also appeared for decades in the Journal of the Travellers' Aid Society, Challenge, the Travellers' Digest and Mongoose's Journal volumes.
+
+@@ Agent of the Imperium
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), Agent of the Imperium; Traveller Wiki (wiki.travellerrpg.com), Novel
+---
+Agent of the Imperium is Marc Miller's own Traveller novel, published in 2015. It follows Jonathan Bland, a special agent of the Emperor who is kept in cold storage and woken only when the Imperium faces a problem that needs his authority. Across centuries of Imperial history he deals with crises few others ever learn about. It gives an insider's view of how Miller sees the Third Imperium.
+
+@@ Death of Wisdom
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), Death of Wisdom; Traveller Wiki (wiki.travellerrpg.com), Novel
+---
+Death of Wisdom (1995) by Paul Brunette is the first of a trilogy of Traveller: The New Era novels, followed by To Dream of Chaos and The Backwards Mask. It is set in the wreckage of the Imperium after Virus.
+
+@@ Shadow of the Storm
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), Shadow of the Storm; Traveller Wiki (wiki.travellerrpg.com), Novel
+---
+Shadow of the Storm (2014) by Martin J. Dougherty is a novel set in the Solomani Rim of the Third Imperium, published by Far Future Enterprises and listed among the Traveller5 era products.
+
+@@ Diaspora Phoenix
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), Diaspora Phoenix
+---
+Diaspora Phoenix (2004) by Martin J. Dougherty is a Traveller novel set in the Diaspora sector.
+
+@@ Traveller Core Rulebook 2022
+kind: book
+aka: Core Rulebook Update 2022, Core Rulebook
+img: p000-0.jpg | Cover of the 2022 Core Rulebook
+src: Traveller Core Rulebook 2022 (Mongoose Publishing); Traveller Wiki (wiki.travellerrpg.com), Mongoose 2nd: Core Rulebook Update 2022
+---
+The Traveller Core Rulebook Update 2022 is Mongoose Publishing's revised printing of the second edition core rules, and the book this app is built on. It holds everything needed to play: characteristics and careers, skills, combat, encounters and dangers, equipment and vehicles, spacecraft design, operations and combat, common spacecraft, psionics, trade, and world and universe creation, with an introduction to the Third Imperium.
+
+The Rules section of this app summarises every chapter, and the Character Generator follows its careers and tables.
+
+@@ The Pirates of Drinax
+kind: book
+img: p264-0.jpg | The Pirates of Drinax
+src: Traveller Wiki (wiki.travellerrpg.com), Mongoose 2nd Books
+---
+The Pirates of Drinax is Mongoose's huge sandbox campaign in the Trojan Reach. The Travellers are given a commerce raider by the fallen kingdom of Drinax and must use piracy and diplomacy to rebuild its old empire. First published for the first Mongoose edition, it was expanded for the second into a set of books covering the region, its ships and many separate adventures.
+
+@@ Deepnight Revelation
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), Mongoose 2nd Books
+---
+Deepnight Revelation is a Mongoose second-edition campaign of exploration. The Travellers crew the research ship Deepnight Endeavour on a years-long mission across the Great Rift and into unknown space to investigate a mystery that threatens Charted Space. It spans a boxed set and a long series of books.
+
+@@ High Guard
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), High Guard (book); Traveller Wiki (wiki.travellerrpg.com), Mongoose 2nd: High Guard Update 2022
+---
+High Guard is the classic Traveller book of starship design and naval careers. It first appeared as Classic Traveller Book 5 in 1979 and gave the game big warships and fleet battles. Mongoose has published versions for both its editions, most recently High Guard Update 2022, the full spacecraft design system for the current rules.
+
+@@ Mercenary
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), Mercenary (book)
+---
+Mercenary was Classic Traveller Book 4 (1978), expanding army and marine careers and adding rules for mercenary tickets, small-unit combat and military campaigns. Mercenary work became one of the classic Traveller campaign types, and Mongoose reused the title for its first career book.
+
+@@ The Traveller Adventure
+kind: book
+src: Traveller Wiki (wiki.travellerrpg.com), The Traveller Adventure
+---
+The Traveller Adventure (1983) is a long GDW campaign book for Classic Traveller set in the Spinward Marches. The Travellers crew the ship March Harrier and get caught up in a chain of linked adventures involving an Aslan friend's quest and much more. It is often named as one of the best Traveller campaigns ever written, and Mongoose remade it as Aramis: The Traveller Adventure.
+
+@@ Journal of the Travellers' Aid Society
+kind: book
+aka: JTAS
+src: Traveller Wiki (wiki.travellerrpg.com), Journal of the Travellers' Aid Society
+---
+The Journal of the Travellers' Aid Society was GDW's Traveller magazine, published from 1979 for 24 issues before becoming Challenge. It carried new rules, adventures, ships, library data and fiction. The name has been revived several times, most recently by Mongoose as a series of second-edition volumes.
+
+@@ 2300 AD
+kind: book
+aka: Traveller: 2300
+src: Traveller Wiki (wiki.travellerrpg.com), 2300 AD
+---
+2300 AD is GDW's hard science fiction role-playing game, first published in 1986 as Traveller: 2300 even though it has no connection to the Traveller setting. It is set in the year 2300 in a near future where nations colonise nearby stars with a slow stutterwarp drive. It was renamed 2300 AD in 1988 to avoid confusion, and Mongoose later published a version using Traveller rules.

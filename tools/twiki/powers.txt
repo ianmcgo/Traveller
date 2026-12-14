@@ -1,0 +1,189 @@
+@@ Third Imperium
+kind: faction
+aka: Imperium, The Imperium, The Third Imperium
+tag: Human empire, 11,000 worlds
+img: p252-0.jpg | An Imperial noble
+src: Traveller Core Rulebook 2022 (Mongoose Publishing), setting chapters; Traveller Wiki (wiki.travellerrpg.com), Third Imperium
+---
+The Third Imperium is the great human empire at the centre of Charted Space and the default home of Traveller campaigns. Founded by Cleon I in year 0, by 1105 it spans hundreds of subsectors and some eleven thousand worlds.
+
+## How it works
+
+The Imperium is huge and communication is slow, since no message travels faster than a starship. So the Imperium rules lightly. It controls the space between the stars, while each world largely governs itself. Imperial law covers trade, interstellar relations and a few basics; local law covers everything else. A world can be a democracy, a dictatorship or a theocracy and still be a loyal member.
+
+## Who runs it
+
+The Emperor sits on the Iridium Throne on Capital. Below the throne is the nobility, from archdukes and dukes who govern domains and sectors down to barons and knights. Nobles sit in the Moot, the Imperial council. The Imperial Navy guards the space lanes, the Scout Service explores and carries mail, and the great megacorporations dominate the economy.
+
+## Neighbours
+
+The Imperium borders the Zhodani Consulate, the Vargr Extents, the Aslan Hierate, the Solomani Confederation, the Two Thousand Worlds and the Hive Federation.
+
+@@ Zhodani Consulate
+kind: faction
+tag: Psionic human state, spinward of the Imperium
+src: Traveller Wiki (wiki.travellerrpg.com), Zhodani Consulate
+---
+The Zhodani Consulate is the human state of the Zhodani, spinward of the Imperium. It is old, stable and ruled by a psionic nobility through councils. The Thought Police watch for disloyal thoughts and help people with their problems before they become crimes. The Consulate is the Imperium's main rival in the Spinward Marches and has fought it in five Frontier Wars.
+
+@@ Aslan Hierate
+kind: faction
+tag: Clan confederation of the Aslan
+src: Traveller Wiki (wiki.travellerrpg.com), Aslan Hierate
+---
+The Aslan Hierate is the realm of the Aslan, rimward of the Spinward Marches and Trojan Reach. It has no central government in the human sense: thousands of clans hold their own worlds, bound by tradition, honour and the Tlaukhu, the council of the twenty-nine great clans. Landless younger sons keep pushing its borders outward.
+
+@@ Vargr Extents
+kind: faction
+tag: Hundreds of Vargr states
+src: Traveller Wiki (wiki.travellerrpg.com), Vargr Extents
+---
+The Vargr Extents is the name for the area of Vargr space coreward of the Imperium. It is not a state but a patchwork of hundreds of Vargr governments, corporations and pirate bands, constantly rising and falling with the charisma of their leaders.
+
+@@ Solomani Confederation
+kind: faction
+tag: Human state centred on Solomani worlds
+src: Traveller Wiki (wiki.travellerrpg.com), Solomani Confederation
+---
+The Solomani Confederation is the state of Solomani humans rimward of the Imperium, founded by the Solomani movement, which believed Solomani humans should rule. It lost the Solomani Rim War and Terra itself, but remains a large power and an uneasy neighbour.
+
+@@ Two Thousand Worlds
+kind: faction
+tag: Empire of the K'kree
+src: Traveller Wiki (wiki.travellerrpg.com), Two Thousand Worlds
+---
+The Two Thousand Worlds is the K'kree empire, trailing-rimward of the Imperium. Its herds are ruled from Kirur, and its herbivore society treats meat-eating races with deep suspicion.
+
+@@ Hive Federation
+kind: faction
+tag: Hiver-led federation of many races
+src: Traveller Wiki (wiki.travellerrpg.com), Hive Federation
+---
+The Hive Federation is the Hivers' realm trailing of the Imperium. It includes many client races that the Hivers have patiently guided, and it prefers manipulation and diplomacy to war, using Ithklur soldiers when it must fight.
+
+@@ Julian Protectorate
+kind: faction
+tag: Human and Vargr alliance
+src: Traveller Wiki (wiki.travellerrpg.com), Julian Protectorate
+---
+The Julian Protectorate is a loose alliance of human and Vargr states coreward-trailing of the Imperium. It fought the Imperium to a standstill in the Julian War and remains independent.
+
+@@ Sword Worlds Confederation
+kind: faction
+tag: Small Solomani-descended state in the Marches
+src: Traveller Wiki (wiki.travellerrpg.com), Sword Worlds Confederation
+---
+The Sword Worlds Confederation is a small, warlike human state inside the Spinward Marches, founded by Solomani-descended settlers who named their worlds after legendary swords. It usually sides with the Zhodani against the Imperium.
+
+@@ Darrian Confederation
+kind: faction
+tag: High-tech human state in the Marches
+src: Traveller Wiki (wiki.travellerrpg.com), Darrian Confederation
+---
+The Darrian Confederation is a small, very advanced human state in the Spinward Marches and usually an Imperial ally in the Frontier Wars.
+
+@@ Imperial Navy
+kind: group
+aka: Navy of the Imperium
+src: Traveller Wiki (wiki.travellerrpg.com), Imperial Navy; Traveller Core Rulebook 2022 (Mongoose Publishing), Careers chapter
+---
+The Imperial Navy guards the space between the stars, the part of the Imperium the Emperor directly controls. It fights wars, hunts pirates and protects trade. There are several layers: the Imperial Navy proper, with its great battle fleets, and subsector and planetary navies paid for locally. Former naval officers are common among Travellers. See the Navy career for how to play one.
+
+@@ Imperial Interstellar Scout Service
+kind: group
+aka: IISS, Scout Service, Scouts
+src: Traveller Wiki (wiki.travellerrpg.com), Imperial Interstellar Scout Service
+---
+The Scout Service explores and maps new space, surveys worlds and runs the express boat network that carries Imperial mail. Scouts are known as independent and resourceful. Retired scouts often keep a Type-S Scout/Courier on detached duty, which is why so many Traveller groups start with one. See the Scout career and the Scout/Courier page.
+
+@@ Imperial Marines
+kind: group
+aka: Marines
+src: Traveller Wiki (wiki.travellerrpg.com), Imperial Marines
+---
+The Imperial Marines are the Navy's soldiers: they fight boarding actions, defend ships and stations and strike planets from orbit. They are proud, tough and famous for their battle dress. See the Marine career.
+
+@@ Imperial Army
+kind: group
+src: Traveller Wiki (wiki.travellerrpg.com), Imperial Army
+---
+The Imperial Army handles ground warfare when the Navy and Marines have secured orbit. Most armies in the Imperium are actually raised by individual worlds; the Imperial Army proper is smaller than its name suggests. See the Army career.
+
+@@ Travellers' Aid Society
+kind: group
+aka: TAS
+src: Traveller Wiki (wiki.travellerrpg.com), Travellers' Aid Society
+---
+The Travellers' Aid Society is a private club with hostels at starports across the Imperium. Members get safe lodging, news, rumours and a free middle passage ticket every two months, which can be sold. Membership is expensive and sometimes earned as a mustering-out benefit. The Society also rates worlds as Amber or Red zones to warn travellers of danger, and its Journal gave its name to the Traveller magazine.
+
+@@ Imperial Nobility
+kind: group
+aka: Nobility, Moot
+src: Traveller Wiki (wiki.travellerrpg.com), Imperial Nobility
+---
+The Imperial nobility runs the Imperium. Ranks run from knight and baronet up through baron, marquis, viscount, count and duke to archduke, roughly matching Social Standing B and up. High nobles govern subsectors and sectors; lower ones are rewarded for service or hold ceremonial fiefs. Nobles sit in the Moot, which advises the Emperor. See the Noble career.
+
+@@ Megacorporations
+kind: group
+aka: Megacorporation
+src: Traveller Wiki (wiki.travellerrpg.com), Megacorporation
+---
+Megacorporations are the giant companies that operate across the whole Imperium, many owned partly by the Imperial family and nobility. In 1105 the best known include General Products, Instellarms, Ling-Standard Products, Makhidkarun, Naasirka, Sharurshid, SuSAG, Tukera Lines, Zirunkariish, Delgado Trading, Hortalez et Cie and GSbAG. They are frequent patrons, employers and villains for Travellers.
+
+@@ Tukera Lines
+kind: group
+src: Traveller Wiki (wiki.travellerrpg.com), Tukera Lines
+---
+Tukera Lines is a megacorporation that runs the Imperium's biggest passenger and freight shipping network. Its huge liners and armed merchants dominate main trade routes, and it is not above using unfriendly tactics against smaller competitors.
+
+@@ Ling-Standard Products
+kind: group
+aka: LSP
+src: Traveller Wiki (wiki.travellerrpg.com), Ling-Standard Products
+---
+Ling-Standard Products is a megacorporation that makes everything from starships to consumer goods, mining equipment to vehicles. It is a major presence in the Spinward Marches.
+
+@@ General Products
+kind: group
+src: Traveller Wiki (wiki.travellerrpg.com), General Products
+---
+General Products is a megacorporation known for vehicles, robots and starship components sold across the Imperium.
+
+@@ Instellarms
+kind: group
+src: Traveller Wiki (wiki.travellerrpg.com), Instellarms
+---
+Instellarms is the megacorporation that sells arms, including to private buyers and mercenaries. It also has a reputation for quietly encouraging the wars that it supplies.
+
+@@ Sharurshid
+kind: group
+src: Traveller Wiki (wiki.travellerrpg.com), Sharurshid
+---
+Sharurshid is a megacorporation descended from one of the old Vilani bureaux of the First Imperium. It deals in trade, especially luxury goods, and keeps many of its ancient traditions.
+
+@@ Psionics Institute
+kind: group
+aka: Psionics Institutes
+src: Traveller Wiki (wiki.travellerrpg.com), Psionics Institute; Traveller Core Rulebook 2022 (Mongoose Publishing), Psionics chapter
+---
+The Psionics Institute is a secret network that trains psions in the Imperium. Before the Psionic Suppressions such institutes worked openly; now they hide, testing and training only those they trust. A Traveller who wants to test for psionics usually has to find one first. See the Psion career.
+
+@@ Thought Police
+kind: group
+aka: Tavrchedl'
+src: Traveller Wiki (wiki.travellerrpg.com), Tavrchedl'
+---
+The Thought Police, or Tavrchedl', are the Zhodani psionic police. They read minds to find crime and dissent before it happens, and to the Zhodani they are helpers who fix problems early. To Imperial citizens they are the stuff of nightmares.
+
+@@ Ine Givar
+kind: group
+src: Traveller Wiki (wiki.travellerrpg.com), Ine Givar
+---
+The Ine Givar is an anti-Imperial terrorist and rebel movement in the Spinward Marches, quietly supported by the Zhodani. It is a classic antagonist for Travellers in the Marches.
+
+@@ Express Boat Network
+kind: group
+aka: X-boat, X-boats, Xboat
+src: Traveller Wiki (wiki.travellerrpg.com), Express Boat
+---
+The express boat network, run by the Scout Service, carries messages across the Imperium. X-boats are small, fast jump-4 couriers that jump from station to station along set routes, handing their message files to a fresh boat at each stop. Even so, news can take a year or more to cross the Imperium, which is why local nobles have so much freedom.

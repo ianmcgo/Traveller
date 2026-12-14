@@ -12,7 +12,7 @@ Current version: 1.7.0 (2026-12-14). Read only the design/ file you need.
 | design/roadmap.md | Planning the next phase of the solo webapp |
 | design/dice3d.md | Changing the 3D dice or calling them from other tools |
 | design/chargen.md | Character generator, career data, chargen rules tables |
-| design/lore-wiki.md | Lore Wiki topics and format |
+| design/lore-wiki.md | Traveller Wiki (wiki.html): build, page sources, page format, adding supplements |
 | design/wiki-content.md | Rewritten rules chapters, lore files, career browser |
 | design/changelog.md | Version history; add an entry on every update |
 

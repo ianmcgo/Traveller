@@ -1,0 +1,93 @@
+@@ Kinunir
+kind: vehicle
+aka: Kinunir class, Kinunir-class battle cruiser
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Kinunir
+---
+The Kinunir is a 1,200-ton Imperial battle cruiser class from the early days of Classic Traveller. GDW's first numbered adventure, The Kinunir (1979), is built around the class and the fate of one of its ships, and the novel Fate of the Kinunir returns to it. The class was meant for patrol and showing the flag on the frontier but proved troubled in service.
+
+@@ Azhanti High Lightning
+kind: vehicle
+aka: Azhanti High Lightning class, AHL
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Azhanti High Lightning; Traveller Wiki (wiki.travellerrpg.com), Lightning Class Cruisers
+---
+The Azhanti High Lightning class is a 60,000-ton Imperial Navy cruiser, one of the Lightning family of fleet intruders. Its long hull was the setting of the GDW board game Azhanti High Lightning (1980), a detailed game of shipboard combat with full deck plans, and of Classic Traveller Supplement 5, Lightning Class Cruisers.
+
+@@ Tigress
+kind: vehicle
+aka: Tigress class, Tigress-class dreadnought
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Tigress
+---
+The Tigress class is a 500,000-ton dreadnought, one of the largest and most powerful warships of the Imperial Navy. Ships like this anchor the battle fleets that decide the Frontier Wars, armed with a huge meson spinal mount.
+
+@@ Plankwell
+kind: vehicle
+aka: Plankwell class, Plankwell-class dreadnought
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Plankwell
+---
+The Plankwell class is a 200,000-ton Imperial dreadnought, an older but still powerful battleship design common in frontier fleets.
+
+@@ Gazelle
+kind: vehicle
+aka: Gazelle class, Gazelle-class close escort, Close escort
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Gazelle Class Close Escort
+---
+The Gazelle is a 400-ton close escort, a fast, well-armed small warship used by the Imperial Navy to guard convoys and patrol. Surplus Gazelles in private hands are popular with mercenaries and the occasional lucky Traveller. Traveller5 has a whole book on the class.
+
+@@ Broadsword
+kind: vehicle
+aka: Broadsword class
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Broadsword
+---
+The Broadsword is an 800-ton mercenary cruiser design, the ship of Classic Traveller Adventure 7, Broadsword (1982). Big enough to carry a mercenary company and its vehicles, it is the archetypal ship for a mercenary campaign. The core rulebook's Mercenary Cruiser fills the same role.
+
+@@ Leviathan
+kind: vehicle
+aka: Leviathan class merchant cruiser
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Leviathan
+---
+The Leviathan is a 1,800-ton merchant cruiser built for long trading expeditions beyond the frontier. Classic Traveller Adventure 4, Leviathan (1980), sends one on a trading and exploring voyage into the Outrim Void past the Spinward Marches.
+
+@@ Annic Nova
+kind: vehicle
+tag: Unique starship
+src: Traveller Wiki (wiki.travellerrpg.com), Annic Nova
+---
+The Annic Nova is a mysterious derelict starship found in Classic Traveller Double Adventure 1. Its strange design and baffling equipment make exploring it a puzzle, and it has become one of the most discussed ships in the game's history. Mongoose published a new version of the adventure.
+
+@@ March Harrier
+kind: vehicle
+tag: Unique starship
+src: Traveller Wiki (wiki.travellerrpg.com), The Traveller Adventure
+---
+The March Harrier is the free trader the Travellers crew in The Traveller Adventure (1983), the classic GDW campaign in the Spinward Marches.
+
+@@ Express boat
+kind: vehicle
+aka: X-boat ship, Express boats
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Express Boat
+---
+The express boat is a 100-ton jump-4 message ship of the Scout Service. It has jump drive but almost no manoeuvre drive, so it relies on tenders to move it around a system between jumps. A single pilot rides it through each jump to the next X-boat station. See the Express Boat Network page.
+
+@@ Beowulf
+kind: vehicle
+aka: Beowulf class, Beowulf-class free trader
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Beowulf class Free Trader
+---
+The Beowulf is the classic Type A free trader of Classic Traveller, the 200-ton tramp merchant that countless Traveller groups have crewed. The current Free Trader in the core rulebook is its descendant. GURPS Traveller published full deck plans for it.
+
+@@ Empress Marava
+kind: vehicle
+aka: Empress Marava class, Far trader
+tag: Starship class
+src: Traveller Wiki (wiki.travellerrpg.com), Empress Marava class Far Trader
+---
+The Empress Marava is a Type A2 far trader: a 200-ton merchant with jump-2, trading cargo space for range. It lets small traders reach markets that jump-1 ships cannot. The core rulebook's Far Trader fills the same role.

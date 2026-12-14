@@ -1,0 +1,103 @@
+@@ Cleon I
+kind: person
+aka: Cleon Zhunastu
+src: Traveller Wiki (wiki.travellerrpg.com), Cleon I
+---
+Cleon Zhunastu was president of the Sylean Federation who proclaimed himself Emperor Cleon I in year 0, founding the Third Imperium. A brilliant organiser, he joined Sylean economic power to the leftover Vilani bureaucracy and drew worlds in by trade, treaty and, when needed, force. The Imperial calendar counts from his proclamation.
+
+@@ Strephon
+kind: person
+aka: Emperor Strephon, Strephon Aella Alkhalikoi
+src: Traveller Wiki (wiki.travellerrpg.com), Strephon
+---
+Strephon Aella Alkhalikoi is the Emperor of the Third Imperium in the default Traveller setting of 1105. He is generally seen as capable and well-meaning, more modern in outlook than many nobles. In 1116 Archduke Dulinor assassinates him in the throne room, starting the Rebellion. In GURPS Traveller's alternate timeline he survives.
+
+@@ Dulinor
+kind: person
+aka: Dulinor Astrin Ilethian, Archduke Dulinor
+src: Traveller Wiki (wiki.travellerrpg.com), Dulinor
+---
+Dulinor was Archduke of Ilelish. In 1116 he killed Emperor Strephon, invoking the ancient right of assassination, which says that whoever kills the emperor may claim the throne. Few accepted his claim, and his act shattered the Imperium into the factions of the Rebellion, with Dulinor ruling his own breakaway state, the Federation of Ilelish.
+
+@@ Lucan
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Lucan
+---
+Lucan was Strephon's nephew who seized the Iridium Throne on Capital after the assassination. He became one of the main faction leaders of the Rebellion and is remembered as erratic and paranoid, though he held the core of the Imperium together for years.
+
+@@ Margaret
+kind: person
+aka: Margaret Paula Alkhalikoi
+src: Traveller Wiki (wiki.travellerrpg.com), Margaret
+---
+Margaret was a member of the imperial family who claimed the throne during the Rebellion. Her faction was one of the strongest of the war and was backed by Solomani interests.
+
+@@ Norris
+kind: person
+aka: Archduke Norris, Norris Aella Aledon
+src: Traveller Wiki (wiki.travellerrpg.com), Norris
+---
+Norris is the Archduke of the Domain of Deneb, the region that contains the Spinward Marches. During the Fifth Frontier War he was given wide powers to defend the frontier, and during the Rebellion he kept the Domain together as a semi-independent but loyal region. Norris is a major figure for any Spinward Marches campaign.
+
+@@ Arbellatra
+kind: person
+aka: Empress Arbellatra, Arbellatra Alkhalikoi
+src: Traveller Wiki (wiki.travellerrpg.com), Arbellatra
+---
+Arbellatra was the grand admiral who made her name defending the Spinward Marches in the First Frontier War and then ended the Civil War in 622. Named regent, she was later crowned empress and founded the Alkhalikoi dynasty that still rules in 1105.
+
+@@ Marc Miller
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Marc Miller
+---
+Marc Miller is the creator of Traveller. A co-founder of Game Designers' Workshop, he wrote the original 1977 game and guided Classic Traveller and MegaTraveller. He returned with Marc Miller's Traveller (T4) in 1996 and published Traveller5 in 2013 through his company Far Future Enterprises, which holds the rights to the game and licenses it to Mongoose Publishing. He also wrote the novel Agent of the Imperium.
+
+@@ Frank Chadwick
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Frank Chadwick
+---
+Frank Chadwick was a founder of Game Designers' Workshop and a prolific designer. He worked on Traveller from the start and led many GDW games, including 2300 AD, Twilight: 2000 and much of Traveller: The New Era.
+
+@@ Loren Wiseman
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Loren Wiseman
+---
+Loren Wiseman was a GDW founder who edited the Journal of the Travellers' Aid Society and wrote a great deal of early Traveller material. He later edited the GURPS Traveller line for Steve Jackson Games. He died in 2017.
+
+@@ John Harshman
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), John Harshman
+---
+John Harshman was one of the early GDW designers who contributed to Classic Traveller, including work on the Spinward Marches and Imperial setting.
+
+@@ Joe Fugate
+kind: person
+aka: Joe D. Fugate
+src: Traveller Wiki (wiki.travellerrpg.com), Joe Fugate
+---
+Joe Fugate led Digest Group Publications, the company behind the Travellers' Digest magazine and the design work for MegaTraveller. Digest Group's handbooks, from 101 Vehicles to the World Builder's Handbook, set a new standard for detail in Traveller.
+
+@@ Martin Dougherty
+kind: person
+aka: Martin J. Dougherty
+src: Traveller Wiki (wiki.travellerrpg.com), Martin Dougherty
+---
+Martin J. Dougherty is a British writer who has written many Traveller books across several editions, especially for Mongoose, and Traveller fiction including Diaspora Phoenix and Shadow of the Storm.
+
+@@ Matthew Sprange
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Mongoose Publishing
+---
+Matthew Sprange founded Mongoose Publishing and leads its Traveller line, including both Mongoose editions and the 2022 update.
+
+@@ Jennell Jaquays
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Classic Traveller
+---
+Jennell Jaquays was a game designer and artist who contributed art and writing to early Traveller and many other games. She died in 2024.
+
+@@ David Deitrick
+kind: person
+src: Traveller Wiki (wiki.travellerrpg.com), Classic Traveller
+---
+David Deitrick was one of the best-known Classic Traveller artists, whose ship and character art defined the look of the setting in the 1980s.

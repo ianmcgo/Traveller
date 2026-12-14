@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 - 2026-12-14
+- New Traveller Wiki (wiki.html) modelled on the Warpath wiki: 201 pages with index, search, auto-links, references and card lists.
+- Editions: a page for each of 10 editions (Classic to Mongoose 2nd Edition) with history and book lists (core, supplements, adventures, modules, magazines, plus every other title the Traveller Wiki lists).
+- Encyclopedia: 36 ships and small craft, 19 aliens and peoples, 14 careers, 17 history pages with a timeline, 16 people, 22 places, 10 interstellar powers, 16 organisations, 17 technology pages, 12 books and a fiction list.
+- Home Wiki button opens the new wiki; the old in-app lore pages moved into it as Setting overviews.
+
 ## 1.7.0 - 2026-12-14
 - Lore Wiki replaces the under-construction page: 9 illustrated topics (Charted Space, Aliens, Psionics, Starships and Jump, Ship Classes, Vehicles, Worlds/Starports/Law, Creatures, People and Society) with previous/next links.
 - Yacht (21 tons) and lab ship (3 tons) cargo added to the ship benefits; quirk Military 2 is -1 Hull as printed.
