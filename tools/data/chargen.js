@@ -13,7 +13,7 @@ const cdm=v=>v<=0?-3:v<=2?-2:v<=5?-1:v<=8?0:v<=11?1:v<=14?2:3;
 const hex=v=>v<10?String(v):'ABCDEFGHJKLMNPQRSTUVWXYZ'[v-10]||'?';
 const cr=n=>'Cr'+Number(n).toLocaleString();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function newS(){return{v:1,name:'',home:'',ch:{STR:7,DEX:7,END:7,INT:7,EDU:7,SOC:7},psi:null,psiOK:false,sk:{},age:18,terms:0,edu:null,careers:[],cur:null,log:[],cash:0,cashRolls:0,shares:0,items:[],assoc:[],pension:0,debt:0,draftUsed:false,forcePrison:false,forceDrift:false,qualDM:0,gradDM:{},commDM:0,lastLeft:null,crisis:false,benDM:0,injuries:[],notes:'',done:false}}
+function newS(){return{v:1,name:'',home:'',ch:{STR:7,DEX:7,END:7,INT:7,EDU:7,SOC:7},psi:null,psiOK:false,sk:{},age:18,terms:0,edu:null,careers:[],cur:null,log:[],cash:0,cashRolls:0,shares:0,items:[],assoc:[],pension:0,debt:0,draftUsed:false,forcePrison:false,forceDrift:false,qualDM:0,gradDM:{},commDM:0,lastLeft:null,crisis:false,benDM:0,injuries:[],notes:'',ships:[],done:false}}
 function L(h,cls){S.log.push(cls?`<div class="${cls}">${h}</div>`:`<div>${h}</div>`);renderLog()}
 function skBase(n){const m=n.match(/^(.+?) \((.+)\)$/);return m?[m[1],m[2]]:[n,null]}
 function skLvl(n){if(n in S.sk)return S.sk[n];const[b,s]=skBase(n);if(s&&b in S.sk)return 0;if(!s){const ks=Object.keys(S.sk).filter(k=>k.startsWith(b+' ('));if(ks.length)return Math.max(...ks.map(k=>S.sk[k]));if(b in S.sk)return S.sk[b]}return null}
@@ -59,7 +59,7 @@ function renderLog(){const l=document.getElementById('cglog');if(l){l.innerHTML=
 function upp(){return CH6.map(c=>hex(S.ch[c])).join('')}
 function skillList(){const out=[];const ks=Object.keys(S.sk).sort();for(const k of ks){const[b,s]=skBase(k);if(!s&&SPEC[b]&&ks.some(x=>x.startsWith(b+' ('))&&S.sk[k]===0)continue;out.push(`${k} ${S.sk[k]}`)}return out}
 function rankName(c,cur){const cd=CBY[c.id];if(c.officer&&cd.oranks)return cd.oranks[c.orank]?.[0]||`O${c.orank}`;const r=(cd.ranks[c.assign]||cd.ranks.all)[c.rank];return r&&r[0]?r[0]:`Rank ${c.rank}`}
-function renderSheet(){const el=document.getElementById('cgsheet');if(!el||!S)return;
+function renderSheet(){const el=document.getElementById('cgsheet');if(!el||!S)return;if(S.done&&S.saved)saveRoster();
 const tot=Object.values(S.sk).reduce((a,b)=>a+Math.max(0,b),0),lim=3*(S.ch.INT+S.ch.EDU);
 el.innerHTML=`<div class="cgname">${esc(S.name||'Unnamed Traveller')}</div><div class="cgsub">Age ${S.age} · ${S.terms} term${S.terms===1?'':'s'} · UPP ${upp()}${S.psi!==null?` · PSI ${S.psi}`:''}</div>
 <div class="cgch">${CH6.map(c=>`<div><b>${c}</b><span>${S.ch[c]}</span><small>${cdm(S.ch[c])>=0?'+':''}${cdm(S.ch[c])}</small></div>`).join('')}</div>
@@ -67,11 +67,12 @@ el.innerHTML=`<div class="cgname">${esc(S.name||'Unnamed Traveller')}</div><div 
 <h4>Careers</h4>${S.careers.map(c=>`<div>${CBY[c.id].name} (${CBY[c.id].assign.find(a=>a.id===c.assign).n}) · ${c.terms} term${c.terms===1?'':'s'} · ${esc(rankName(c))}${c.left?'':' <i>current</i>'}</div>`).join('')||'<i>none yet</i>'}
 ${S.edu?`<div>${esc(S.edu)}</div>`:''}
 <h4>Finances</h4><div>Cash ${cr(S.cash)} · Ship Shares ${S.shares}${S.pension?` · Pension ${cr(S.pension)}/yr`:''}${S.debt?` · <span class="bad">Debt ${cr(S.debt)}</span>`:''}</div>
+${(S.ships||[]).length?`<h4>Ships</h4>${S.ships.map((sh,i)=>`<div class="cgship"><b>${esc(sh.name)}</b>${shipStats(sh).map(x=>`<div>${esc(x)}</div>`).join('')}${sh.quirks.length?`<div class="cgq">Quirks: ${sh.quirks.map(esc).join(' · ')}</div>`:''}<button class="btn sm gh noprint" data-t="q${i}">Roll a quirk</button></div>`).join('')}`:''}
 ${S.items.length?`<h4>Benefits & Gear</h4><div class="cgsk">${S.items.map(i=>`<span>${esc(i)}</span>`).join('')}</div>`:''}
 ${S.assoc.length?`<h4>Associates</h4><div class="cgsk">${S.assoc.map(a=>`<span class="as-${a[0]}">${a[0]}: ${esc(a[1])}</span>`).join('')}</div>`:''}
 ${S.notes?`<h4>Notes</h4><div class="note">${esc(S.notes)}</div>`:''}
 <div class="cgtools"><button class="btn sm gh" data-t="sk">+ Skill</button><button class="btn sm gh" data-t="ch">± Characteristic</button><button class="btn sm gh" data-t="as">+ Associate</button><button class="btn sm gh" data-t="it">+ Item/Note</button><button class="btn sm gh" data-t="cash">± Cash</button></div>`}
-async function sheetTool(t){if(!S)return;
+async function sheetTool(t){if(!S)return;if(/^q\d+$/.test(t)){await rollQuirk(+t.slice(1));renderLog();return}
 if(t==='sk'){const b=await pick('Skill',ALLSK);const l=await pick(`${b}: set level`,['+1','0','1','2','3']);await addSkill(b,l==='+1'?undefined:+l,'manual')}
 if(t==='ch'){const c=await pick('Characteristic',[...CH6,'PSI']);const d=await pick(`${c} change`,['-3','-2','-1','+1','+2','+3']);chg(c,+d,'manual')}
 if(t==='as'){const a=await pick('Associate type',ASSOC);await addAssoc(a)}
@@ -220,7 +221,7 @@ const seen={};for(let i=0;i<n;i++){const canCash=S.cashRolls<3;const col=await a
 [...(canCash?[['cash','Roll Cash'+(S.benDM?'':'')],...(S.benDM?[['cashdm',`Cash with DM+${S.benDM}`]]:[])]:[]),['ben','Roll Benefits'],...(S.benDM?[['bendm',`Benefits with DM+${S.benDM}`]]:[])]);
 let dm=hr>=5?1:0;if(col.endsWith('dm')){dm+=S.benDM;S.benDM=0}
 if(col.startsWith('cash')){S.cashRolls++;if(skLvl('Gambler')!==null)dm++;const r=await cgr(1,'Cash',dm,null,v=>cr(cd.cash[Math.min(7,v)-1]));const v=cd.cash[Math.min(7,r.tot)-1];S.cash+=v;L(`+${cr(v)}`,'ok')}
-else{const r=await cgr(1,'Benefit',dm,null,v=>cd.ben[Math.min(7,v)-1]);const b=cd.ben[Math.min(7,r.tot)-1];seen[b]=(seen[b]||0)+1;await benefit(b,seen[b]>1)}renderSheet()}
+else{for(let k=0;k<20;k++){const r=await cgr(1,'Benefit',dm,null,v=>cd.ben[Math.min(7,v)-1]);const b=cd.ben[Math.min(7,r.tot)-1];seen[b]=(seen[b]||0)+1;if(await benefit(b,seen[b]>1)!=='reroll')break}}renderSheet()}
 if(c.terms>=5&&!NO_PENSION.includes(c.id)){const p=c.terms>=9?16000+2000*(c.terms-8):PENSION[c.terms];S.pension+=p;L(`Pension: ${cr(p)} per year.`,'ok')}
 await medical(c);S.cur=null;renderSheet()}
 async function benefit(b,again){let m=b.match(/^(STR|DEX|END|INT|EDU|SOC|PSI) ?\+(\d)$/);if(m)return chg(m[1],+m[2],'benefit');
@@ -230,8 +231,19 @@ m=b.match(/^(\d+|1D|2D|Two)? ?Ship Shares?$/);if(m){let n=1;if(m[1]==='1D')n=(aw
 if(b==='Contact'||b==='Ally')return addAssoc(b);
 if(b==='TAS Membership'&&S.items.includes('TAS Membership')){S.shares+=2;L('Already a TAS member: +2 Ship Shares instead.','ok');return}
 if(['Deception','Persuade','Stealth','Melee','Recon','Streetwise'].includes(b))return addSkill(b,undefined,'benefit');
+if(SHIPS[b])return shipBenefit(b);
 const d=OTHER_BENEFITS[b]||OTHER_BENEFITS[b.replace(/s$/,'')]||(b==='Gun'?OTHER_BENEFITS.Gun:'');
 S.items.push(b+(again?' (again)':''));L(`Benefit: <b>${esc(b)}</b>${d?` <span class="note">${esc(d)}</span>`:''}`,'ok')}
+async function shipBenefit(b){S.ships=S.ships||[];const ex=S.ships.find(x=>x.base===b),sd=SHIPS[b];
+if(b==='Scout Ship'&&ex){L('Scout ship already received: re-roll this Benefit.','fx');return 'reroll'}
+if(b==="Ship's Boat"&&ex){const c=await pick("Ship's boat again",['Pilot (small craft)','Ship Share']);if(c==='Ship Share'){S.shares++;L('+1 Ship Share','ok')}else await addSkill('Pilot (small craft)',undefined,'benefit');return}
+if(sd.mort&&ex){ex.paid=Math.min(100,ex.paid+25);L(ex.paid>=100?`${esc(ex.name)}: mortgage paid off. The ship is all yours!`:`${esc(ex.name)}: another 25% of the mortgage paid (${ex.paid}% paid).`,'ok');renderSheet();return}
+let name=b;if(sd.alt)name=await pick(`${b} benefit: choose your ship`,[b,sd.alt]);
+const sh={base:b,name,paid:sd.mort?25:100,quirks:[]};S.ships.push(sh);
+L(`Benefit: <b>${esc(name)}</b> (${esc(SHIPS[name].t)})${sd.mort?', 25% of the mortgage paid':b==='Scout Ship'?', on loan from the Scout Service':''}.`,'ok');renderSheet();
+if(sd.mort){const n=(await cgr(1,`${name} quirks`,0,null,v=>`Roll ${v} time${v>1?'s':''} on the Spacecraft Quirks table`)).tot;for(let i=0;i<n;i++)await rollQuirk(S.ships.length-1)}}
+async function rollQuirk(i){const sh=S.ships[i];if(!sh)return;const col=SHIPS[sh.name].q;const r=await cgr(2,`${sh.name} quirk (${QUIRK_COLS[col]})`,0,null,v=>QUIRKS[v-2][col]);const q=QUIRKS[r.tot-2][col];sh.quirks.push(q);L(`Quirk: ${esc(q)}`,'fx');renderSheet()}
+function shipStats(sh){const d=SHIPS[sh.name];return[`${d.t}, ${d.tons}, Hull ${d.hull}, Armour ${d.armour}`,`Thrust ${d.thrust}${d.jump?`, Jump-${d.jump}`:''}, Power ${d.power}, Fuel ${d.fuel} tons, ${d.comp}, ${d.sens} sensors`,`Weapons: ${d.weap}`,`Systems: ${d.sys}`,[d.rooms,d.cargo?'Cargo '+d.cargo:''].filter(Boolean).join(' · '),`Crew: ${d.crew}`,sh.base==='Scout Ship'?'Owned by the Scout Service; may be recalled for missions':d.mort?`Mortgage ${sh.paid}% paid${sh.paid<100?` · price MCr${d.cost} · maintenance Cr${d.maint}/month`:` · maintenance Cr${d.maint}/month`}`:`Owned outright · maintenance Cr${d.maint}/month`].filter(Boolean)}
 async function medical(c){const inj=S.injuries.filter(x=>x.career===c.id&&!x.done);const pts=inj.reduce((a,x)=>a+x.n,0);if(!pts)return;
 const g=await ask(`<h3>Medical care</h3><p>You lost ${pts} characteristic point${pts>1?'s':''} to injuries in the ${CBY[c.id].name}. Restoring costs Cr5000 per point; roll 2D + rank to see how much your employer pays.</p>`,[['y','Get medical care'],['n','Live with it',1]]);
 inj.forEach(x=>x.done=true);if(g==='n')return;const grp=Object.values(MED_BILLS).find(x=>x.c.includes(c.id))||MED_BILLS.fringe;const r=await cgr(2,'Medical bills',c.officer?c.orank:c.rank);const pct=r.tot>=12?grp.r[2]:r.tot>=8?grp.r[1]:r.tot>=4?grp.r[0]:0;
@@ -260,10 +272,16 @@ if(S.phase==='final'){await packageStep();S.done=true;localStorage.removeItem(CG
 function saveRoster(){const r=JSON.parse(localStorage.getItem(CG_KEY)||'[]');S.saved=S.saved||Date.now();const i=r.findIndex(x=>x.saved===S.saved);if(i>=0)r[i]=S;else r.unshift(S);localStorage.setItem(CG_KEY,JSON.stringify(r.slice(0,40)))}
 function sheetText(){const lines=[`${S.name||'Unnamed Traveller'}  ${upp()}  Age ${S.age}`,CH6.map(c=>`${c} ${S.ch[c]} (${cdm(S.ch[c])>=0?'+':''}${cdm(S.ch[c])})`).join('  ')+(S.psi!==null?`  PSI ${S.psi}`:''),
 `Careers: ${S.careers.map(c=>`${CBY[c.id].name} (${CBY[c.id].assign.find(a=>a.id===c.assign).n}) ${c.terms} terms, ${rankName(c)}`).join('; ')}${S.edu?'; '+S.edu:''}`,`Skills: ${skillList().join(', ')}`,`Cash ${cr(S.cash)}  Ship Shares ${S.shares}${S.pension?`  Pension ${cr(S.pension)}/yr`:''}${S.debt?`  Debt ${cr(S.debt)}`:''}`,
-S.items.length?`Benefits: ${S.items.join(', ')}`:'',S.assoc.length?`Associates: ${S.assoc.map(a=>`${a[0]}: ${a[1]}`).join('; ')}`:'',S.home?`Homeworld: ${S.home}`:'',S.notes?`Notes: ${S.notes}`:''].filter(Boolean);return lines.join('\n')}
-function showFinal(){const p=document.getElementById('cgstep');if(!p)return;p.innerHTML=`<h3>Traveller complete</h3><p>Saved to your roster in this browser. If you have cash left you may buy personal equipment worth up to Cr10,000 before play.</p><pre class="cgpre">${esc(sheetText())}</pre><div class="cgbtns"><button class="btn" id="cgcopy">Copy as text</button><button class="btn gh" id="cgprint">Print</button><button class="btn gh" id="cgnew">New Traveller</button><button class="btn gh" id="cgsave">Save edits</button></div><p class="src">Source: Core Rulebook pp. 8-57, 236-237</p>`;
-document.getElementById('cgcopy').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(sheetText());document.getElementById('cgprint').onclick=()=>window.print();document.getElementById('cgnew').onclick=()=>{S=null;showChargen()};document.getElementById('cgsave').onclick=()=>{saveRoster();showFinal()};renderSheet();renderLog()}
-function showChargen(){cgRun++;const roster=JSON.parse(localStorage.getItem(CG_KEY)||'[]');const ck=localStorage.getItem(CG_CK);
+S.items.length?`Benefits: ${S.items.join(', ')}`:'',...(S.ships||[]).flatMap(sh=>[`Ship: ${sh.name}`,...shipStats(sh).map(x=>'  '+x),...(sh.quirks.length?['  Quirks: '+sh.quirks.join(' ')]:[])]),S.assoc.length?`Associates: ${S.assoc.map(a=>`${a[0]}: ${a[1]}`).join('; ')}`:'',S.home?`Homeworld: ${S.home}`:'',S.notes?`Notes: ${S.notes}`:''].filter(Boolean);return lines.join('\n')}
+function showFinal(){const p=document.getElementById('cgstep');if(!p)return;p.innerHTML=`<h3>Traveller complete</h3><p>Saved to your roster in this browser. If you have cash left you may buy personal equipment worth up to Cr10,000 before play.</p><pre class="cgpre">${esc(sheetText())}</pre><div class="cgbtns"><button class="btn" id="cgcopy">Copy as text</button><button class="btn gh" id="cgprint">Print sheet</button><button class="btn gh" id="cgphist">Print history</button><button class="btn gh" id="cgnew">New Traveller</button><button class="btn gh" id="cgsave">Save edits</button><button class="btn gh" id="cgjson">Save as .json</button></div><p class="src">Source: Core Rulebook pp. 8-57, 236-237</p>`;
+document.getElementById('cgcopy').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(sheetText());document.getElementById('cgprint').onclick=()=>{document.body.classList.remove('phist');window.print()};document.getElementById('cgphist').onclick=cgPrintHistory;document.getElementById('cgnew').onclick=()=>{S=null;localStorage.removeItem('trav_cg_view');showChargen()};if(S.saved)localStorage.setItem('trav_cg_view',S.saved);document.getElementById('cgsave').onclick=()=>{saveRoster();showFinal()};document.getElementById('cgjson').onclick=()=>cgExport(S);renderSheet();renderLog()}
+function cgPrintHistory(){let h=document.getElementById('cghist');if(!h){h=document.createElement('div');h.id='cghist';document.body.appendChild(h)}h.innerHTML=`<h1>${esc(S.name||'Unnamed Traveller')}: Service History</h1><pre>${esc(sheetText())}</pre><h2>Creation history</h2><div class="hlog">${S.log.join('')}</div>`;document.body.classList.add('phist');const done=()=>{document.body.classList.remove('phist');window.removeEventListener('afterprint',done)};window.addEventListener('afterprint',done);window.print()}
+function cgExport(c){const d={app:'traveller-chargen',v:1,character:c};const b=new Blob([JSON.stringify(d,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=((c.name||'traveller').replace(/[^\w\- ]+/g,'').trim()||'traveller').replace(/\s+/g,'_')+'.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function cgClean(o){if(typeof o==='string')return o.replace(/[<>]/g,'');if(Array.isArray(o))return o.map(cgClean);if(o&&typeof o==='object'){const r={};for(const k in o)r[k]=k==='log'?o[k]:cgClean(o[k]);return r}return o}
+function cgCleanLog(h){if(typeof h!=='string')return'';const d=new DOMParser().parseFromString('<div>'+h+'</div>','text/html');const w=n=>{for(const c of [...n.childNodes]){if(c.nodeType===1){if(!/^(SPAN|B|I|DIV|SMALL|EM|STRONG|BR)$/.test(c.tagName)){c.replaceWith(document.createTextNode(c.textContent));continue}for(const a of [...c.attributes])if(a.name!=='class')c.removeAttribute(a.name);w(c)}else if(c.nodeType!==3)c.remove()}};const r=d.body.firstChild;w(r);return r.innerHTML}
+async function cgImport(f){if(!f)return;let c;try{const d=JSON.parse(await f.text());c=d&&d.character?d.character:d;if(!c||!c.ch||!CH6.every(k=>typeof c.ch[k]==='number')||!Array.isArray(c.careers)||!c.careers.every(x=>CBY[x.id]))throw 0}catch(e){await pick('That file is not a Traveller character saved from this app.',['OK']);return}c=cgClean(c);c.saved=Date.now();c.done=true;c.log=Array.isArray(c.log)?c.log.map(cgCleanLog):[];S=c;saveRoster();showFinal()}
+let cgBoot=true;
+function showChargen(){cgRun++;const boot=cgBoot;cgBoot=false;const roster=JSON.parse(localStorage.getItem(CG_KEY)||'[]');const ck=localStorage.getItem(CG_CK);
 main.innerHTML=`<h2 class="ch">Character Generator</h2><div class="cgwrap"><div class="cgleft"><div class="cgstep" id="cgstep"></div><div class="cglog" id="cglog"></div></div><div class="cgsheet" id="cgsheet"></div></div><div id="cgm2" class="cgmod"></div><div id="cgm"></div>`;
 setOn('[href="#chargen"]');window.scrollTo(0,0);
 document.getElementById('cgsheet').onclick=e=>{const t=e.target.closest('[data-t]');if(t)sheetTool(t.dataset.t)};
@@ -271,10 +289,12 @@ if(S&&S.done){showFinal();return}
 const p=document.getElementById('cgstep');S=null;
 p.innerHTML=`<h3>Create a Traveller</h3><p>Step through the Core Rulebook creation sequence: characteristics, background, optional education, career terms with survival, events, advancement and ageing, then mustering out. Events show their effects as buttons; use the sheet tools for anything the generator can't do itself.</p><p class="src">Source: Core Rulebook pp. 8-57, 236-237</p>
 <label>Name <input id="cgnm" placeholder="Name your Traveller first"></label> <label><input type="checkbox" id="cg3d" ${localStorage.getItem(CG_PREF)!=='0'?'checked':''}> Roll with 3D dice</label>
-<div class="cgbtns"><button class="btn" id="cggo">Start</button>${ck?'<button class="btn gh" id="cgres">Resume unfinished Traveller</button>':''}</div>
-${roster.length?`<h3>Roster</h3><div class="cgroster">${roster.map((r,i)=>`<div><a data-r="${i}">${esc(r.name||'Unnamed')}</a> <small>${CH6.map(c=>hex(r.ch[c])).join('')} · age ${r.age} · ${r.careers.map(c=>CBY[c.id].name).join(', ')}</small> <button class="btn sm gh" data-d="${i}">Delete</button></div>`).join('')}</div>`:''}`;
+<div class="cgbtns"><button class="btn" id="cggo">Start</button>${ck?'<button class="btn gh" id="cgres">Resume unfinished Traveller</button>':''}<button class="btn gh" id="cgimp">Load .json</button><input type="file" id="cgfile" accept=".json,application/json" hidden></div>
+${roster.length?`<h3>Roster</h3><div class="cgroster">${roster.map((r,i)=>`<div><a data-r="${i}">${esc(r.name||'Unnamed')}</a> <small>${CH6.map(c=>hex(r.ch[c])).join('')} · age ${r.age} · ${r.careers.map(c=>CBY[c.id].name).join(', ')}</small> <button class="btn sm gh" data-j="${i}">.json</button> <button class="btn sm gh" data-d="${i}">Delete</button></div>`).join('')}</div>`:''}`;
 document.getElementById('cg3d').onchange=e=>localStorage.setItem(CG_PREF,e.target.checked?'1':'0');
 document.getElementById('cggo').onclick=()=>{S=newS();S.name=document.getElementById('cgnm').value.trim();renderSheet();runGen(false)};
 if(ck)document.getElementById('cgres').onclick=()=>{S=JSON.parse(ck);S.log.push('<div class="hd">Resumed from the start of the last step.</div>');if(S.phase==='term'&&S.cur){S.cur=S.careers.find(c=>!c.left)||null}renderSheet();renderLog();runGen(true)};
 p.querySelectorAll('[data-r]').forEach(a=>a.onclick=()=>{S=roster[+a.dataset.r];S.done=true;showFinal()});
-p.querySelectorAll('[data-d]').forEach(b=>b.onclick=async()=>{if(await pick('Delete this Traveller?',['Delete','Cancel'])==='Delete'){roster.splice(+b.dataset.d,1);localStorage.setItem(CG_KEY,JSON.stringify(roster));showChargen()}})}
+p.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>cgExport(roster[+b.dataset.j]));document.getElementById('cgimp').onclick=()=>document.getElementById('cgfile').click();document.getElementById('cgfile').onchange=e=>cgImport(e.target.files[0]);
+p.querySelectorAll('[data-d]').forEach(b=>b.onclick=async()=>{if(await pick('Delete this Traveller?',['Delete','Cancel'])==='Delete'){roster.splice(+b.dataset.d,1);localStorage.setItem(CG_KEY,JSON.stringify(roster));showChargen()}})
+if(boot){if(ck)document.getElementById('cgres').click();else{const v=localStorage.getItem('trav_cg_view'),f=roster.find(x=>String(x.saved)===v);if(f){S=f;S.done=true;showFinal()}}}}

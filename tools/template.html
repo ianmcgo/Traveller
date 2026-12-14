@@ -135,6 +135,10 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 .cgpre{white-space:pre-wrap;background:#0a0d12;border:1px solid var(--ln);padding:10px;border-radius:4px;font-size:13px}
 .cgroster>div{padding:4px 0;border-bottom:1px solid var(--ln)}.cgroster small{color:var(--mu)}
 @media (max-width:900px){.cgwrap{grid-template-columns:1fr}.cgsheet{position:static}}
+.cgship{border:1px solid #2a3442;border-radius:4px;padding:8px 10px;margin:6px 0;font-size:13px;line-height:1.45}.cgship b{color:var(--or);font-size:15px}.cgship .cgq{color:#ffb36b;margin-top:4px}.cgship .btn{margin-top:6px}
+#cghist{display:none}
+@media print{.noprint{display:none!important}.cgship{border-color:#999}}
+@media print{body.phist>*:not(#cghist){display:none!important}body.phist #cghist{display:block;color:#000;background:#fff;font-size:11pt}#cghist pre{white-space:pre-wrap;font-size:10pt;border:1px solid #999;padding:8px}#cghist .hlog>div{padding:2px 0;border-bottom:1px solid #ddd;page-break-inside:avoid}#cghist .hd{font-weight:700;margin-top:8px}#cghist *{color:#000!important;background:none!important}}
 @media print{header,nav,.cgleft,.cgtools{display:none!important}main{margin:0!important}.cgwrap{display:block}.cgsheet{border:0}}
 body.nonav nav,body.nonav #q,body.nonav #menu{display:none}body.nonav main{margin-left:0;max-width:1300px;margin-right:auto}
 header .hm{margin-left:auto;margin-right:4px}body.athome header .hm{visibility:hidden}

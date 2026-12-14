@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.3 - 2026-12-14
+- Save a Traveller as .json (final sheet and roster) and load one back with Load .json.
+- Reloading the page restores the Traveller you were on: an unfinished one resumes automatically, a finished one reopens. Edits to a finished Traveller save automatically.
+- Print history: prints the sheet plus every roll and event from creation.
+- Ship benefits create a ship record with full stats, mortgage progress (25% per roll), the far trader / safari ship alternatives, automatic 1D Spacecraft Quirks rolls and a Roll a quirk button. Ship data appears on the sheet, the printed sheet and the history print.
+
 ## 1.3.2 - 2026-12-14
 - Dice overlay shows the table result for every table roll (events, life/unusual events, mishaps, injuries, skill tables, cash, benefits, draft, ageing) before the event panel and options.
 - Pass/fail rolls show their outcome (qualification, survival, commission, advancement with the new rank and bonus, education, transfers).
