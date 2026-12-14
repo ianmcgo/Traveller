@@ -1,0 +1,125 @@
+## Communications (p108-109)  name|TL|kg|cost|notes
+Radio Transceiver|5|20|225|Range 5km
+Radio Transceiver|5|70|750|Range 50km
+Radio Transceiver|5|150|1500|Range 500km
+Radio Transceiver|5|300|15000|Range 5,000km
+Radio Transceiver|8|0|75|Range 50km
+Radio Transceiver|9|0|500|Range 500km
+Radio Transceiver|9|0|5000|Range 2,500km, Computer/0
+Radio Transceiver|10|0|250|Range 500km, Computer/0
+Radio Transceiver|12|1|1000|Range 10,000km, Computer/0
+Radio Transceiver|13|0|250|Range 1,000km, Computer/1
+Radio Transceiver|14|0|500|Range 3,000km, Computer/1
+Laser Transceiver|9|1.5|2500|Range 500km, Computer/0
+Laser Transceiver|11|0.5|1500|Range 500km, Computer/0
+Laser Transceiver|13|0|500|Range 500km, Computer/1
+Bug|5|0|50|Audio only
+Bug|7|0|100|Audio or visual
+Bug|9|0|200|Audio, visual or data
+Bug|11|0|300|Audio, visual and data
+Bug|13|0|400|Audio, visual, data and bioscan
+Bug|15|0|500|Audio, visual, data, bioscan, Computer/1
+Commdot|10|0|10|Tiny mic/speaker relay, range a few metres
+Mobile Comm|6|0|50|Audio only
+Mobile Comm|8|0|150|Audio and visual, Computer/0
+Mobile Comm|10|0|500|Multiple data forms, Computer/1
+# notes: transceiver needs 500km range to reach orbit reliably. Bugs: data bug copies data a user accesses nearby, cannot breach security; active transmits, passive records. Mobile comm relies on a network.
+## Software (p111) name|TL|kg|cost|notes
+Intelligent Interface|11|0|100|Bandwidth 1; voice control; needed for Expert software
+Security/1|10|0|200|Bypass is Difficult (10+); Security/0 is included (Average 8+)
+Security/2|11|0|1000|Bypass is Very Difficult (12+)
+Security/3|12|0|20000|Bypass is Formidable (14+)
+Intrusion/1|10|0|1000|DM+1 to hacking; often illegal
+Intrusion/2|11|0|10000|DM+2 to hacking
+Intrusion/3|13|0|100000|DM+3 to hacking
+Intrusion/4|15|0|1000000|DM+4 to hacking
+Expert/1|11|0|1000|Act as skill 0 for INT/EDU checks; DM+1 if you have the skill
+Expert/2|12|0|10000|Act as skill 1; DM+1 if you have the skill
+Expert/3|13|0|100000|Act as skill 2; DM+1 if you have the skill
+Translator/0|9|0|50|Near real-time language translation
+Translator/1|10|0|500|Real-time translation with nuance
+Database|7|0|10|Searchable store on one topic; Cr10 to Cr10000
+Agent/0|11|0|500|Electronics (computers) 0, carries out tasks
+Agent/1|12|0|2000|Electronics (computers) 1
+Agent/2|13|0|100000|Electronics (computers) 2
+Agent/3|14|0|250000|Electronics (computers) 3
+Intellect/1|12|0|2000|Improved Agent that can use Expert software; uses 1 skill at a time
+Intellect/2|13|0|50000|Uses 2 skills at a time
+Intellect/3|14|0|200000|Uses 3 skills at a time
+# rules: Processing score = total bandwidth of running software; Computer/0 runs one Bandwidth-0 package; software can run at lower bandwidth; computer TL >= software TL; >Bandwidth 1 not easily copied.
+## Computers (p112-113)
+Computer Terminal|7|2|200|Dumb terminal, Computer/0
+Portable Computer|7|5|500|Computer/0
+Portable Computer|8|2|250|Computer/1
+Portable Computer|9|1|100|Computer/1
+Portable Computer|10|0.5|500|Computer/2
+Portable Computer|11|0.5|300|Computer/2
+Portable Computer|12|0.5|1000|Computer/3
+Portable Computer|13|0.5|1500|Computer/4
+Portable Computer|14|0.5|5000|Computer/5
+Data Display/Recorder|13|0|500|Heads-up display headset for any linked system
+Data Wafer|10|0|5|Standard data storage card
+# options: TL8+ computers can include comms free. Specialised computer: +1/+2 processing for one program, +25% cost per added rating. Expert max difficulty: Expert/1 Difficult 10+, /2 Very Difficult 12+, /3 Formidable 14+. Expert + Intelligent Interface on a tool/weapon gives DM+1 (only if difficulty within limit; combat: add negative DMs). Prototech: up to 2 TL below optimum, cost and mass x10 per level. Retrotech: lower rating at higher TL, halve cost and mass per level (not below optimum).
+## Medical (p114-115)
+Cryoberth|10|200|50000|Instant stasis for the badly hurt; 1 week own power
+Medikit|8|1|1000|Field diagnostics, surgical tools and drugs
+Medikit|10|1|1500|DM+1 to first aid Medic checks
+Medikit|12|1|5000|DM+2 to first aid
+Medikit|14|0|10000|DM+3 to first aid
+Anagathics|15|0|20000|Per dose; one a month slows ageing; often illegal
+Anti-rad|8|0|1000|Per dose; absorbs 100 rads if taken within 10 min; more than one a day costs 1D END permanently
+Combat Drug|10|0|1000|Per dose; DM+4 Initiative, a free Reaction each round, damage -2; 10 minutes, then Fatigued
+Fast Drug|10|0|200|Per dose; hibernation at 60:1 time
+Medicinal Drugs|5|0|5|Vaccines, antitoxins, antibiotics; Cr5 to thousands; need Medic
+Metabolic Accelerator|10|0|500|Per dose; DM+8 Initiative, two free Reactions; then 2D damage and Fatigued
+Panacea|8|0|200|Per dose; treat infection/disease as Medic 0, never harmful
+Slow Drug|11|0|500|Per dose; a month of healing in a day, hospital only
+Stims|8|0|50|Per dose; removes Fatigue, 1 damage (cumulative without sleep)
+# healing: hospital ~Cr250/month x TL; surgery 1D x Cr50 x TL; cloned/cyber replacement Cr5000 per characteristic point.
+## Sensors (p116-117)
+Binoculars|3|1|75|See further
+Binoculars|8|1|750|Image capture and light intensification
+Binoculars|12|1|3500|PRIS: views infrared to gamma rays
+Bioscanner|15|3.5|350000|Analyses organics, poisons, life signs
+Densitometer|14|5|20000|3D image of an object's inside via gravity
+EM Probe|10|1|1000|Detects electronic emissions and hidden bugs
+Geiger Counter|5|2|250|Detects radiation
+Geiger Counter|10|0|150|Detects radiation
+IR Goggles|6|0|500|See heat sources in the dark
+Light Intensifier Goggles|7|1|500|See in anything short of total darkness
+Light Intensifier Goggles|9|0|1250|Combined with IR goggles
+NAS|15|10|35000|Neural Activity Scanner; detects minds to 500m, rough intelligence
+## Survival (p118-119)
+Artificial Gill|8|4|4000|Breathe underwater (Atmosphere 4-9 worlds)
+Breather Mask|8|0|150|Filter and respirator in one
+Breather Mask|10|0|2000|Nose plug or lung implant size
+Climbing Kit|4|4|100|DM+1 to climb rock
+Climbing Kit|8|2|500|DM+2 to climb rock; abseiling harness
+Environment Suit|8|1|500|Protects from extreme heat or cold
+Filter Mask|7|0|100|Strips harmful gases and dust
+Grav Belt|12|6|100000|Fly at Medium speed; 4 hours per charge (12 at TL15)
+Habitat Module|8|1000|10000|Unpressurised shelter for six; a week of rations and power
+Habitat Module|10|500|20000|Pressurised; life support for six for a week
+Portable Fusion Generator|10|20|500000|Recharges gear for a month
+Radiation Suit|6|10|5000|Reduces radiation exposure by 100 rads
+Rescue Bubble|9|2|600|2m emergency bubble, beacon, 2 person-hours of air
+Respirator|6|0|100|Breathe thin atmospheres
+Respirator|10|0|2000|Nose or lung implant size
+Tent|3|6|200|Shelter for two
+Tent|7|5|2000|Can be pressurised (no airlock)
+## Shelter options (p120) (survival)
+Climate Control (shelter option)|10|0|500|Controls a structure's internal climate
+Self-Assembling (shelter option)|11|0|5000|Tent or habitat sets itself up in one man-hour
+Self-Sealing (shelter option)|13|0|2000|Structure fixes small breaches in seconds
+## Toolkits (p120)
+Electronics Toolkit|7|2|2000|Repairs and installs electronics
+Engineering Toolkit|12|12|4000|Repairs and installs ship engineering
+Forensics Toolkit|8|12|2000|Crime scenes and sample testing
+Mechanical Toolkit|5|12|1000|Repairs and construction
+Scientific Toolkit|5|8|2000|Scientific testing and analysis
+Surveying Toolkit|6|12|1000|Planetary surveys and mapping
+# toolkit rule: 2+ TL above the item: DM+2; 2+ TL below: DM-2.
+# Science toolkits: DM+2 to Science checks in speciality; tools alone DM+1 (need Science 0); computer alone DM+1 or lets unskilled try Difficult or easier without penalty. Archaeology: +DM+1 history about finds. Cybernetics: DM+1 Medic on bio/cyber, DM+1 Electronics (computers)/Profession (robotics) repairs of cybernetics. Life sciences: biology/genetics/xenology, DM+1 Medic or Investigate to diagnose.
+Science Toolkit (choose a speciality)|12|8|2000|DM+2 to Science checks in its speciality: archaeology, cybernetics, life sciences, planetology, psionicology, robotics, space sciences or physical sciences
+Social Science Expert Package|12|1|2000|Tablet; DM+2 in a social science speciality; unskilled use as level 1 up to Very Difficult
+# psionicology kit contraband where psionics banned; includes PSI testing + inhibitor dose. Robotics: DM+1 Electronics (computers)/Profession (robotics) robot tasks. Space sciences: astronomy/cosmology, DM+1 planetology. Physical: chemistry/physics, DM+1 astronomy/planetology measurements. Planetology: DM+1 astronomy/chemistry/physics on bodies, DM+1 biology/genetics/xenology environment.

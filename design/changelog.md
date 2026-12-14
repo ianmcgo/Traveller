@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.0 - 2026-12-14
+- Equipment catalogue: 235 items in 17 categories (armour, augments, comms, computers, software, medical, sensors, survival, toolkits, melee, slug, energy, grenades, heavy weapons, explosives, armour and weapon options) built from tools/eqsrc by tools/eqbuild.py into data/equipment.js.
+- Shop on the finished Traveller screen: filter by category, max TL and search; buy, return (full refund) or sell (half). Cash, carried mass and carry limit (STR + END + Athletics) shown; armour counts at a quarter of its mass when worn.
+- Equipment appears on the sheet, printed sheet and .json save.
+
 ## 1.3.3 - 2026-12-14
 - Save a Traveller as .json (final sheet and roster) and load one back with Load .json.
 - Reloading the page restores the Traveller you were on: an unfinished one resumes automatically, a finished one reopens. Edits to a finished Traveller save automatically.

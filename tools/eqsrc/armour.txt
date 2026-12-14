@@ -1,0 +1,42 @@
+# Armour: name|prot|TL|rad|kg|cost|skill   (page 100)
+Jack|+1|1|0|2|50|
+Mesh|+2|6|0|3|150|
+Cloth|+5|7|0|7|250|
+Cloth|+8|10|0|3|500|
+Flak Jacket|+3|7|0|8|100|
+Flak Jacket|+5|8|0|6|300|
+Reflec|+10 vs lasers only|10|0|1|1500|
+Ablat|+1 (+6 vs lasers)|9|0|2|75|
+Combat Armour|+13|10|85|20|96000|Vacc Suit 1
+Combat Armour|+17|12|145|16|88000|Vacc Suit 0
+Combat Armour|+19|14|180|12|160000|Vacc Suit 0
+Vacc Suit|+4|8|15|28|12000|Vacc Suit 1
+Vacc Suit|+8|10|60|12|10000|Vacc Suit 0
+Vacc Suit|+10|12|90|8|20000|Vacc Suit 0
+Hostile Environment Vacc Suit|+8|9|75|40|24000|Vacc Suit 1
+Hostile Environment Vacc Suit|+9|10|90|30|20000|Vacc Suit 1
+Hostile Environment Vacc Suit|+14|13|170|20|40000|Vacc Suit 0
+Hostile Environment Vacc Suit|+15|14|185|10|60000|Vacc Suit 0
+Battle Dress|+22|13|245|100*|200000|Vacc Suit 2
+Battle Dress|+25|14|290|100*|220000|Vacc Suit 1
+# rules: one armour at a time unless noted; missing required skill levels DM-1 each, none = DM-3; Rad subtracted from rads received; battle dress weightless when powered; worn armour counts 25% mass for encumbrance; carry STR+END(+Athletics str/end) kg free, up to double at DM-2 physical and counts as heavy labour.
+# living: Very Poor 400 SOC2, Poor 800 SOC4, Low 1000 SOC5, Average 1200 SOC6, Good 1500 SOC7, High 2000 SOC8, Very High 2500 SOC10, Rich 5000 SOC12, Very Rich 12000 SOC14, Ludicrously Rich 20000+ SOC15. meals Cr2-3 fast food, Cr5-50 standard, Cr20 TAS fine meal, Cr500+ feast; hotel Cr10 cheap, Cr50-100 good, Cr300+ luxury, TAS hostel Cr20.
+# desc: Ablat: vaporises under laser fire; each laser hit lowers its laser protection by 1; cheap. Battle Dress: powered combat armour; STR and DEX +4 (TL14: STR +6, Computer/3); Computer/2; sealed, 6h air, NBC protection; weapons count as Scope. Cloth: ballistic body suit (TL10 lighter, passes as clothing). Combat Armour: military full suit, works as vacc suit, 6h life support, weapons count as Scope; TL12 lighter; TL14 much better. Flak: bulky military vest. HEV suit: for deep water, toxic air, radiation, heat; 6h life support. Jack: leather jacket, good vs blades, useless vs guns. Mesh: metal/plastic mesh lining vs bullets. Reflec: great vs lasers only, can be worn with other armour, DM-2 Stealth. Vacc suit: 6h life support; TL10 lighter; TL12 tailored.
+# options|TL|cost|desc
+Chameleon, IR|12|5000|Full-body suit only; DM-4 to detect with infrared sensors
+Chameleon, Vislight|13|50000|Light-bending surface; DM-4 to spot by eye
+Computer Weave|10|500|Adds Computer/0 to armour without a computer
+Computer Weave|11|1000|Adds Computer/1
+Computer Weave|13|5000|Adds Computer/2
+Extended Life Support|10|10000|Life-support suits; 18 hours of air
+Eye Protection|6|50|Visor or goggles; included in all TL9+ armour
+Grav Assist|12|110000|Combat armour or battle dress; works as a grav belt
+Grav Assist|15|120000|Longer-lasting version
+Magnetic Grapples|8|100|Walk normally on a ship without gravity
+Medikit|10|5000|Vacc suit, combat armour, battle dress; auto first aid at END 0 (as Medic 3), injects Fast Drug
+Medikit|11|10000|Military: also combat drugs and metabolic accelerators
+Self-Sealing|11|2000|Fitted at manufacture (not ablat); seals minor breaches
+Smart Fabric|10|1000|Cleans itself
+Thruster Pack|9|2000|Zero-G manoeuvring; Athletics (dexterity) check
+Thruster Pack, long range|12|14000|0.1G for 48 hours on starship fuel
+Thruster Pack, long range|14|20000|Smaller grav-thruster version

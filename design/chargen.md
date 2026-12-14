@@ -25,3 +25,7 @@ Random-click Playwright bot (`/tmp/cgt/bot.js` pattern): 40 full lives, 0 page e
 - JSON: cgExport writes {app:'traveller-chargen',v:1,character}. cgImport validates characteristics and career ids, strips angle brackets from strings and filters log HTML to span/b/i/div/small/em/strong/br with class only.
 - Print history: cgPrintHistory fills #cghist and adds body.phist so print CSS hides everything else.
 - Ships: SHIPS and QUIRKS in rules.js. S.ships = [{base,name,paid,quirks}]. Mortgage ships (Free Trader/Far Trader, Yacht/Safari Ship, Lab Ship) start 25% paid, +25% per repeat, and roll 1D quirks. Scout Ship repeats re-roll the benefit (benefit returns 'reroll'). Ship's Boat repeat gives Pilot (small craft) or a Ship Share. Purchase prices are derived from maintenance x 12000.
+
+## Equipment shop (1.4.0)
+- EQUIP in data/equipment.js: [{id,cat,skill,cols,note,src,rows:[{n,tl,kg,cost,v,d}]}], generated from tools/eqsrc/*.txt by tools/eqbuild.py. LIVING holds standards of living.
+- showShop(): shopCat, shopTL (default 12), shopQ. Bought items go to S.gear {n,tl,kg,cost,cat}. carryLimit() = STR+END+Athletics levels; gearKg() counts armour at 25%.

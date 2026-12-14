@@ -1,0 +1,23 @@
+# Augments name|effect|TL|cost (p106-107)
+Cognitive Augmentation|INT +1|12|500000
+Cognitive Augmentation|INT +2|14|1000000
+Cognitive Augmentation|INT +3|16|5000000
+Dexterity Augmentation|DEX +1|11|500000
+Dexterity Augmentation|DEX +2|12|1000000
+Dexterity Augmentation|DEX +3|15|5000000
+Endurance Augmentation|END +1|11|500000
+Endurance Augmentation|END +2|12|1000000
+Endurance Augmentation|END +3|15|5000000
+Enhanced Vision|Binoculars, IR/light intensification|13|25000
+Neural Comm|Audio only|10|1000
+Neural Comm|Audio and visual, Computer/0|12|5000
+Neural Comm|Multiple forms of data, Computer/1|14|20000
+Skill Augmentation|Skill DM+1|12|50000
+Strength Augmentation|STR +1|11|500000
+Strength Augmentation|STR +2|12|1000000
+Strength Augmentation|STR +3|15|5000000
+Subdermal Armour|Protection +1|10|50000
+Subdermal Armour|Protection +3|11|100000
+Wafer Jack|Bandwidth/4|12|10000
+Wafer Jack|Bandwidth/8|13|15000
+# rules: can exceed species max; long-term care/surgery Medic DM- equal to (implant TL - facility TL); install = surgery 1D weeks (Slow Drug shortens). Skill aug: one only, need skill 0+. Subdermal stacks with armour. Wafer jack: Expert programs for INT/EDU tasks, Computer/2 for Expert only, always running Intelligence Interface (no bandwidth); swap by physical media. Neural comm = comm by thought.

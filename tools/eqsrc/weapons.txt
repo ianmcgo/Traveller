@@ -1,0 +1,75 @@
+# Weapons name|TL|range|damage|kg|cost|mag|magcost|traits|notes
+## Melee (p124-125)  skill Melee (blade/bludgeon/unarmed)
+Blade|2|Melee|2D|1|100|||| Between a dagger and a cutlass
+Broadsword|2|Melee|4D|2|500|||Bulky|Heavy two-handed sword
+Club|1|Melee|2D|2|0||||Anything from a wooden club to a riot baton
+Cutlass|2|Melee|3D|0.5|200||||Standard shipboard blade
+Dagger|1|Melee|1D+2|0.5|10||||20-30cm knife
+Improvised|0|Melee|2D-2|0|0||||Whatever comes to hand
+Rapier|3|Melee|2D|0.5|200||||DM+1 when parrying
+Shield|1|Melee|1D|2|150||||Melee +1 when parrying (counts as Melee 1 if untrained)
+Staff|1|Melee|2D|2|0||||Length of wood or metal
+Stunstick|8|Melee|2D|0.5|300|||Stun|Ceramic shock baton
+Unarmed|0|Melee|1D||0||||Fists
+## Slug Throwers (p126-127) skill Gun Combat (slug)
+Antique Pistol|2|5m|2D-3|0.5|100|1|5||Flintlock; DM-1 to attacks unless well made; reload is a Gun Combat (slug) check taking 2D3 minor actions
+Autopistol|5|10m|3D-3|1|200|15|10||Standard sidearm for police and criminals
+Body Pistol|8|5m|2D|0|500|6|10||Plastic and bone; DM-4 to Electronics (sensors) checks to detect
+Gauss Pistol|13|20m|3D|1|500|40|20|AP 3, Auto 2|Electromagnetic dart pistol
+Revolver|4|10m|3D-3|0.5|150|6|5||Six-shooter
+Snub Pistol|8|5m|3D-3|0|150|6|10|Zero-G|Low recoil, for shipboard use
+Accelerator Rifle|9|250m|3D|2|900|15|30|Zero-G|Gyrojet rocket rounds for zero-G combat
+Advanced Combat Rifle|10|450m|3D|3|1000|40|15|Auto 3, Scope|Military rifle with smart sight and 40mm grenade launcher
+Antique Rifle|2|25m|3D-3|3|150|1|10||Musket; DM-1 to attacks; slow reload as antique pistol
+Assault Rifle|7|200m|3D|4|500|30|15|Auto 2|Standard infantry automatic rifle
+Autorifle|6|300m|3D|5|750|20|10|Auto 2|Battle rifle
+Gauss Rifle|12|600m|4D|4|1500|80|40|AP 5, Auto 3, Scope|Electromagnetic rail rifle
+Rifle|5|250m|3D|3|200|5|10||Hunting or light infantry rifle
+Shotgun|4|50m|4D|4|200|6|10|Bulky|Pellets ignore Dodge DMs but armour counts double
+Submachine Gun|6|25m|3D|3|400|20|10|Auto 3|Compact automatic weapon
+## Energy Weapons (p129-130) skill Gun Combat (energy); power pack recharges in 8 hours; swapping packs is a minor action
+Laser Pistol|9|20m|3D|2|2000|100|1000|Zero-G|Bulky, no recoil, belt power pack
+Laser Pistol|11|30m|3D+3|1|3000|100|1200|Zero-G|Pistol-sized, still needs a battery pack
+Stunner|8|5m|2D|0.5|500|100|200|Stun, Zero-G|Non-lethal shock weapon
+Stunner|10|5m|2D+3|0|750|100|200|Stun, Zero-G|Non-lethal shock weapon
+Stunner|12|10m|3D|0|1000|100|200|Stun, Zero-G|Non-lethal shock weapon
+Laser Carbine|9|150m|4D|4|2500|50|1000|Zero-G|Shorter, lighter laser rifle
+Laser Carbine|11|200m|4D+3|2|4000|50|3000|Zero-G|Shorter, lighter laser rifle
+Laser Rifle|9|200m|5D|5|3500|100|1500|Zero-G|Accurate at long range; heavy backpack
+Laser Rifle|11|400m|5D+3|3|8000|100|3500|Zero-G|Accurate at long range; backpack
+Laser Sniper Rifle|12|600m|5D+3|4|9000|6|250|Scope, Zero-G|Six shots, power pack built in
+Plasma Rifle|16|300m|6D|4|100000|Unlimited|0||Built to crack battle dress
+## Grenades (p131) thrown: Athletics (dexterity); launched: Heavy Weapons (portable)
+Aerosol Grenade|9|20m|-|0.5|15|||Blast 9|Mist cuts laser damage by 10 and blocks laser comms; lasts 1D x 3 rounds
+Frag Grenade|6|20m|5D|0.5|30|||Blast 9|Shrapnel blast
+Smoke Grenade|6|20m|-|0.5|15|||Blast 9|DM-2 to attacks into the cloud (IR sees through); lasts 1D x 3 rounds
+Stun Grenade|7|20m|3D|0.5|30|||Blast 9, Stun|Light and sound pulse that incapacitates
+## Heavy Weapons (p132-133) skill Heavy Weapons (portable)
+FGHP-14|14|450m|2DD|12|100000|||Radiation, Very Bulky|Fusion Gun, Human Portable: a directed nuclear blast; radiation hits the unprotected nearby
+FGHP-15|15|450m|2DD|12|400000|||Bulky, Radiation|Fusion Gun, Human Portable
+FGHP-16|16|450m|2DD|15|500000|||Radiation|Fusion Gun, Human Portable
+Grenade Launcher|7|100m|As grenade|6|400|6|0|Bulky|Fires any normal grenade (buy grenades separately)
+Machinegun|6|500m|3D|10|1500|60|100|Auto 4|Heavy automatic weapon
+PGHP-12|12|250m|1DD|10|20000|||Very Bulky|Plasma Gun, Human Portable; marine assault weapon, easiest in battle dress
+PGHP-13|13|450m|1DD|10|65000|||Bulky|Plasma Gun, Human Portable
+PGHP-14|14|450m|1DD|10|100000||||Plasma Gun, Human Portable
+RAM Grenade Launcher|8|250m|As grenade|2|800|6|0|Auto 3, Bulky|Rocket-assisted, up to three grenades per attack
+Rocket Launcher|6|120m|4D|8|2000|1|300|Blast 6|Backblast deals 3D; reload takes three minor actions
+Rocket Launcher|7|150m|4D+3|8|2000|1|400|Blast 6, Smart|Backblast deals 3D
+Rocket Launcher|8|200m|5D|8|2000|2|600|Blast 6, Scope, Smart|Backblast deals 3D
+Rocket Launcher|9|250m|5D+6|8|2000|2|800|Blast 6, Scope, Smart|Backblast deals 3D
+## Explosives (p134) skill Explosives; damage x Effect of the setting check; doubling the charge +1D damage and +1 Blast (cumulative)
+Plastic Explosive|6|-|3D|0|200|||Blast 9|Multi-purpose plastic explosive
+Pocket Nuke|12|-|6DD|4|250000|||Blast 1000, Radiation|Briefcase-sized and highly illegal; extra nukes add nothing
+TDX|12|-|4D|0|1000|||Blast 15|Gravity-polarised; blasts only horizontally
+## Weapon Options (p135) name|TL|cost|desc
+Auxiliary Grenade Launcher|7|1000|Underslung on any rifle; holds one grenade, three minor actions to reload
+Gyrostabiliser|9|500|Removes Bulky from a weapon (not Destructive weapons)
+Intelligent Weapon|11|1000|Adds Computer/0
+Intelligent Weapon|13|5000|Adds Computer/1
+Laser Sight|8|200|DM+1 to attacks under 50m
+Laser Sight|10|200|Invisible ultraviolet dot
+Scope|5|50|Rifle or heavy weapon gains the Scope trait
+Scope|7|50|Adds low-light image enhancement
+Secure Weapon|10|250|Only fires for an authorised user
+Suppressor|8|250|Non-automatic slug throwers; masks the shot
