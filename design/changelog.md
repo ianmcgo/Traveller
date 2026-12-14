@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 - 2026-12-14
+- Home screen with Character Generator, Rules, Wiki (under construction) and Dice Roller; Main Menu button in the header and sidebar everywhere. Sidebar shows only in Rules.
+- Traveller Creation and Skills and Tasks rewritten as clean summaries; career tables shown by an interactive career browser. Lore kept in tools/lore.
+- Character generator uses in-app popups only (no browser prompt/confirm dialogs).
+
 ## 1.2.0 - 2026-12-14
 - Character Generator: all 14 careers (incl. Prisoner and Psion), education, draft, events with clickable effects, mishaps, injuries, commissions, ageing, mustering out, medical bills, pensions, skill packages, roster saved in the browser, optional 3D dice.
 

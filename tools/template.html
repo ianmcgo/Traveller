@@ -126,18 +126,42 @@ mark{background:var(--hl);color:#000;border-radius:2px}
 #cgm,#cgm2{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:70}#cgm2{z-index:66}#cgm.open,#cgm2.open{display:flex}
 .cgm-box{background:var(--pn);border:1px solid var(--or);border-radius:6px;padding:16px 18px;max-width:560px;width:calc(100% - 32px);max-height:80vh;overflow:auto}
 .cgm-box h3{margin:0 0 8px;color:var(--or2);font-size:16px}
+.cgti{width:100%;background:var(--pn2);border:1px solid var(--ln);color:var(--tx);padding:8px;border-radius:4px;font-size:15px}
 .cgpre{white-space:pre-wrap;background:#0a0d12;border:1px solid var(--ln);padding:10px;border-radius:4px;font-size:13px}
 .cgroster>div{padding:4px 0;border-bottom:1px solid var(--ln)}.cgroster small{color:var(--mu)}
 @media (max-width:900px){.cgwrap{grid-template-columns:1fr}.cgsheet{position:static}}
 @media print{header,nav,.cgleft,.cgtools{display:none!important}main{margin:0!important}.cgwrap{display:block}.cgsheet{border:0}}
+body.nonav nav{display:none}body.nonav main{margin-left:0;max-width:1300px;margin-right:auto}
+header .hm{margin-left:auto;margin-right:4px}body.athome header .hm{visibility:hidden}
+nav .navhome{color:var(--or2);font-weight:700}
+.home{min-height:calc(100vh - 140px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at center,#1a2433 0,transparent 70%)}
+.hlogo{font-size:clamp(40px,8vw,84px);font-weight:800;letter-spacing:.3em;color:var(--or);text-shadow:0 0 30px #f26a2155}
+.hsub{color:var(--bl);letter-spacing:.4em;text-transform:uppercase;margin:4px 0 36px}
+.hgrid{display:grid;grid-template-columns:repeat(2,minmax(220px,300px));gap:18px}
+.hbtn{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 18px;background:linear-gradient(160deg,#1b222c,#11161d);border:1px solid var(--ln);border-top:3px solid var(--or);border-radius:6px;color:var(--tx);clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);transition:.15s}
+.hbtn:hover{text-decoration:none;border-color:var(--or);transform:translateY(-2px);box-shadow:0 0 24px #f26a2133}
+.hbtn .hi{font-size:34px;color:var(--or2)}.hbtn b{font-size:20px;letter-spacing:1px}.hbtn small{color:var(--mu)}
+.hver{margin-top:30px;color:var(--mu);font-size:12px}
+.uc{text-align:center;padding:60px 20px}.ucb{display:inline-block;padding:10px 26px;font-weight:800;letter-spacing:.3em;color:#111;background:repeating-linear-gradient(45deg,#f2c94c 0 18px,#222 18px 36px);border-radius:4px;margin-bottom:20px;text-shadow:0 0 6px #f2c94c}
+.uc p{color:var(--mu);max-width:520px;margin:0 auto 20px}
+section.wk{margin:0 0 30px;padding-bottom:6px;border-bottom:1px solid var(--ln)}section.wk h3{color:var(--or2);font-size:22px;margin:0 0 10px}
+section.wk table{margin:10px auto;max-width:100%}section.wk h4{color:var(--bl);margin:16px 0 6px}
+.wimg{display:block;max-width:min(100%,520px);max-height:340px;margin:6px auto 14px;border-radius:4px;box-shadow:0 4px 14px #0008;cursor:zoom-in}
+table.ev td:last-child,table.sk td:nth-child(2),table.sk td:nth-child(4){text-align:left}
+ol.steps li{margin:4px 0}
+.cpick{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 14px}.cpick .on{background:var(--or);color:#fff;border-color:var(--or)}
+.ctabs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:10px 0}.ctabs table{width:100%;margin:0}
+.cdesc{text-align:center;color:var(--mu);font-style:italic}
+@media (max-width:700px){.hgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><button id="menu">&#9776;</button><div class="logo" id="home">Traveller<small id="hver"></small></div><input id="q" type="search" placeholder="Search the rulebook... (press /)"></header>
+<header><button id="menu">&#9776;</button><div class="logo" id="home">Traveller<small id="hver"></small></div><button class="btn sm hm" id="homebtn">&#8962; Main Menu</button><input id="q" type="search" placeholder="Search the rulebook... (press /)"></header>
 <nav id="nav"></nav>
 <main id="main"></main>
 <div id="lb"><img alt=""></div>
 <script id="book" type="application/json">__BOOK__</script>
+<script id="wiki" type="application/json">__WIKI__</script>
 <template id="qr">__QR__</template>
 <script>
 __DICE3D__
@@ -146,18 +170,20 @@ __DICE3D__
 __CHARGEN__
 </script>
 <script>
+const WIKI=JSON.parse(document.getElementById('wiki').textContent);
+const WU=[];Object.entries(WIKI).forEach(([c,ss])=>ss.forEach(s=>WU.push({w:1,c:+c,id:s.id,n:s.t,t:s.h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ')})));
 const VERSION="__VERSION__",BUILT="__BUILT__";
 const B=JSON.parse(document.getElementById('book').textContent);
 const CH=B.chapters,PG=B.pages,byP={};PG.forEach(p=>byP[p.p]=p);
 const $=s=>document.querySelector(s),main=$('#main'),nav=$('#nav');
 const fmt=new Date(BUILT).toLocaleString(undefined,{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
 $('#hver').textContent='v'+VERSION+' · '+fmt;
-$('#home').onclick=()=>{location.hash='qr'};
+$('#home').onclick=()=>{location.hash='home'};$('#homebtn').onclick=()=>{location.hash='home'};
 function chEnd(i){return i+1<CH.length?CH[i+1][0]-1:PG[PG.length-1].p}
-function buildNav(){let h='<div class="grp">Play</div><a class="it" href="#qr">Quick Reference</a><a class="it" href="#dice">Dice Roller</a><a class="it" href="#chargen">Character Generator</a><div class="grp">Rulebook</div>';
+function buildNav(){let h='<a class="it navhome" href="#home">&#8962; Main Menu</a><div class="grp">Rules</div><a class="it" href="#qr">Quick Reference</a><div class="grp">Rulebook</div>';
 h+='<a class="it" href="#front">Front Matter</a>';
 CH.forEach(([s,n],i)=>{h+=`<a class="it" data-c="${i}" href="#c${i}">${n}</a><div class="sub" id="sub${i}">`;
-PG.filter(p=>p.c===i).forEach(p=>p.hd.forEach(([k,t,id])=>h+=`<a href="#c${i}/${id}">${t}</a>`));h+='</div>'});
+if(WIKI[i])WIKI[i].forEach(s=>h+=`<a href="#c${i}/${s.id}">${s.t}</a>`);else PG.filter(p=>p.c===i).forEach(p=>p.hd.forEach(([k,t,id])=>h+=`<a href="#c${i}/${id}">${t}</a>`));h+='</div>'});
 h+='<div class="grp">Browse</div><a class="it" href="#gallery">Art Gallery</a>';
 nav.innerHTML=h}
 function pageHTML(p,terms){let h=p.h;if(terms&&terms.length)h=hl(h,terms);
@@ -165,25 +191,49 @@ const arts=p.a.length?'<div class="arts">'+p.a.map(a=>`<img loading="lazy" src="
 return `<div class="page" id="pg${p.p}">${arts}${h}</div>`}
 function hl(h,terms){const re=new RegExp('('+terms.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');return h.replace(/>([^<]+)</g,(m,t)=>'>'+t.replace(re,'<mark>$1</mark>')+'<')}
 let curTerms=[];
+function srcLine(r){return `<p class="src">Source: Core Rulebook ${/[-,]/.test(r)?'pp.':'p.'} ${r}</p>`}
 function showCh(i,anchor){const [s,n]=CH[i];const ps=PG.filter(p=>p.c===i);
 let h=`<h2 class="ch">${n}</h2>`;
-h+=ps.map(p=>pageHTML(p,curTerms)).join('')+`<p class="src">Source: Core Rulebook pp. ${s}-${chEnd(i)}</p>`;
+if(WIKI[i])h+=WIKI[i].map(x=>`<section class="wk" id="${x.id}"><h3>${x.t}</h3>${curTerms.length?hl(x.h,curTerms):x.h}${srcLine(x.src)}</section>`).join('');
+else h+=ps.map(p=>pageHTML(p,curTerms)).join('')+srcLine(`${s}-${chEnd(i)}`);
 h+=`<div class="chnav">${i>0?`<a href="#c${i-1}">&larr; ${CH[i-1][1]}</a>`:'<span></span>'}${i<CH.length-1?`<a href="#c${i+1}">${CH[i+1][1]} &rarr;</a>`:''}</div>`;
-main.innerHTML=h;setOn(`[data-c="${i}"]`);document.querySelectorAll('nav .sub').forEach(e=>e.classList.remove('open'));$('#sub'+i).classList.add('open');
+main.innerHTML=h;const cw=main.querySelector('[data-careers]');if(cw)careerBrowser(cw);setOn(`[data-c="${i}"]`);document.querySelectorAll('nav .sub').forEach(e=>e.classList.remove('open'));$('#sub'+i).classList.add('open');
 const el=anchor&&document.getElementById(anchor);if(el){el.scrollIntoView();el.classList.add('flash')}else window.scrollTo(0,0)}
 function showFront(){main.innerHTML='<h2 class="ch">Front Matter</h2>'+PG.filter(p=>p.c===null).map(p=>pageHTML(p)).join('');setOn('[href="#front"]');window.scrollTo(0,0)}
 function setOn(sel){document.querySelectorAll('nav .it').forEach(e=>e.classList.remove('on'));const e=nav.querySelector(sel);if(e)e.classList.add('on');nav.classList.remove('open')}
-function secName(p){for(let n=p.p;n>=0;n--){const q=byP[n];if(q&&q.hd.length)return n===p.p?q.hd[0][1]:q.hd[q.hd.length-1][1]}return p.c===null?'Front Matter':CH[p.c][1]}
-function goPage(n){const p=byP[n];if(!p)return;location.hash=p.c===null?'front':`c${p.c}/pg${n}`}
+function wikiAt(n){const p=byP[n];if(!p||p.c===null||!WIKI[p.c])return null;const ss=WIKI[p.c];for(const s of ss){for(const part of s.src.split(',')){const [a,b]=part.trim().split('-').map(Number);if(n>=a&&n<=(b||a))return s}}return null}
+function secName(p){const w=wikiAt(p.p);if(w)return w.t;for(let n=p.p;n>=0;n--){const q=byP[n];if(q&&q.hd.length)return n===p.p?q.hd[0][1]:q.hd[q.hd.length-1][1]}return p.c===null?'Front Matter':CH[p.c][1]}
+function goPage(n){const p=byP[n];if(!p)return;const w=wikiAt(n);if(w){location.hash=`c${p.c}/${w.id}`;return}location.hash=p.c===null?'front':`c${p.c}/pg${n}`}
+
+function showHome(){main.innerHTML=`<div class="home"><div class="hlogo">TRAVELLER</div><div class="hsub">Solo Companion</div><div class="hgrid">
+<a class="hbtn" href="#chargen"><span class="hi">&#9737;</span><b>Character Generator</b><small>Roll up a Traveller, term by term</small></a>
+<a class="hbtn" href="#rules"><span class="hi">&#9776;</span><b>Rules</b><small>Quick reference and rules summaries</small></a>
+<a class="hbtn" href="#wiki"><span class="hi">&#10022;</span><b>Wiki</b><small>Lore of Charted Space</small></a>
+<a class="hbtn" href="#dice"><span class="hi">&#9856;</span><b>Dice Roller</b><small>3D dice, Boon and Bane, Effect</small></a>
+</div><div class="hver">v${VERSION} · ${fmt}</div></div>`;window.scrollTo(0,0)}
+function showWiki(){main.innerHTML=`<h2 class="ch">Wiki</h2><div class="uc"><div class="ucb">UNDER CONSTRUCTION</div><p>The lore wiki of Charted Space (the Imperium, aliens, worlds and history) is being assembled from the rulebook's setting material.</p><a class="btn" href="#home">&#8962; Back to Main Menu</a></div>`;window.scrollTo(0,0)}
+function careerBrowser(el){const draw=id=>{const c=CBY[id];const as=c.assign;const rk=a=>(c.ranks[a.id]||c.ranks.all);
+const tab=(title,rows)=>`<table><tr class="hd"><td>1D</td><td>${title}</td></tr>${rows.map((r,i)=>`<tr><td>${i+1}</td><td>${r}</td></tr>`).join('')}</table>`;
+let h=`<p class="cdesc">${c.desc}</p><p><b>Qualification:</b> ${c.qual?`${c.qual[0].replace('|',' or ')} ${c.qual[1]}+, DM-1 per previous career${c.ageDM?`, DM${c.ageDM[1]} if age ${c.ageDM[0]}+`:''}${c.autoQual?`; automatic with ${c.autoQual[0]} ${c.autoQual[1]}+`:''}`:'none'}${c.comm?` · <b>Commission:</b> ${c.comm[0]} ${c.comm[1]}+`:''}</p>`;
+h+=`<table><tr class="hd"><td>Assignment</td><td>Survival</td><td>Advancement</td><td></td></tr>${as.map(a=>`<tr><td><b>${a.n}</b></td><td>${a.surv[0]} ${a.surv[1]}+</td><td>${a.adv[0]} ${a.adv[1]}+</td><td>${a.d}</td></tr>`).join('')}</table>`;
+h+=`<table><tr class="hd"><td>Roll</td><td>Cash</td><td>Benefits</td></tr>${c.cash.map((v,i)=>`<tr><td>${i+1}</td><td>${v?'Cr'+v.toLocaleString():'—'}</td><td>${c.ben[i]}</td></tr>`).join('')}</table>`;
+h+='<div class="ctabs">'+tab('Personal Development',c.pd)+tab('Service Skills',c.ss)+(c.ae?tab(`Advanced Education (EDU ${c.aeMin||8}+)`,c.ae):'')+as.map(a=>tab(a.n,c.at[a.id])).join('')+(c.off?tab('Officer',c.off):'')+'</div>';
+const rs=c.ranks.all?[['All',c.ranks.all]]:as.map(a=>[a.n,c.ranks[a.id]]);if(c.oranks)rs.push(['Officer',c.oranks]);
+h+=`<table><tr class="hd"><td>Rank</td>${rs.map(r=>`<td>${r[0]}</td>`).join('')}</tr>${[0,1,2,3,4,5,6].map(i=>`<tr><td>${c.oranks&&false?'':i}</td>${rs.map(r=>{const x=r[1][i];return`<td>${x?[x[0],x[1]].filter(Boolean).join(' · ')||'—':'—'}</td>`}).join('')}</tr>`).join('')}</table>`;
+h+=`<h4>Mishaps (1D)</h4><table class="ev">${c.mishap.map((m,i)=>`<tr><td>${i+1}</td><td>${m}</td></tr>`).join('')}</table>`;
+h+=`<h4>Events (2D)</h4><table class="ev">${c.events.map((m,i)=>`<tr><td>${i+2}</td><td>${m}</td></tr>`).join('')}</table>`;
+el.querySelector('.cbody').innerHTML=h;el.querySelectorAll('.cpick button').forEach(b=>b.classList.toggle('on',b.dataset.k===id))};
+el.innerHTML=`<div class="cpick">${CAREERS.map(c=>`<button class="btn sm gh" data-k="${c.id}">${c.name}</button>`).join('')}</div><div class="cbody"></div>`;
+el.querySelector('.cpick').onclick=e=>{const b=e.target.closest('[data-k]');if(b)draw(b.dataset.k)};draw(CAREERS[0].id)}
 function showQR(){main.innerHTML=$('#qr').innerHTML;setOn('[href="#qr"]');window.scrollTo(0,0)}
 function showGallery(){let h='<h2 class="ch">Art Gallery</h2><p class="note">Illustrations extracted from the Core Rulebook. Click to enlarge, or use the section link to read the rules around it.</p><div class="gal">';
 PG.forEach(p=>p.a.forEach(a=>h+=`<figure><img loading="lazy" src="assets/images/${a}" alt="${secName(p)}"><figcaption><a data-p="${p.p}" class="pl">${secName(p)}</a> &middot; ${p.c===null?'Front':CH[p.c][1]}</figcaption></figure>`));
 main.innerHTML=h+'</div>';setOn('[href="#gallery"]');window.scrollTo(0,0)}
-function search(q){const terms=q.toLowerCase().split(/\s+/).filter(t=>t.length>1);if(!terms.length){route();return}
-const res=[];PG.forEach(p=>{const t=p.t.toLowerCase();let sc=0;for(const w of terms){const c=t.split(w).length-1;if(!c){sc=0;break}sc+=c}if(sc){const hdHit=p.hd.some(h=>terms.every(w=>h[1].toLowerCase().includes(w)));res.push([sc+(hdHit?50:0),p])}});
+function search(q){const terms=q.toLowerCase().split(/\s+/).filter(t=>t.length>1);if(!terms.length){route();return}document.body.classList.remove('nonav','athome');
+const res=[];WU.forEach(u=>{const t=u.t.toLowerCase();let sc=0;for(const w of terms){const c=t.split(w).length-1;if(!c){sc=0;break}sc+=c}if(sc)res.push([sc+(terms.every(w=>u.n.toLowerCase().includes(w))?50:0),u])});PG.forEach(p=>{if(p.c!==null&&WIKI[p.c])return;const t=p.t.toLowerCase();let sc=0;for(const w of terms){const c=t.split(w).length-1;if(!c){sc=0;break}sc+=c}if(sc){const hdHit=p.hd.some(h=>terms.every(w=>h[1].toLowerCase().includes(w)));res.push([sc+(hdHit?50:0),p])}});
 res.sort((a,b)=>b[0]-a[0]);
 let h=`<h2 class="ch">Search</h2><p class="note">${res.length} sections match "${q.replace(/</g,'&lt;')}"</p><div id="res">`;
-res.slice(0,80).forEach(([sc,p])=>{const t=p.t,i=t.toLowerCase().indexOf(terms[0]);const snip=t.slice(Math.max(0,i-90),i+200).replace(/</g,'&lt;');
+res.slice(0,80).forEach(([sc,p])=>{if(p.w){const t=p.t,i=t.toLowerCase().indexOf(terms[0]);const snip=t.slice(Math.max(0,i-90),i+200).replace(/</g,'&lt;');h+=`<div class="r" data-h="c${p.c}/${p.id}"><div class="t">${CH[p.c][1]} &middot; ${p.n}</div><div class="s">...${hl('>'+snip+'<',terms).slice(1,-1)}...</div></div>`;return}const t=p.t,i=t.toLowerCase().indexOf(terms[0]);const snip=t.slice(Math.max(0,i-90),i+200).replace(/</g,'&lt;');
 const hd=p.hd.length?p.hd.map(x=>x[1]).slice(0,3).join(' / '):'';
 h+=`<div class="r" data-go="${p.p}"><div class="t">${p.c===null?'Front':CH[p.c][1]}${hd?' &middot; '+hd:''}</div><div class="s">...${hl('>'+snip+'<',terms).slice(1,-1)}...</div></div>`});
 main.innerHTML=h+'</div>';curTerms=terms;window.scrollTo(0,0)}
@@ -212,12 +262,13 @@ sum=`<b>${r.total}</b>${r.ef!==null?` <span class="${good?'ok':'bad'}">${good?'S
 const show=()=>{$('#dout').innerHTML=out;$('#dlog').insertAdjacentHTML('afterbegin','<div>'+new Date().toLocaleTimeString()+' &middot; '+out.replace(/class="big"/,'')+'</div>')};
 roll3D({waves,sum,good,hud:'Ship\'s gaming table &middot; grav plate nominal',again:()=>roll()}).then(ok=>{show()})}
 function route(){const h=decodeURIComponent(location.hash.slice(1));curTerms=curTerms||[];
-if(!h||h==='qr')return showQR();if(h==='dice')return showDice();if(h==='chargen')return showChargen();if(h==='gallery')return showGallery();if(h==='front')return showFront();
+const rules=!(!h||h==='home'||h==='dice'||h==='chargen'||h.startsWith('wiki'));document.body.classList.toggle('nonav',!rules);document.body.classList.toggle('athome',!h||h==='home');
+if(!h||h==='home')return showHome();if(h==='rules'||h==='qr')return showQR();if(h.startsWith('wiki'))return showWiki();if(h==='dice')return showDice();if(h==='chargen')return showChargen();if(h==='gallery')return showGallery();if(h==='front')return showFront();
 let m=h.match(/^c(\d+)(?:\/(.+))?/);if(m)return showCh(+m[1],m[2]);showQR()}
 document.addEventListener('click',e=>{const t=e.target;
 if(t.classList.contains('pl')&&t.dataset.p){e.preventDefault();curTerms=[];goPage(+t.dataset.p)}
-else if(t.closest('.r')){goPage(+t.closest('.r').dataset.go)}
-else if(t.tagName==='IMG'&&(t.closest('.arts')||t.closest('.gal'))){$('#lb img').src=t.src;$('#lb').classList.add('open')}
+else if(t.closest('.r')){const r=t.closest('.r');if(r.dataset.h)location.hash=r.dataset.h;else goPage(+r.dataset.go)}
+else if(t.tagName==='IMG'&&(t.closest('.arts')||t.closest('.gal')||t.classList.contains('wimg'))){$('#lb img').src=t.src;$('#lb').classList.add('open')}
 else if(t.closest('#lb'))$('#lb').classList.remove('open')});
 let st;$('#q').addEventListener('input',e=>{clearTimeout(st);st=setTimeout(()=>search(e.target.value.trim()),250)});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';curTerms=[];route()}});
