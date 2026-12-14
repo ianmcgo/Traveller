@@ -1,6 +1,6 @@
 # Traveller Solo Companion - Design Index
 
-Current version: 1.4.1 (2026-12-14). Read only the design/ file you need.
+Current version: 1.5.0 (2026-12-14). Read only the design/ file you need.
 
 | File | Read when |
 |---|---|

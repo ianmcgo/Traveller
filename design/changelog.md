@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.0 - 2026-12-14
+- Vehicles (7 sections incl. catalogue and critical hit table), Spacecraft Operations (14 sections incl. running costs, D66 space encounters, salvage, jump, passengers, sensors, software, security, computed travel times) and Space Combat (10 sections incl. missiles, dogfights, boarding) rewritten as summaries.
+- Lore saved to tools/lore/spacecraft.md.
+
 ## 1.4.1 - 2026-12-14
 - Rules chapters rewritten as summaries: Combat (8 sections), Encounters and Dangers (15 sections, including D66 tables for quick characters, quirks, patrons, missions, targets, opposition and starport/rural/urban encounters) and Equipment (18 sections, tables generated from the shop catalogue).
 - Lore from Encounters and Dangers saved to tools/lore/encounters.md.
