@@ -1,0 +1,67 @@
+MODULAR CUTTER
+
+
+SMALL CRAFT               i
+
+
+The modular cutter is notable for having 30 tons
+dedicated to a detachable module; this allows the
+cutter to quickly and efficiently change roles during a
+voyage without needing extensive refits at a starport.
+While there are a great many customised modules
+
+available for the cutter, the three most common and
+routinely available for the cutter are listed below.
+
+ATV module: The ATV module costs MCr1.8
+Fuel module: The fuel module costs MCr1
+Open module: The open module costs MCr2
+
+TONS COST (MCr)                       Crew
+
+Hull: 20
+
+Running Costs
+
+TLIZ
+
+Hull                      50 tons, Streamlined                   —         3
+M-Drive                 Thrust 4                                         2           4
+J-Drive                 --                                             —        —
+Power Plant        Fusion (TL8) , Power 30            Ss         125
+Fuel Tanks           4 weeks operation                       1          —
+Bridge                                                                  5          0.5
+Computer             Computer/5                                            0.03
+Sensors               Basic                                         _        _
+Weapons           Fixed Mount                        =       0.1
+
+
+
+Systems              Modular Hull                            30        1.8
+Cabin Space x4                      | 6        | 0.3
+Software             Library                                   =        =
+Manoeuvre                              —_        _—
+
+Intellect
+
+
+Power Requirements
+
+
+
+Cargo
+
+Manoeuvre Drive
+
+
+
+
+
+
+
+
+2. MOQUIE VOCKING opdCe
+3. Cargo Bay
+
+
+

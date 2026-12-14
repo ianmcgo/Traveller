@@ -1,0 +1,110 @@
+From a simple horse drawn cart to a jet fighter, from
+
+a bicycle to a multi-turreted, super heavy grav tank,
+billions of vehicles exist across the galaxy. They serve
+as transportation systems that allow people to travel
+further, faster, while taking more with them.
+
+Travellers will come into contact with many vehicles
+of different types and it is important they know how
+all function.
+
+All vehicles share some common characteristics. The
+example shown here is a simple ground car found on
+most low-Tech Level industrialised worlds.
+
+MOVEMENT
+
+While the distance a Traveller, alien or animal can
+
+move is listed in metres per combat round, vehicles are
+capable of travelling much, much faster. For this reason,
+the rate at which a vehicle is moving is determined by
+Speed Bands, as shown on the Speed Bands table.
+This table shows the relative speed each Speed band
+represents in kilometres per hour for reference.
+
+A vehicle may change its current speed by one Speed
+Band at the start of every combat round if it is travelling
+at Fast speed or less, or by one Speed Band every
+minute if it is travelling faster. Travellers on foot will
+typically use the Idle band.
+
+The Speed Band Number is a useful abbreviation of the
+Speed Bands and is used for some rules a little further on.
+
+Speed Bands
+
+Speed Band SpeedBand Number Kilometres per Hour
+Stopped         0                            0
+
+Idle                1                             1-20
+
+Very Slow [2                            20-50
+
+Slow               8                               50-100
+Medium          4                                100-200
+
+High              5                            200-300
+
+Fast              6                            300-500
+Very Fast      7                        500-800
+Subsonic        8                               800-1 ,200
+Supersonic |9                                   1,200-—6,000
+Hypersonic | 10                         6,000 or more
+
+
+
+an
+
+ROUGH TERRAIN
+
+The listed speed for any ground vehicle is what is
+normally attainable on a relatively flat or even surface,
+such as a road, track or short grass. If a ground vehicle
+(any vehicle that uses the Drive skill) is taken off-road,
+the going will get more difficult.
+
+Any ground vehicle going off-road will suffer DM-2 to all
+checks to control it and its maximum speed is reduced
+by two Speed Bands.
+
+Some terrain is classed as Rough and cannot be
+traversed at all by most ground vehicles. Rough terrain
+comprises heavy forest, very broken ground, hills with
+20-50% slopes, and similar ground.
+
+A vehicle that is noted as being off-road capable, or
+requires the Drive (track) skill, does not suffer any
+penalties when it is driven off-road and can even
+negotiate rough terrain with care. Such vehicles can
+cross rough terrain while suffering DM-2 to all checks to
+control them and reducing their maximum speed by two
+Speed Bands.
+
+AIRBORNE MOVEMENT
+
+Most aircraft (vehicles that use the Flyer skill) are
+designed for a specific atmosphere and planetary gravity.
+This means aircraft can only fly on worlds with Size and
+Atmosphere codes within two of their world of creation.
+
+For example, an aircraft manufactured on a world with
+Size 7 and Atmosphere 7 could function properly on
+worlds with Atmosphere 5-9, and Size 5-9.
+
+Aircraft suffer DM-1 to all checks made to control them
+if they are not within their home Atmosphere and/or
+Size codes and cannot fly at all if they are operating
+beyond the range listed above.
+
+In any case, aircraft require a minimum Atmosphere 1
+in order to function.
+
+GRAV VEHICLES
+
+Vehicles using the Flyer (grav) skill employ anti-gravity
+technology rather than traditional methods of flight
+and so are unaffected by the Atmosphere and Size of
+worlds they travel on.
+

@@ -1,0 +1,177 @@
+il oy.
+
+UNIVERSE CREATION
+
+RIVALS, FACTIONS, CONNECTIONS & COLONIES
+
+The Government code determines the dominant
+government type on that planet but there are usually
+other factions such rival political parties, cultural
+groups, religions, rebels and so forth who oppose
+the government. Conflicts on a planet can involve the
+Travellers; they might be hired to smuggle weapons
+to a rebel group or be asked to investigate a political
+scandal involving a government leader.
+
+Roll D3 to determine how many factions there are on
+the planet, with DM+1 if the Government is 0 or 7,
+
+and DM-1 if the Government is 10 or more. In cases
+where the faction code is the same as the current
+Government code (or similar, such as two democracies
+or two dictatorships), then it is a splinter faction within
+the ruling government. In cases where it is radically
+different (anarchists against a bureaucracy), then the
+faction is a rebel group or movement.
+
+For each faction, use the Government table again to
+determine what form it takes. Then roll 2D on the Factions
+table below to determine the strength of each faction.
+
+On a balkanised world there may be dozens or even
+hundreds of governments but they are generally divided
+into factions with a common ideology or identity.
+
+Factions
+
+2D         Relative Strength
+
+2-3       Obscure group — few have heard of them, no
+popular support
+
+4-5       Fringe group — few supporters
+
+6-7       Minor group — some supporters
+
+8-9        Notable group — significant support, well
+known
+
+10-11 | Significant — nearly as powerful as
+government
+
+12         Overwhelming popular support — more
+powerful than government
+
+CULTURAL DIFFERENCES
+
+While colonies trace their heritage back to their mother
+worlds and patron governments and from then onto the
+ancient homeworlds of the species, every world has
+
+a measure of unique cultural drift. Spacefarers may
+run into bizarre customs or beliefs on different worlds.
+The referee should either decide how a culture has
+developed over the centuries or roll on the Cultural
+Differences table (or better yet, both — a combination
+of reasoned extrapolation and random strangeness
+produces a nicely organic-feeling culture).
+
+
+
+Cultural Differences
+
+D66
+11
+
+Culture
+Sexist — one gender is considered subservient or
+inferior to the other.
+
+12
+
+Religious — culture is heavily influenced by a
+religion or belief systems, possibly one unique to
+this world.
+
+13
+
+Artistic — art and culture are highly prized.
+Aesthetic design is important in all artefacts
+produced on world.
+
+14
+
+Ritualised — social interaction and trade is
+highly formalised. Politeness and adherence to
+traditional forms is considered very important.
+
+15
+
+Conservative — the culture resists change and
+outside influences.
+
+16
+
+Xenophobic — the culture distrusts outsiders
+and alien influences. Offworlders will face
+considerable prejudice.
+
+21
+
+Taboo — a particular topic is forbidden and cannot
+be discussed. Travellers who unwittingly mention
+this topic will be ostracised.
+
+22
+
+Deceptive — trickery and equivocation are considered
+acceptable. Honesty is a sign of weakness.
+
+23
+
+Liberal — the culture welcomes change and
+offworld influence. Travellers who bring new and
+strange ideas will be welcomed.
+
+24
+
+Honourable — one’s word is one’s bond in the
+culture. Lying is both rare and despised.
+
+25
+
+Influenced — the culture is heavily influenced by
+another, neighbouring world. Roll again for a cultural
+quirk that has been inherited from the culture.
+
+26
+
+Fusion — the culture is a merger of two distinct
+cultures. Roll again twice to determine the quirks
+inherited from these cultures. If the quirks are
+incompatible, then the culture is likely divided.
+
+Si
+
+Barbaric — physical strength and combat prowess
+are highly valued in the culture. Travellers may
+be challenged to a fight or dismissed if they seem
+incapable of defending themselves. Sports tend
+towards the bloody and violent.
+
+32
+
+Remnant — the culture is a surviving remnant of a
+once-great and vibrant civilisation, clinging to its
+former glory. The world is filled with crumbling ruins
+and every story revolves around the good old days.
+
+33
+
+Degenerate — the culture is falling apart and
+is on the brink of war or economic collapse.
+Violent protests are common and the social
+order is decaying.
+
+34
+
+Progressive — the culture is expanding and
+vibrant. Fortunes are being made in trade; science
+is forging bravely ahead.
+
+33
+
+Recovering — a recent trauma, such as a plague,
+war, disaster or despotic regime has left scars on
+the culture.
+

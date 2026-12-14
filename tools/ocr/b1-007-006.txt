@@ -1,0 +1,125 @@
+in
+
+INTRODUCTION
+
+D66: This is shorthand for a special way of rolling two
+six-sided dice. Before rolling nominate one dice as
+
+the ‘tens’ die and one as the ‘units’ die, to give youa
+two-digit number between 11 and 66. Some numbers
+cannot be rolled on a D66 (any number with a 7 or
+higher in it), giving you a total of 36 possible outcomes.
+
+Rolls: To determine if a Traveller succeeds or fails at
+a particular task, you must make a roll. A roll is always
+done by rolling 2D and adding any appropriate Dice
+Modifiers. If the total is equal to or greater than the
+target number for that roll, they succeed. The target
+number for a roll will always be listed in its description.
+For example, you may be asked to roll for STR 10+.
+This would mean roll two dice, add your Strength
+modifier and get 10 or more to succeed.
+
+Checks: A check is exactly the same as a roll but the
+Dice Modifier will always be a characteristic or skill.
+Thus, you will be asked for a characteristic check or
+skill check. For most characteristic or skill checks, you
+will need to get an 8 or more after all Dice Modifiers
+have been applied in order to succeed.
+
+Natural 2/Natural 12: Some rolls refer to a ‘natural’
+number — this is the actual number rolled on the dice
+before any modifiers are applied.
+
+Dice Modifier (DM): A number to be applied to a
+dice roll before it is used. Dice Modifiers are always
+followed by a sign, which indicates if the number is to
+be added to or subtracted from the roll. For example,
+DM-2 indicates that two is to be subtracted from the
+roll; DM+4 indicates that four is to be added to the roll.
+
+Rounding: Unless otherwise stated, whenever you are
+asked to divide in Traveller, always round down.
+
+TECH LEVELS
+
+The concept of Tech Levels (or TL) runs through
+Traveller in most of its universes. Tech Levels measure
+the scientific capacity of a world and the complexity and
+effectiveness of a piece of equipment. The Tech Level
+scale starts at 0. In the Charted Space universe, the most
+advanced scientists are probing the upper boundaries
+
+of TL15 but most core worlds range between TL10 and
+TL13. Out on the fringes of the Imperium in sectors like
+the Spinward Marches or Trojan Reach, Tech Levels
+vary wildly. Isolated systems visited only once or twice a
+generation might have slipped back into the darkness,
+losing technology to war or disaster. On other worlds,
+secret research bases, isolationist colonies or relics of the
+Ancients hold scientific secrets of vast worth.
+
+
+
+Even on a less advanced world, there might be
+examples of higher technology. A warlord on a primitive
+planet might enforce their rule with advanced weapons
+imported from offworld; colony worlds are often
+dependent on their sponsor civilisation for supplies and
+support. Some low-technology worlds are aware of the
+larger universe and have consciously decided to reject
+advanced technology.
+
+TLO (Primitive)
+
+No technology. TLO worlds have only discovered
+the simplest tools and principles and are on par with
+Earth’s Stone Age.
+
+TL1 (Primitive)
+
+Roughly on a par with Bronze or Iron age technology.
+TL1 science is mostly superstition but manufacture
+weapons and work metals.
+
+TL2 (Primitive)
+
+Renaissance technology. TL2 brings with it a greater
+understanding of chemistry, physics, biology and
+astronomy as well as the scientific method.
+
+TL3 (Primitive)
+
+The advances of TL2 are now applied, bringing the
+germ of industrial revolution and steam power. Primitive
+firearms now dominate the battlefield. This is roughly
+comparable to the early 19" Century.
+
+TL4 (Industrial)
+
+The transition to industrial revolution is complete,
+bringing plastics, radio and other such inventions.
+Roughly comparable to the late 19"/early 20" Century.
+
+TL5 (Industrial)
+
+TL5 brings widespread electrification,
+telecommunications and internal combustion. At the
+high end of the TL, atomics and primitive computing
+appear. Roughly on a par with the mid-20" Century.
+
+TL6 (Industrial)
+
+TL6 brings the development of fission power and more
+advanced computing. Advances in materials technology
+and rocketry bring about the dawn of the space age.
+
+TL7 (Pre-Stellar)
+
+A pre-stellar society can reach orbit reliably and
+
+has telecommunications satellites. Computers and
+integrated circuits become ubiquitous. At the time of
+writing, Earth is currently somewhere between TL7
+and TL8.
+

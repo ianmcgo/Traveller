@@ -1,0 +1,118 @@
+from the vehicle too, as the sudden movement will
+make aimed attacks difficult. This lasts until the driver’s
+next action.
+
+Manoeuvre: A driver can manoeuvre their vehicle
+without making any skill checks. This allows the vehicle
+to avoid large or obvious obstacles, get to where it is
+going, move out of one fire arc of an enemy vehicle
+and into a different one, or change the fire arc a single
+target is in. More extreme manoeuvres are covered by
+the Stunt action.
+
+Ram: Deliberately driving a vehicle into someone
+
+or something requires a significant action and a
+successful skill check (skill determined by vehicle).
+Ram attacks are affected by dodging and evasive
+action as normal. The referee may grant bonuses to a
+ram attempt or declare it automatically successful if the
+target is particularly large or stationary.
+
+Stunt: With a successful skill check the driver or pilot
+can do pretty much anything it is possible to do in
+
+their vehicle — stand a car up on two wheels, perform
+stunning aerobatics in a jet fighter or skim a speedboat
+over a low sandbar. A stunt can be used to put a single
+target into one additional fire arc for one round (putting
+an enemy vehicle into both front and rear arcs by
+spinning a car, for example), to set up some other skill
+check (often allowing passengers to line up weapons)
+using the rules for task chains on page 63, to achieve
+something that would normally be very difficult or
+impossible in the vehicle (driving down an alley too
+narrow for the car by flipping it onto two wheels), to
+achieve up to three manoeuvre actions in one go, just
+to show off, or anything else you can imagine. The
+referee is free to set the difficulty of the skill check to
+reflect the attempted action.
+
+Weave: In an environment with many obstacles,
+such as an inner city or tight underground caverns,
+
+a driver or pilot may choose to weave their vehicle
+
+in and around obstacles at high speed in order to
+evade pursuit. The driver chooses a weaving score,
+between one and their current Speed Band Number
+and must then make a skill check (skill determined by
+vehicle) with the weaving score as a negative DM on
+this check. If they fail, they have driven/flown into an
+obstacle and crashed. If they succeed, any pursuers
+must also choose a weave action in their turn and
+make the skill check at the same penalty with the
+same consequence for failure. Alternatively, they can
+choose to break off pursuit and either give up or try to
+reacquire the target later.
+
+
+
+VEHICLE WEAPONS
+
+Attacking with ranged weapons mounted upon a
+vehicle uses the same rules as detailed in the Combat
+chapter, with the following exceptions:
+
+Firing a vehicle-mounted weapon uses the Heavy
+Weapons (vehicle) skill.
+
+The Range of weapons designed to be mounted on
+vehicles is noted in kilometres, not metres.
+
+All weapons mounted on a closed vehicle may not
+be used to attack targets within 5% of the weapon’s
+Range. They are simply not designed to engage
+close targets.
+
+Note that unless a vehicle-mounted weapon has
+the Scope trait (see page 79), all attacks made at
+
+a range greater than one kilometre (as opposed
+
+to 100 metres for Travellers shooting on foot) are
+automatically considered to be Extreme range.
+Weapons mounted on vehicles are subject to fire arcs.
+An additional DM-1 is imposed on all attack rolls for
+every Speed Band difference between the attacker
+and its target. This applies to Passengers firing
+from the vehicle as well.
+
+FIRE ARCS
+
+Weapons mounted on vehicles are limited in what
+direction they can fire. Aweapon mounted in the front
+arc, for example, can only fire into a 90° area in front of
+the vehicle. Weapons in turrets can fire in any direction.
+
+What weapons a vehicle has in which fire arcs is listed
+in its description.
+
+Examples of Fire Arcs
+
+90° Pintle Mount Forward Facing Fire Arc
+
+90° Pintle Mount Rear Facing Fire Arc
+
+90° Pintle Mount Left Facing Fire Arc
+
+90° Pintle Mount Right Facing Fire Arc
+
+360° Turret Fire Arc
+
+Fixed Mount Forward Facing Fire Arc
+
+Fixed Mount Rear Facing Fire Arc
+
+SATOIHIA
+

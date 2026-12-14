@@ -1,0 +1,105 @@
+SYSTEM DEFENCE BO
+
+
+CLASS/TYPE: N/A          >
+
+
+The range of possible system defence boat (SDB)
+configurations is huge, if not actually infinite. This
+example is typical for Tech Level 15 systems;
+Heavily armoured and equipped with both missile
+and laser weaponry. Its function is to operate
+
+within a star system and defend it from invading
+forces. SDB's can be used in space combat against
+starships or they may be pressed into service as
+air and orbital superiority craft in operations against
+
+Because SDBs have no jump drives, shifting them
+from system-to-system can be a problem. Some
+have jump shuttles that attach themselves to the
+boat and provide jump capability. Another method
+
+is simple transport in large bulk cargo carriers; the
+SDBs are loaded into 10,000-ton or 20,000-ton bulk
+carriers for the multi-parsec journey. This method,
+of course, is not recommended if immediate combat
+is expected at the destination.
+
+
+ground forces.
+
+TUS
+
+
+
+
+Hull                 200 tons, Standard                 =       10
+Reinforced                          =       S
+Armour          Crystaliron, Armour: 13          oe)     CLS
+M-Drive              Thrust 9                                  18        36
+J-Drive             =                                    =       =
+Power Plant       Fusion, Power 240                 16       16
+Fuel Tanks         12 weeks operation                  6         =
+Bridge                                                    10       1
+Computer         Computer/35                        _—       30
+Sensors           Improved, Countermeasures      5        1223
+Weapons           Triple Turret (beam lasers)         1         25
+Triple Turret (missile rack)          1         3:25
+Ammunition       Missile Storage (144 missiles)     2       —
+Armoured         Bridge                               1        0.2
+Bulkheads         Manoeuvre Drive                   1.8      0.36
+
+Captain,
+
+Pilots x3, Engineer,
+Maintenance,
+Medic, Gunners x4,
+Administrator, Officer
+
+MAINTENANCE COST
+Cr11184/month
+PURCHASE COST
+MCr134.217
+
+
+Power Plant
+Sensors
+
+Systems             Repair Drones
+Fuel Scoops
+
+
+Power Requirements
+
+
+
+Fuel Processor (20 tons/day)       |  1
+
+0.05                         Manoeuvre Drive
+Medical Bay
+
+180
+
+
+
+Software           Auto Repair/1
+Evade/2
+Fire Control/2
+Library
+Manoeuvre
+Intellect
+
+
+
+
+Staterooms        Standard x15                         60       AS
+Common Areas                                                    4          0.4
+Cargo                                                                                 22.85 |—
+
+
+
+SYSTEM
+DEFENCE BOAT
+
+

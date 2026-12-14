@@ -1,0 +1,83 @@
+—
+—
+Lu
+—
+=
+=
+fo j
+“wo
+
+Portable Computer: A portable computer is a
+computer system with considerable processing
+power, yet able to be easily carried — in today’s world,
+this covers laptops and tablets of all sizes. It is more
+powerful than a computer terminal and can be used
+without access to a network.
+
+TL             PROCESSING          MASS         COST
+TL7 —__ Computer/0         5kg        Cr500
+TL8           Computer/1                2kg              Cr250
+TLO          Computer/1              1kg             Cr100
+TL10  Computer/2            0.5kg        Cr500
+TL11        Computer/2              0.5kg          Cr300
+TL12 | Computer/3            0.5kg        Cr1000
+TL13        Computer/4              0.5kg          Cr1500
+TL14.— Computer/5         0.5kg      Cr5000
+
+OPTIONS
+
+Comms (TLB+): Any computer of TL8 or more can
+act as a short-ranged comm unit or transceiver if
+specified at purchase. This does not increase the
+cost of the computer.
+
+Data Display/Recorder (TLI3): This headpiece
+provides a continuous heads-up display for the user,
+allowing them to view computer data from any linked
+system. DD/R headsets are commonly used by starship
+crews, to access information without changing their
+primary console displays. DD/Rs can display data from
+any system, not just computers — they can display vacc
+suit oxygen reserves, grav belt status, neural activity
+scanner results and so forth. Costs Cr500.
+
+Data Wafer (TLID): The standard medium of
+information storage in many universes is the data wafer,
+a rectangle of hardened plastic about the size of a credit
+card. The interface for a data wafer is standardised but
+the internal workings vary. ATL10 data wafer is memory
+diamond, with information encoded in structures of
+carbon atoms; more advanced wafers use more exotic
+means of data storage. Costs Cr5.
+
+
+Computer terminal
+
+Data Display/Recorder
+
+Specialised Computer: A computer can be designed
+for a specific purpose, which gives it a Processing
+Score of +1 or +2 higher for that software only. The
+navigation hand computer used by an explorer, for
+example, might be only a Computer/1 but could run the
+Navigation/3 software because it is specially designed
+for that task. A specialised computer costs 25% more
+per added rating — so, a Computer/1, Navigation/3
+portable computer costs 150% of the cost of a basic
+Computer/1. At TL9 this would be Cr150.
+
+
+SOFTWARE PACKAGE
+Expert/1
+Expert/2
+Expert/3
+
+MAXIMUM DIFFICULTY
+Difficult (10+)
+
+Very Difficult (12+)
+Formidable (14+)
+
+
+
+

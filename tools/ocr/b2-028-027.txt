@@ -1,0 +1,136 @@
+ee
+
+SENSORS
+
+All spacecraft have advanced sensors that allow them
+to spot potential threats and items of interest from
+possibly thousands of kilometres distant. They have
+limited automatic operation but, as always, it requires a
+human present to actually interpret the information in a
+useful way.
+
+Under normal circumstances, an Electronics (sensors)
+check is all that is required to detect and identify a
+target that has moved into range of sensors. What
+information can be determined from this depends on
+the type of sensors employed.
+
+The kind of sensors a ship possesses depends on the
+sensor package installed. Distances between ships and
+other objects in space is determined by range bands,
+as shown on the Range Bands table.
+
+Once the range has been determined, consult the
+Sensor Target and Sensor Detail tables to determine
+what information can be gleaned on the target from the
+sensors on board.
+
+Sensor Target
+
+
+LS
+Range Bands
+
+Range Band             Distance
+
+Adjacent                1km or less
+
+Close                    1-—10km
+
+Short                    11-1,250km
+Medium                 1,251-10,000km
+Long                     10,001—25,000km
+Very Long               25,001—50,000km
+Distant                 More than 50,000km
+SENSOR TYPES
+
+The following are the types of sensor commonly found
+on spacecraft across Tech Levels.
+
+Visual (all): Electronically-enhanced telescopes.
+Thermal (all): Picking up heat emissions.
+
+EM (all): Sensors detecting emissions across the
+electromagnetic spectrum from low-frequency radio
+waves to gamma rays.
+
+Radar/Lidar (all): Detects physical objects. Active use
+bounces beams off a target and thus makes it easier to
+be seen (DM+2 to Electronics (sensors) checks to be
+detected in return).
+
+NAS (advanced): Neural Activity Scanner. Detects
+neural activity and intelligence.
+
+Densitometers (improved): Determines internal
+structure and makeup of an object through its natural gravity.
+
+
+Range  Visual  Thermal EM  Active Radar/Lidar Passive Radar/Lidar NAS   Densitometer
+
+Adjacent    Full      Full      Full      Full             Limited             Full       Full
+Close       Full      Full      Full      Full             Limited             Limited    Full
+Short       Limited | Full      Limited | Full             Minimal            Minimal    Limited
+Medium     Limited |Limited |Limited | Limited          Minimal            None      Minimal
+Long       Minimal |Limited {Minimal | Limited          None              None      None
+Very Long {Minimal |Minimal {Minimal | Minimal              None                     None         None
+
+
+
+OPERATIO
+
+Distant         | None
+
+Sensor Detail
+Detail            Visual
+
+| Minimal
+
+| None
+
+Thermal
+
+| Minimal
+
+EM
+
+
+| None           | None
+
+Active Radar/Lidar NAS
+
+| None
+
+Densitometer
+
+
+Fine details
+
+Fine temperature
+gradations, individual
+
+Individual
+systems
+
+Fine details
+
+Individual brain | Fine details
+activity
+
+
+heat sources on
+exterior
+
+
+
+
+Limited       Shape and     Hot or cold spots        Powerful EM| Shape and          Level of           Internal
+structure                                       sources        structure              activity             structure
+Minimal       Basic outline | Hot or cold overall       Presence or | Basic outline        Presence or      External
+absence of                             absence of       structure
+activity                                   activity
+
+
+
+
+

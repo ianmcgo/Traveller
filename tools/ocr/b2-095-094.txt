@@ -1,0 +1,98 @@
+PASSENGER SHUTTLE
+
+
+SMALL CRAFT               i
+
+
+Intended for routine passenger transport this shuttle
+fills the need at a reasonable price point. Capable of
+carrying up to 240 passengers.
+
+The shuttle has a small cargo bay, passenger area
+
+Normally only the passenger area is accessible to
+non-crew and operations are sufficiently routine
+that no stewards are carried. Nor do the crew
+interact with the passengers except to pass on
+announcements when necessary.
+
+
+and crew section seperated by internal bulkheads.    y
+
+
+
+
+TLI2                                                               TONS COST (MCr)
+
+N/                           Pilot, Co-pilot
+
+Hull               95 tons, Streamlined              —_
+
+M-Drive            Thrust 1                             0.95     1.9
+
+J-Drive             —                                    —       —_—
+
+Power Plant       Fusion (TL8), Power 30            4)        eS
+
+Fuel Tanks         4 weeks operation                   1         _—
+
+Bridge                                                   6        0.5                    MAINTENANCE COST
+Computer         Computer/5                         _—       0.03                        Cr827.25/month
+Sensors           Basic                                = iE:                        PURCHASE COST
+
+
+
+Acceleration
+Bench
+
+X60 (240 passengers)
+
+\°
+
+
+MCr9.927
+
+
+Systems
+
+
+
+Software               Library
+Manoeuvre
+Intellect
+
+
+|    PUWGE! NEQUE GHGS
+
+
+Common Areas
+
+0.8
+
+Cargo
+
+16.05
+
+Manoeuvre Drive
+10
+
+
+
+
+Sensors
+1
+
+
+
+
+
+
+
+
+1. Bridge
+2. Cargo Bay
+
+
+
+
+

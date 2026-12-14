@@ -1,0 +1,170 @@
+Critical Hit Effects
+
+Severity
+
+Location      1                   2                    3)
+
+Fuel               Leak — will        Leak — will          Leak — will
+run dry in 2D |rundryin1D | run dry in 1D
+hours             hours               minutes
+
+Power Plant | Speed            Speed             Speed
+reduced by | reduced by D3 | reduced by
+one Band       Bands            1D Bands
+
+Weapon        Random         Random           Random
+weapon          weapon           weapon
+suffers DM-2 | disabled          destroyed
+when used
+
+Armour         Armour on       Armour on         Armour on
+the facing       the facing hit | the facing hit
+hit reduced     reduced by      reduced by
+by -1                 -1D                     -1D
+
+Hull             Vehicle           Vehicle suffers | Vehicle
+suffers 1D      2D damage      suffers 3D
+damage                               damage.
+
+Watercraft will
+start to take
+on water
+
+Cargo           10% of cargo | 1D x 10%          2D x 10%
+destroyed         of cargo             of cargo
+
+destroyed         destroyed
+
+Occupants | Random         Random           D3 occupants
+occupant         occupant           take 2D
+takes 1D        takes 2D          damage
+damage          damage
+
+Drive            All checks       All checks to | All checks
+
+System         to control        control vehicle | to control
+vehicle suffer | suffer DM+2     vehicle
+DM-1             and speed        suffer DM-3
+
+reduced by      and speed
+one Band        reduced by
+D3 Bands
+
+Systems       All checks to | Roll 1D.            Roll 1D.
+use comms, | The vehicle       The vehicle
+sensors and | loses the          loses the
+computers      use of 1-2:       use of 1-2:
+suffer DM-2 | Comms, 3-4: | Comms, 3-4:
+
+Sensors, 5-6: | Sensors, 5-6:
+Computer         Computer
+
+
+
+4
+
+Leak — will
+run dry in 1D
+rounds
+
+3)
+
+Fuel explodes,
+Hull Severity
+increased by +1
+
+6
+
+Fuel explodes,
+Hull Severity
+increased by +1D
+
+Speed reduced
+
+Speed reduced
+
+Speed reduced
+
+the facing hit
+reduced by -2D
+
+the facing hit
+reduced by -2D,
+Hull Severity
+increased by +1
+
+to zero               to zero, Hull         to zero, Hull
+Severity              Severity
+increased by +1 | increased by +1D
+
+Random             Random              Random weapon
+
+weapon              weapon              explodes,
+
+explodes,           explodes,           Hull Severity
+
+Hull Severity      Hull Severity       increased by +1
+
+increased by +1 | increased by +1
+
+Armour on            Armour on            Armour on
+
+the facing hit
+reduced by -2D,
+Hull Severity
+increased by +1
+
+Vehicle suffers
+
+Vehicle suffers
+
+Vehicle suffers
+
+increased by +1
+
+4D damage.       5D damage.        6D damage.
+Watercraft will | Watercraft             Watercraft will
+sink in 1D hours | will sink in 1D     sink in D3 rounds
+minutes
+All cargo           All cargo           All cargo
+destroyed          destroyed,          destroyed,
+Hull Severity       Hull Severity
+
+increased by +1
+
+1D occupants
+
+1D occupants
+
+All occupants
+
+control vehicle
+suffer DM-4 and
+speed reduced
+by 1D Bands
+
+to zero
+
+take 2D             take 3D damage | take 4D damage
+damage
+All checks to      Speed reduced | Speed reduced
+
+to zero, Hull
+Severity
+increased by +1
+
+Roll 1D. The
+vehicle loses
+the use of 1-2:
+Comms, 3-4:
+Sensors, 5-6:
+Computer
+
+Hull Severity
+increased by +1
+
+Hull Severity
+increased by +1
+
+STTOIHIA
+

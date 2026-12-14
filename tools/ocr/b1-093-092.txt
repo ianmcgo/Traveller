@@ -1,0 +1,121 @@
+si rc ell
+lA
+
+Allies and Enemies
+
+D66__Character            D66 Character
+
+11     Naval Officer      41 _|Bored Noble
+
+12     Imperial Diplomat |42 | Planetary Governor
+
+13     Crooked Trader |43 | Inveterate Gambler
+
+14     Medical Doctor |44 | Crusading Journalist
+
+1s       Eccentric               45 |Doomsday Cultist
+Scientist
+
+16       Mercenary             46 __| Corporate Agent
+
+21     Famous            51. | Criminal Syndicate
+Performer
+
+22 |Alien Thief           52 | Military Governor
+
+23      Free Trader          53 | Army Quartermaster
+
+24     Explorer           54 ___| Private Investigator
+
+25       Marine Captain |55 | Starport Administrator
+
+26      Corporate             56 ‘(| Retired Admiral
+Executive
+
+Sil        Researcher            61 _| Alien Ambassador
+
+32       Cultural Attaché |62 |Smuggler
+
+oi)     Religious Leader |63 | Weapons Inspector
+
+34      Conspirator          64  |Elder Statesman
+
+35      Rich Noble          65 __| Planetary Warlord
+
+36       Artificial                  66 | Imperial Agent
+Intelligence
+
+Experience
+Exverience Level
+
+Skills
+
+
+7 Oo se
+
+Character Quirks
+
+D66 Quirk                  D66__Quirk
+11 | Loyal                  41 | Rumour-monger
+12 |Distracted by        42 | Unusually provincial
+other worries
+13 |In debt to             43 | Drunkard or drug
+criminals                     addict
+14 |Makes very bad |44 |Government informant
+jokes
+15 | Will betray           45 |Mistakes a Traveller
+characters                   for someone else
+16 | Aggressive           46 |Possesses unusually
+advanced technology
+21 |Has secret allies |51  |Unusually handsome
+or beautiful
+22 |Secret anagathic |52 | Spying on the
+user                          Travellers
+23 | Looking for             53 |Possesses TAS
+something                   membership
+24 | Helpful                 54 | Is secretly hostile
+towards the Travellers
+25 | Forgetful              55 | Wants to borrow
+money
+26 |Wants to hire the |56 _ |Is convinced the
+Travellers                    Travellers are
+dangerous
+31 |Has useful          61 | Involved in political
+contacts                     intrigue
+32 | Artistic                 62 |Has a dangerous
+secret
+33 | Easily confused      63 | Wants to get off planet
+as soon as possible
+34 | Unusually ugly       64 _|Attracted to a Traveller
+35 |Worried about       65 | From offworld
+current situation
+36 |Shows pictures of |66 | Possesses telepathy or
+
+their children
+
+other unusual quality
+
+Averaae Skill Level Characteristics
+
+
+NCOUNTERS ANI
+
+Green Non-combatant
+
++0
+
+Drive/Flyer                                     0
+Green Combatant                Drive/Flyer, Gun Combat, Melee              0                    +0
+Average Non-combatant         Drive/Flyer, Profession                         1                    tl
+Average Combatant             Drive/Flyer, Gun Combat, Melee, Recon      1                    +1
+Experienced Non-combatant    Admin, Drive/Flyer, Profession                2.                   ar, te
+Experienced Combatant          Drive/Flyer, Gun Combat, Heavy Weapons, |2                     +1, +2
+Melee, Recon
+Elite Non-combatant            Admin, Drive/Flyer, Investigate, Profession |3                   arf ae, or
+Elite Combatant                 Drive/Flyer, Gun Combat, Heavy Weapons, |3                    se) 322, oe}
+
+
+| Melee, Recon, Tactics
+
+
+

@@ -1,0 +1,101 @@
+SUBSIDISED MERCHANT
+
+
+TYPE: R
+
+
+The subsidised merchant (also called the fat trader)
+is a trading vessel intended to meet the commercial
+needs of clusters of worlds. It is twice the size of a
+free trader but carries cargo far more efficiently with
+a cavernous cargo bay more than twice the size
+
+theoretically swallow a free trader whole. This ship
+normally requires a crew of five, although the pilot
+also operates the launch, a steward is only necessary
+if carrying commercial passengers and gunners may
+be added to the list if weapons are installed.
+
+
+of that within its little cousin. In fact, if its cargo bay
+doors were larger, the subsidised merchant could
+
+
+
+
+
+TLI2                                                          TONS COST (MCr)
+Hull                  400 tons, Streamlined               —       24
+
+M-Drive            Thrust 1                             4        8
+
+J-Drive              Jump-1                                 15       225
+
+Power Plant       Fusion, Power 135                  9        9
+
+Fuel Tanks           J-1, 4 weeks operation                41         —
+
+Bridge                                                       20       2
+Computer          Computer/5                           —       0.03
+Sensors            Civilian Grade                        1         6)
+
+Weapons           —                                      —_—       —
+
+Pilot, Astrogator,
+Engineer, Medic,
+Steward
+
+MAINTENANCE COST
+Cr6529/month
+
+
+Systems            Fuel Scoop                           —_       —
+Fuel Processors (20 tons/day) | 1        0.05
+Docking Space (20 tons)           fae       5.5
+Launch                                _—       2.30%
+
+Software           Jump Control/1                       —       0.1
+Library                                 _—       —
+Manoeuvre                           —       —
+Intellect                                —       —
+
+Staterooms        Standard x19                         76       915
+Low Berths x9                          45       0.45
+
+
+
+PURCHASE COST
+MCr78.3423
+
+Basic Ship Systems
+80
+
+Manoeuvre Drive
+40
+
+Jump Drive
+
+
+Common Areas
+
+5.9
+
+0.55
+
+Cargo
+
+201
+
+40
+
+Sensors
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,80 @@
+LIGHT FIGHTER
+
+
+SMALL CRAFT                i
+
+
+Consisting of little more than a power plant and pulse         Designed to adhere to a strict budget, the Light
+laser with a pilot strapped to the top, the light fighter is         Fighter allows even the poorest worlds a chance
+a small, fast and highly manoeuvrable craft designed           at self-defence.
+
+
+to make high-speed runs on enemy ships and destroy
+other small craft.
+
+
+
+
+TLIZ                                                      TONS COST (MCr)
+Hull                 10 tons, Streamlined               —_—       0.6
+Armour            Crystaliron, Armour: 2              0:25     0.06
+M-Drive                Thrust 6                                       0.6        12
+J-Drive             =                                    =       =
+Power Plant       Fusion, Power 15                  1        1
+Fuel Tanks         4 weeks operation                   1         —_—
+Bridge                   Cockpit                                          i165)        0.01
+Computer         Computer/5                         _—       0.03
+Sensors            Military Grade                        2         41
+Weapons          Fixed Mount (pulse laser)         —       el
+
+Systems
+
+Pilot
+
+MAINTENANCE COST
+Cr758/month
+PURCHASE COST
+MCr9.09
+
+
+Software             Fire Control/1
+Library
+Manoeuvre
+Intellect
+
+
+Basic Ship Systems
+2
+
+Manoeuvre Drive
+
+
+Cargo
+
+3:05)
+
+
+
+
+
+
+
+1. Bridge
+2. Cargo Bay
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

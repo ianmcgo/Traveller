@@ -1,0 +1,97 @@
+AIR/RAFT                                       ATV
+
+
+
+
+An open-topped vehicle supported by anti-gravity
+technology, Air/rafts are capeable of reaching orbit but
+passengers must wear vacc suits. They are ubiquitous,
+remarkably reliable and flexible vehicles.
+
+NOTE: A cargo carrying version of the aircraft is
+available. This has Crew: 1, Passengers: 0 and
+Cargo: 1.5ton.
+
+EQUIPMENT AND WEAPONS
+
+Autopilot (improved), Communications System
+(improved), Computer/1, Entertainment System,
+Navigation System (basic), Sensor System (basic).
+
+TL           [8
+
+An enclosed, pressurised all-terrain ground vehicle.
+The vehicle is capeable of floating on calm water
+
+and has a suit of built-in sensors and communication
+equipment (usually a laser tranceiver) making it ideal
+for exploration. An ATV has a hardpoint for a turret but
+does not normally come with a weapon
+
+NOTE: A tracked version of the ATV is available. This
+uses the Drive (track) skill, has Speed: Medium (slow)
+and costs Cr175000.
+
+EQUIPMENT AND WEAPONS
+
+Aquatic drive, Communications system (improved),
+Computer/1, Life support (short term), Navigation
+System (improved), Sensor System (improved),
+
+
+SKILL                  Flyer (grav)                                Small turret.
+
+AGILITY               +1                                            TL
+
+
+
+
+SPEED (CRUISE) | High (medium)
+
+RANGE (CRUISE) | 1,000 (1,500)
+
+CREW                         1
+PASSENGERS          5
+CARGO                 0.25 tons
+HULL                   16
+SHIPPING             4 tons
+COST                          Cr250000
+
+ARPMOIIPR
+
+SKILL                  Drive (wheel)
+AGILITY               -2
+
+SPEED (CRUISE) | High (medium)
+RANGE (CRUISE) | 600 (900)
+CREW                         1
+PASSENGERS          7
+
+CARGO               2.5 tons
+
+HULL                  60
+
+SHIPPING             10 tons
+
+
+
+ee ee:
+
+FRONT | 10      REAR | 10      SIDES | 10
+
+COST
+
+ARMOUR
+
+FRONT | 6
+
+
+ Cr155000
+
+REAR | 6         SIDES |6
+
+
+
+
+
+

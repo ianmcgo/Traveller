@@ -1,0 +1,86 @@
+
+
+
+
+Computer Weave (TLIO): Computer weave can be
+added to any armour that does not already have a
+computer system and adds a Computer/0 to that
+armour. Costs Cr500.
+
+TL11: Improved computer weave adds Computer/1.
+Costs Cr1000.
+
+TL13: Advanced computer weave adds Computer/2.
+Costs Cr5000.
+
+Extended Life Support (TLID): This upgrade can be
+added to any suit that provides life support (vacc suit,
+HEV suit, combat armour, battle dress). By adding high-
+pressure oxygen tanks and recycling systems, the suit
+now provides 18 hours of oxygen. Costs Cr10000.
+
+Eye Protection (TLB): A lot of armour includes eye
+protection such as visors or goggles to guard against
+flying debris but such protection becomes absolutely
+vital at TL9 to guard against the blinding effects of
+lasers. Eye protection can be added to any armour but is
+automatically included in any TL9+ armour. Costs Cr50.
+
+Grav Assist (TLIZ): This upgrade can be added to
+combat armour or battle dress only and adds the
+functionality of a grav belt (see page 119) to the armour
+at the cost of Cr110000.
+
+TL15: The TL15 version lasts longer. Costs Cr120000.
+
+Magnetic Grapples (TLB): Magnetic plates in the boots
+of the armour allow the user to walk normally on a
+spacecraft without artificial gravity. Costs Cr100.
+
+Cs—C“Ci‘“C;SCSCSC:s(‘iSCS
+ttt 0 te eerning
+
+edikit (TLIO): An internal medical scanner and drug
+injector, the medikit can be installed in combat armour,
+battle dress or a vacc suit. It automatically applies first
+aid if the Traveller is reduced to END 0 (treat as having
+Medic 3). It can also administer Fast Drug on command
+or if life support systems are failing. Costs Cr5000.
+TL11: A military medikit can also inject combat drugs and
+metabolic accelerators on command. Costs Cr10000.
+
+Self-Sealing (TLIl): Self-sealing systems can be added
+to any armour (except ablat) when it is being made. The
+armour can seal breaches and repair minor damage. This
+cannot reconstruct a severely damaged suit of armour
+but does ensure that a ripped vacc suit or torn jacket
+repairs itself. Self-sealing only repairs minor damage —
+getting shot or stabbed is about the limit of the self-sealing
+capability to manage. Self-sealing costs Cr2000.
+
+Smart Fabric (TLIO): Smart fabric resists stains and dirt,
+cleaning itself automatically, sloughing off dirt, dust and
+mud (this function can be suspended for the purposes of
+camouflage). Adding smart fabric costs Cr1000.
+
+Thruster Pack (TL9): A simple thruster pack gives the
+user the ability to manoeuvre in zero-gravity over short
+distances. An Athletics (dexterity) check is required to
+
+use it accurately. Thruster packs can only be used in
+microgravity environments. A thruster pack costs Cr2000.
+TL12: The long-range thruster pack gives 0.1G
+acceleration for up to 48 hours, using standard starship
+fuel. This costs Cr14000.
+
+TL14: The TL14 version of the long-range pack is much
+smaller, as it uses grav-thruster plates instead but has
+the same performance profile as the TL12 version. This
+costs Cr20000.
+
+
+Flak Jacket
+
+104
+
+

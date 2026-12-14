@@ -1,0 +1,56 @@
+Urban Encounters
+
+
+
+
+D66_ Encounter
+
+D66 Encounter
+
+11 | Street riot in progress                                        41 | Security Patrol
+
+12 | Travellers pass a charming restaurant                      42 |Ancient building or archive
+
+13 _| Trader in illegal goods                                     43 __| Festival
+
+14 | Public argument                                                    44 |Someone is following the characters
+
+15 | Sudden change of weather                                     45 | Unusual cultural group or event
+
+16__| Travellers are asked for help                                   46 | Planetary official
+
+21 | Travellers pass a bar or pub                                 51__| Travellers spot someone they recognise
+
+22 | Travellers pass a theatre or other entertainment venue |52 | Public demonstration
+
+23 | Curiosity Shop                                                         53 | Robot or other servant passes Travellers
+
+24 | Street market stall tries to sell the Travellers something |54 | Prospective patron
+
+25 __|Fire, dome breach or other emergency in progress       55 | Crime such as robbery or attack in progress
+
+26  |Attempted robbery of Travellers                                 56 | Street preacher rants at the Travellers
+
+31__| Vehicle accident involving the Travellers                    61__| News broadcast on public screens
+
+32  |Low-flying spacecraft flies overhead                         62 | Sudden curfew or other restriction on
+movement
+
+33 | Alien or other offworlder                                            63 | Unusually empty or quiet street
+
+34 |Random character bumps into a Traveller                   64 | Public announcement
+
+35 | Pickpocket                                                           65 | Sports event
+
+36 | Media team or journalist                                    66 | Imperial Dignitary
+
+
+
+
+
+
+
+
+
+
+

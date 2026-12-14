@@ -1,0 +1,113 @@
+Li i iii iii
+
+SKILLS AND TASKS
+
+The Melee skill covers attacking in hand-to-hand
+combat and the use of suitable weapons.
+
+Specialities
+Unarmed: Punching, kicking and wrestling; using
+improvised weapons in a bar brawl.
+
+e Blade: Attacking with swords, rapiers, blades and
+other edged weapons.
+
+e Bludgeon: Attacking with maces, clubs, staves and
+so on.
+
+e Natural: Weapons that are part of an alien or
+creature, such as claws or teeth.
+
+Swinging a Sword: Average (8+) Melee (blade) check
+(1D seconds, STR or DEX).
+
+Navigation
+
+Navigation is the planetside counterpart of
+astrogation, covering plotting courses and finding
+directions on the ground.
+
+Plotting a Course Using an Orbiting Satellite Beacon:
+Routine (6+) Navigation check (1D x 10 minutes, INT
+or EDU).
+
+Avoiding Getting Lost in Thick Jungle: Difficult (10+)
+Navigation check (1D hours, INT).
+
+Persuade
+
+Persuade is a more casual, informal version of
+Diplomat. It covers fast talking, bargaining, wheedling
+and bluffing. It also covers bribery or intimidation.
+
+Bluffing Your Way Past a Guard: Opposed Persuade
+check (1D minutes, INT or SOC).
+
+Haggling in a Bazaar: Opposed Persuade check (1D
+minutes, INT or SOC).
+
+Intimidating a Thug: Opposed Persuade check (1D
+minutes, STR or SOC).
+
+Asking the Alien Space Princess to Marry You:
+Formidable (14+) Persuade check (1D x 10 minutes, SOC).
+
+
+
+Pilot
+
+The Pilot skill specialities cover different forms of
+spacecraft. See the Spacecraft Operations chapter for
+more details.
+
+Specialities
+
+e Small Craft: Shuttles and other craft under 100 tons.
+
+e Spacecraft: Trade ships and other vessels
+between 100 and 5,000 tons.
+
+e Capital Ships: Battleships and other ships over
+5,000 tons.
+
+Profession
+
+A Traveller with a Profession skill is trained in producing
+useful goods or services. There are many different
+Profession specialities but each one works the same
+way — the Traveller can make a Profession check to
+earn money on a planet that supports that trade. The
+amount of money raised is Cr250 x the Effect of the
+check per month. Unlike other skills with specialties,
+levels in the Profession skill do not grant the ability to
+use other specialties at level 0. Each specialty must be
+learned individually. Someone with a Profession skill
+of 0 has a general grasp of working for a living but little
+experience beyond the most menial jobs.
+
+There are a huge range of potential specialities for this
+skill, one for every possible profession in the universe.
+Some examples suitable to a science fiction setting
+are given here. Also note that on some worlds other
+skills, such as Animals or Electronics (computers),
+may be used to earn a living in the same manner as
+Profession skills.
+
+Specialities
+
+e Belter: Mining asteroids for valuable ores and
+minerals.
+
+e Biologicals: Engineering and managing artificial
+organisms.
+
+e Civil Engineering: Designing structures and
+buildings.
+
+e Construction: Building orbital habitats and
+megastructures.
+
+e Hydroponics: Growing crops in hostile
+environments.
+e Polymers: Designing and using polymers.
+

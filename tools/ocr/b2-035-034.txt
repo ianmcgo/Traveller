@@ -1,0 +1,117 @@
+The standard skill check used when making an attack
+from a spacecraft is as follows.
+
+2D + Gunner (appropriate speciality) + DEX DM
+
+COMMON MODIFIERS TO SPACECRAFT ATTACKS
+
+The following modifiers are commonly used to influence
+Gunner checks when attacking.
+
+Bonuses                            Penalties
+
+Short Range          +1           Long Range        -2
+Using a Pulse        oD          Very Long Range | -4
+Laser
+
+Using a Beam        +4           Distant Range      -6
+Laser
+
+For every full 1,000 | +1 (max.
+
+tons of the target |DM+6)
+
+SPACECRAFT DAMAGE SCALE
+
+Spacecraft are larger and able to withstand a great deal
+more punishment than the average vehicle. They are
+also capable of mounting much larger weapons.
+
+While spacecraft are theoretically capable of mounting
+vehicle-type weapons, such as autocannon and
+howitzers, they may also carry beam lasers, missile
+racks and other high-energy weapons, all of which are
+able to vaporise an unlucky Traveller or vehicle in a
+single shot.
+
+To reflect this, a new scale of damage is used for
+Spacecraft weapons.
+
+Note that if an ordinary weapon is mounted upon
+
+a spacecraft, the weapon still uses the ordinary (or
+Ground) scale — scale is reflected by the weapon being
+used, not what it is mounted upon.
+
+Spacecraft scale affect two things. First, it is much
+easier to hit a spacecraft if you are using a Ground
+scale weapon (simply because it is that much larger),
+while it is much more difficult for a Spacecraft weapon
+to hit a Ground target.
+
+Second, Spacecraft scale weapons cause a lot more
+damage. When Spacecraft weapons attack a Ground
+target, they multiply their damage by 10. So, for
+example, a beam laser that normally does 1D damage
+at Spacecraft scale will do 1D x 10 when shooting at a
+Ground target.
+
+
+
+The reverse is true as well. A Traveller attacking a
+Spacecraft with a Ground scale weapon will divide its
+damage by 10 (as always, rounding down).
+
+This is all summarised in the Damage Scale table.
+
+Damage Scale
+
+Ground            Spacecraft
+
+Weapon           Weapon
+Attacking |DMtohit |Damage|DMtohit |Damage
+a...
+Ground     +0        x4      -2         x10
+Target
+Spacecraft | +2        10      +0        x1
+Target
+
+Note that the multiplication or division of damage due
+to scaling is performed after all other modifiers for
+damage have been applied, including Effect and the
+Destructive trait.
+
+When attacking a Ground target, Spacecraft weapons
+can be assumed to have the Blast 10 trait.
+
+SPACECRAFT WEAPONS
+
+These are among the more common weapons fitted
+
+to spacecraft, whether as defensive systems used to
+deter pirates or those found on small military ships (the
+truly awesome weaponry mounted on capital ships can
+be found in High Guard).
+
+All these weapons are Spacecraft scale and require
+the Gunner skill. Note that, for Spacecraft scale
+weapons, maximum ranges are listed in Range
+Bands and they cannot attack targets that lie beyond
+their listed Range Band.
+
+Beam Laser: A laser-based weapon that fires a
+continuous beam, allowing targets to be tracked and
+hit more easily. However, this does require more power
+to function and so is shorter ranged and does less
+damage than a pulse laser.
+
+Missile Rack: Although missile racks require
+ammunition and the warheads take time to reach
+distant targets, they can be very powerful weapons
+and, when a range of warheads is available, extremely
+versatile too. Missiles use slightly different rules to
+other spacecraft weapons, which are covered on page
+172. Each turret with one or more missile racks holds
+12 missiles and costs Cr250000 to refill all 12. It takes
+one round to reload a missile rack (see page 172).
+

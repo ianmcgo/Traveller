@@ -1,0 +1,126 @@
+Other crimes have a set DM.
+
+Crime                                  DM
+
+False Identity                       Law Level -5
+Destruction of Property             Law Level -3
+Assault                                Law Level -2
+Manslaughter                         Law Level -1
+Murder                               Law Level +0
+
+A Traveller with the Advocate skill may attempt to
+reduce the severity of sentencing by making a check. If
+successful, reduce the Sentencing DM by the Effect of
+the check.
+
+Sentencing
+
+2D+DM         Sentence
+
+0 or less      Dismissed or trivial
+
+|            Fine of 1D x Cr1000 (per ton of
+contraband)
+
+3-4            Fine of 2D x Cr5000 (per ton of
+contraband)
+
+5-6             Exile or a fine of 2D x Cr10000 (per ton
+of contraband)
+
+7-8            Imprisonment for 1D months or exile
+or fine of 2D x Cr20000 (per ton of
+contraband)
+
+9-10             Imprisonment for 1D years or exile
+
+11-12          Imprisonment for 2D years or exile
+
+13-14         Life imprisonment
+
+15 or more | Death
+
+A result of Exile means the Traveller must leave the
+planet immediately and never return.
+
+Starport Facilities
+Class Qualitv   Berthing Cost Fuel
+
+
+STARPORT
+
+Starports are the arteries of interstellar commerce.
+These ports for spacefaring craft range in size from
+
+a landing field with a rudimentary radio beacon and
+hydrogen fuel still, to city-sized edifices where tens of
+thousands of ships land daily. Many planets have only
+a downport, a landing zone on the ground accessible
+only by entering the atmosphere. Ships that cannot land
+at a downport are serviced by a fleet of shuttles and
+other smaller vessels. Worlds advanced or rich enough
+may possess a highport, an orbiting starport. Some
+are equipped with space elevators or even gravitic lifts
+connecting highport to downport.
+
+Starports are classed from A to E. To determine the
+level of a starport on a planet, roll 2D and apply these
+DMs to the Starport Class table:
+
+DM+1 if the planet’s Population is 8-9
+DM+2 if the planet’s Population is 10+
+DM-1 if the planet’s Population is 3-4
+DM-2 if the planet’s Population is 2—
+
+Starport Class
+
+2D+DM                            Starport Class
+2 or less                     X
+3                               E
+4                               E
+5                              D
+6                              D
+7                              C
+8                              C
+9                              B
+10                             B
+dideta                           A
+
+Facilities                                          Bases
+
+
+Excellent
+
+1D x Cr1000°
+
+Refined
+
+Shipyard (all)                            Military 8+
+Repair                                   Naval 8+
+Highport 6+                                 Scout 10+
+Good            1D x Cr500        Refined             Shipyard (spacecraft)                  Military 8+
+Repair                                   Naval 8+
+Highport 8+                                 Scout 9+
+Routine        1D x Cr100       Unrefined          Shipyard (small craft)                  Military 10+
+Repair                                         Scout 9+
+Highport 10+
+Poor             1D x Cr10         Unrefined          Limited Repair                           Scout 8+
+Highport 12+                                  Corsair 12+
+Frontier          0                        None                  None                                             Corsair 10+
+No Starport |0                     None                None                                       Corsair 10+
+
+Pri
+— =}
+wm
+Pri
+loge)
+— =}
+ae
+—
+(==)
+—
+
+
+
+
+

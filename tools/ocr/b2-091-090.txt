@@ -1,0 +1,86 @@
+PINNACE
+
+
+SMALL GRAFT               >
+
+
+The pinnace is a popular choice as an auxiliary                It combines a generous cargo hold with a speed
+vessel for adventuring or exploratory ships, as it               that leaves most star ships trailing far behind and
+has the speed, range and cargo capacity to support          can be configured for light combat operations with
+
+
+|              extended missions.
+
+TL2
+
+
+oy     the addition of weaponry to its fixed mount.
+TONS COST (M
+
+Crew
+
+
+Hull               40 tons, Streamlined              —_—      2.4
+M-Drive              Thrust 5                                  2         4
+J-Drive               _—                                                    —
+Power Plant        Fusion, Power 30                     2         2
+Fuel Tanks         4 weeks operation                   1         —_—
+Bridge                                                            3         0.5
+Computer           Computer/5                             _—        0.03
+Sensors             Basic                                     —        —
+Weapons          Fixed Mount                       =      0.1
+Systems            Cabin Space x6                      9         0.45
+
+Pilot
+
+MAINTENANCE COST
+Cr726/month
+PURCHASE COST
+MCr8.712
+
+
+Software               Library
+Manoeuvre
+Intellect
+
+
+|
+
+
+Cargo
+
+23
+
+
+
+
+
+Manoeuvre Urive
+20
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dp OC
+
+2 Oc
+mlseele
+
+
+
+
+
+
+1. DIYS
+
+2. Cargo Bay
+

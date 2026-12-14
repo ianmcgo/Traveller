@@ -1,0 +1,57 @@
+SENSOR STATION
+
+
+
+
+While every bridge has equipment dedicated to
+monitoring and controlling the ship’s sensors (even
+if this is tied into the pilot's own screens), some
+ships benefit from having additional stations to
+
+handle an increased number of sensor operators.
+Some scout and survey ships feature additional
+sensor stations, while military vessels may feature
+similar stations dedicated to locating the enem
+
+
+
+—    and electronic warfare.
+
+
+
+
+Each sensor station allows an additional sensor
+operator to perform actions, costs MCr0.5 and
+
+
+consumes one ton.
+_    WORKSHOP
+
+
+
+
+Aworkshop can be used to repair parts and
+fabricate new ones and is a common feature
+on scouts and other ships that operate in the
+
+
+—    wilderness areas of space.
+
+
+
+
+Every six tons of space dedicated to workshops
+allows for two Travellers to use the Mechanic skill
+
+
+on board the ship with DM+2.
+
+Workshops cost MCr0.15 per ton.
+
+
+
+
+
+
+
+

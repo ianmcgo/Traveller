@@ -1,0 +1,122 @@
+i
+
+UNIVERSE CREATION
+
+Communications routes should be carefully drawn
+so as to avoid making all parts of the subsector
+accessible; a subsector should have some areas
+as backwaters for exploration and adventure.
+Communications routes are drawn as single lines
+connecting hexes on the subsector grid.
+
+Trade Routes: Trade routes link worlds that have
+strong commercial ties. Consult the Trade Routes table
+— if any pair of worlds matching the two columns are
+within four parsecs of each other and there is a jump-1
+or jump-2 route between them, then mark a trade route
+connecting those two worlds.
+
+Trade Routes
+
+First World                     Second World
+
+Industrial                    Asteroid
+
+High Tech                   Desert
+Ice-Capped
+Non-Industrial
+
+High Population         Agricultural
+
+Rich                          Garden
+Waterworld
+
+The subsector or sector map, once generated, shows
+the distribution of star systems in space and their
+relationships to each other in terms of relative distance
+and commercial space-lane connections.
+
+WORLD CREATION
+
+The term world refers to the various bodies contained
+in a stellar system; it encompasses planets, satellites
+and asteroid belts. For example, the single most
+important world in a system may not be a planet at all
+but a satellite of a gas giant or maybe a planetoid within
+an asteroid belt.
+
+The worlds contained in star systems on the subsector
+map may be further classified in terms of their gross
+physical characteristics and their effects on persons
+living on them or travelling to them. These codes
+indicate specific facts about a world through the use of
+a numeric code.
+
+This world creation process applies only to the single
+most important and most travelled world in a star
+system; additional planets in a system can be created
+by the referee as necessary.
+
+The basic planetary codes are Size, Atmosphere,
+Hydrographics, Population, Government, Law Level,
+Technology Level, Starport and Bases, and are
+
+
+
+L  READING WORLD PROFILES                  .
+
+Traveller describes planets using a single line
+
+of hexadecimal code. Hexadecimal codes
+
+use base 16 notation; digits 0 through 9 are
+represented by common numbers; digits 10 to 15
+are represented by letters A through F. A is equal
+to 10, B equal to 11 and so on — the highest
+
+digit will F, equal to 15. In some unusual cases,
+further sequences of letters can also be used,
+such as using G as a digit to describe TL16.
+
+Once you get used to this method of laying out
+the characteristics of a planet, it becomes easy to
+decipher during play. This is an example world:
+
+COGRI 0101 CAGAG43-9 N RIWAA
+
+The first component is the name            : COGRI
+
+The second component (the four digit number) is
+its hex location on a sector map.             0101
+
+The next string of digits denote, in order:
+
+¢ Starport quality
+
+* Size
+
+¢ Atmosphere type
+
+¢ Hydrographic percentage
+¢ Population
+
+* Government type
+
+¢ Law Level
+
+* Tech Level
+
+owroror oc
+
+The next component marks any bases present
+on the world — examples include N for Naval
+Base and S for Scout Base.
+
+This is followed by any Trade codes for the
+planet. Cogri is a rich waterworld            : RIWA
+
+The Travel Zone for the system is last; A= Amber
+Zone, R = Red Zone. If no code is given then the
+
+world is either unclassified ora Green Zone :A
+

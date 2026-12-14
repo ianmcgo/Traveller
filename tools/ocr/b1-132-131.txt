@@ -1,0 +1,102 @@
+
+
+
+
+These weapons are thrown or launched at an enemy
+and are typically designed to affect several targets
+across a wide area at once.
+
+Thrown grenades use the Athletics (dexterity) skill,
+while those that are launched use the Heavy Weapons
+(portable) skill.
+
+Missed attacks with grenades will generally result
+in nothing interesting happening unless there are
+
+dangerous or amusing targets nearby, at the discretion
+of the referee.
+
+GRENADE WEAPONS
+
+THE CORE COLLECTION
+
+Aerosol
+
+WEAPON                             RANGE DAMAGE             KG
+
+
+Aerosol
+Frag
+Smoke
+Stun
+
+NOD ©
+
+20
+
+20
+
+20
+
+5D
+
+3D
+
+
+0.5
+05
+0.5
+
+Cri5
+
+Cr30
+Cr15
+
+Cr30
+
+Blast 9
+Blast 9
+Blast 9
+Blast 9, Stun
+
+
+| Aerosol: Aerosol grenades create a fine mist that     |    | Stun: Stun grenades release a powerful pulse of      |
+
+
+diffuses any lasers that are fired into or through
+it but the mist does not block normal vision. Any
+laser attack tracing a line of sight into or through
+the mist has its damage reduced by -10. Laser
+communications are completely blocked by the
+
+
+energy, usually in the form or light and/or sound that
+incapacitates targets rather than killing them.
+
+—_—— FF
+
+
+
+mist. Aerosol clouds dissipate after 1D x 3 rounds,
+although heavy winds and rain can drastically reduce
+this time.
+
+Frag: Fragmentation grenades explode in a blast of
+shrapnel designed to kill or cripple anyone close by.
+Smoke: Smoke grenades creates a thick cloud that
+disrupts vision. This imposes DM-2 to all attacks
+
+
+
+on targets within the cloud. IR vision completely
+bypasses this cloud of smoke. Smoke clouds
+
+
+
+
+dissipate after 1D x 3 rounds, although heavy winds                                                  ~~ 4
+and rain can drastically reduce this time.                                                          Stun
+
+
+
+

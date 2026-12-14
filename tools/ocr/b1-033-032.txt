@@ -1,0 +1,112 @@
+(6) MARINE
+
+Members of the armed fighting forces carried aboard
+starships, marines deal with piracy and boarding actions
+in space, defend the starports and bases belonging to the
+navy and supplement ground forces such as the army.
+
+Qualification: END 6+
+
+DM-1 for every previous career
+DM-2 if you are aged 30 or more
+
+Commission: SOC 8+
+
+ASSIGNMENTS
+
+Choose one of the following:
+
+Support: You are a quartermaster, engineer or
+battlefield medic in the marines.
+Star Marine: You are trained to fight boarding actions
+
+and capture enemy vessels.
+
+Ground Assault: You are kicked out of a spacecraft in
+high orbit and told to ‘capture that planet’.
+
+Tn CCC‘é
+
+TRAVELLER CREATION
+
+SKILLS AND TRAINING
+
+1D PERSONAL DEVELOPMENT
+
+SERVICE SKILLS
+
+1 |STR+1                         Athletics
+
+2 \|WE<s                          Vacc Suit
+
+3 END +1                       Tactics
+
+4 Gambler                          Heavy Weapons
+5 _|Melee (unarmed)           Gun Combat
+6 | Melee (blade)                Stealth
+
+1D SUPPORT                            STAR MARINE
+1 Electronics                     Vacc Suit
+
+2 | Mechanic                      Athletics
+
+3 __ Drive or Flyer                  Gunner
+
+4 Medic                         Melee (blade)
+5 | Heavy Weapons               Electronics
+
+6 | Gun Combat                Gun Combat
+
+
+
+D
+>
+<
+m
+—
+—
+m
+D
+
+CAREER PROGRESS
+SURVIVAL         ADVANCEMENT
+Support                   END 5+          EDU 7+
+Star Marine              END 6+          EDU 6+
+Ground Assault          END 7+          EDU
+MUSTERING OUT BENEFITS
+
+1D         CASH                BENEFITS
+
+1           Cr2000             Armour
+
+2           Cr5000              INT +1
+
+é         Cr5000           EDU +1
+
+4            Cr10000             Weapon
+
+5         Cr20000         TAS Membership
+
+6          Cr30000           Armour or END +1
+
+7         Cr40000          SOC +2
+ADVANCED EDUCATION                OFFICER
+
+(MIN. EDU 8)                               (COMMISSIONED ONLY)
+Medic                                   Electronics
+Survival                                 Tactics
+Explosives                             Admin
+Engineer                               Advocate
+
+Pilot                                     Diplomat
+Navigation                             Leadership
+GROUND ASSAULT
+Vacc Suit
+
+Heavy Weapons
+
+Recon
+Melee (blade)
+Tactics (military)
+Gun Combat
+

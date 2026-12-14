@@ -1,0 +1,114 @@
+ACTION SUMMARY
+
+In every round a Traveller can...
+
+e Perform one Significant Action and one
+Minor Action.
+
+Or
+e Perform up to three Minor Actions.
+They may also...
+Perform any number of Reactions.
+Perform any number of Free Actions
+
+(although the referee is free to impose a limit
+according to circumstances).
+
+Once every Traveller has had a chance to act the
+combat round is over and a new combat round begins.
+Every Traveller retains the same Initiative score for
+every combat round.
+
+SIGNIFICANT ACTIONS
+
+A Traveller may perform one Significant Action in every
+combat round, chosen from those below.
+
+ATTACK
+
+The most common Significant Action used in combat is
+to attack. An attack is an attempt to damage or injure
+an enemy with either a melee or ranged weapon, such
+as a knife or a rifle.
+
+The Traveller declares they are going to attack and
+selects a target. The target may then choose a
+Reaction. The Traveller then makes an appropriate skill
+check and, as normal for any Average skill check, if
+they score 8+, the attack is successful and damage is
+dealt to the target (see Damage on page 77).
+
+Common Modifiers
+
+
+OO
+
+The standard skill checks used when making an attack
+are as follows.
+
+Melee Attack
+2D + Melee (appropriate speciality) +STR or DEX DM
+
+Ranged Attack
+2D + Gun Combat (appropriate speciality) + DEX DM
+
+Some ranged weapons will use a skill other than Gun
+Combat. A rocket launcher, for example, will use Heavy
+Weapons (portable), while grenades and any other
+weapons that are thrown will use Athletics (dexterity).
+
+When using weapons of this nature, simply substitute
+Gun Combat with the appropriate skill.
+
+Common Modifiers to Ranged Attacks
+
+Dice Modifiers (DM) are commonly used to influence Gun
+Combat (or Heavy Weapons or Athletics) checks when
+attacking as shown on the Common Modifiers table.
+
+LEADERSHIP
+
+The Traveller can pass orders, commands and
+suggestions to comrades fighting on the same side. To
+do this, the Traveller makes a Leadership check (INT,
+EDU or SOC). The Effect of this check is the number
+of bonuses (each equal to DM+1) the Traveller can
+give to any skill checks, including attack rolls, to other
+Travellers on the same side. The Traveller must be able
+to freely communicate to another Traveller in order to
+grant a bonus and no Traveller can benefit from more
+than one DM+1 bonus for any single check.
+
+However, bad leadership can end a battle quicker
+than good leadership can win one. If the Effect of
+
+the Leadership check is negative, the opposing side
+may inflict a number of penalties equal to the Effect
+to combatants on the Traveller’s side. Each penalty is
+equal to DM-1 and is applied in the same way as the
+bonuses for good leadership.
+
+MINOR ACTIONS
+
+Instead of performing a Significant Action, a Traveller
+may instead perform two Minor Actions in its place,
+giving them a total of three Minor Actions in that combat
+
+
+bonuses                                                Fenalties
+
+Aiming             +1 per action spent Aiming      Fast Moving Target |-1 for every full 10 metres of target
+movement relative to the attacker
+
+Laser Sight      +1 if Aiming                     Long Range           -2
+
+Short Range     +1                                  Extreme Range        -4
+
+=                =                                Target in Cover        -2
+
+Prone Target
+
+
+
+
+

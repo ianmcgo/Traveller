@@ -1,0 +1,131 @@
+HOW BIG A BEAST?
+
+When creating a new animal for an encounter, a
+referee simply has to decide on a concept for the
+creature, assign an appropriate amount of Hits
+and attacks, and then record any desired skills,
+Traits and Behaviour.
+
+Animal Size
+Hits        Trait                         Animal
+1-2        Small (-4) | 1           Mouse or Rat
+
+3-5      Small (-3) | D3       Cat or
+Raccoon
+
+6-7       Small (-2) |D3        Badger or Dog
+
+8-13     Small (-1) |1D        Chimpanzee
+or Goat
+
+14-28 |—              1D        Human
+
+29-35 |Large(+1) |2D        Cow or Horse
+
+36-49 |Large (+2) |3D           Shark
+
+50-70 /|Large (+3) |4D           Rhino
+
+91-125 |Large (+5) |6D            Carnosaur
+
+)
+)
+)
+71-90 |Large (+4) |5D            Elephant
+)
+)
+
+1250r |Large (+6) |7D   Sauropod or
+more              Whale
+
+The number of Hits and attacks an animal can
+have may vary greatly although it will be based
+loosely on size. A referee need not be bound
+
+by the suggestions here and can vary Hits as
+they see fit. After all, an ostrich is taller than a
+human but is relatively lightweight and so would
+have less Hits. A gorilla is of a similar size to a
+human but is far bulkier and so would have more
+Hits. However, the Animal Size table gives some
+examples of various animals and suitable Hits
+and Large/Small traits that the referee can base
+their own creations upon.
+
+Remember, these are just guidelines. A giant
+floating gaseous jellyfish may be larger than a
+dinosaur (Large +6) but have less Hits (perhaps
+12 or 14) than an average human...
+
+
+
+BEHAVIOUR
+
+Regardless of their world of origin or biochemistry, the
+majority of creatures fall into the following categories;
+Herbivores, Omnivores, Carnivores and Scavengers.
+These categories are further broken down into other
+categories, such as Grazers or Filters. A Carnivore that
+hunts by ambushing its prey will be a very different
+encounter to one that is part of a pack.
+
+Terran creatures that exemplify these behaviours
+
+are noted in brackets after the descriptions below.
+Suggested traits and skills are noted after the
+description — the exact level of skills varies depending
+on the particular creature as defined by the referee.
+
+e Carrion-Eater (vulture): Scavengers that wait
+for all other threats to disperse before beginning.
+Carrion-eaters have Recon.
+
+e Chaser (wolf): Animals that kill their prey by
+attacking and exhausting it after a chase. Chasers
+have Athletics (dexterity and/or endurance).
+
+e Eater (army ant): Eaters will eat anything they
+encounter, including Travellers.
+
+e Filter (earthworm): Herbivores that pass their
+environment through their bodies are termed
+filters. Unlike grazers, which move to food, filters
+move a flow of matter through themselves and
+filter out the food.
+
+e Gatherer (raccoon, chimpanzee): Gatherers are
+herbivores that collect and store food. Gatherers
+have Stealth.
+
+e Grazer (antelope): Grazers move from food
+source to food source, often in large packs. Their
+primary form of defence tends to be fleeing danger.
+
+e Hunter (baboon): Opportunistic predators that
+stalk easy prey. Hunters have Survival.
+
+e Hijacker (lion): Scavengers that steal the kills of
+others through brute force or weight of numbers
+are hijackers.
+
+e Intimidator (coyote): Scavengers that establish
+their claim to food by frightening or intimidating
+other creatures. Intimidators have Persuade.
+
+e Killer (Shark): Carnivores that possess a raw
+killing instinct, attacking in a frenzied manner.
+Killers have Melee.
+
+e Intermittent (elephant): Herbivores that do not
+devote their entire time to searching for food.
+
+e Pouncer (cat): Pouncers kill by stalking and
+ambushing their prey. Pouncers have Stealth,
+Recon and Athletics (dexterity or strength).
+
+e Reducer (vermin): Reducers are scavengers that
+act constantly on all available food, devouring even
+the remains left by other scavengers.
+
+SUJONVO ONY SdIINNOINA
+

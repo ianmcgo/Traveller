@@ -1,0 +1,33 @@
+# Architecture
+
+Single static page `index.html` plus `assets/`. No build step at runtime, no dependencies, works from GitHub Pages or a local file server.
+
+## Files
+- `index.html` generated from `tools/template.html` by `tools/assemble.py`. Placeholders: `__BOOK__` (JSON), `__QR__` (Quick Reference HTML), `__VERSION__`, `__BUILT__` (UTC ISO, shown in viewer's local time).
+- `assets/images/pNNN-K.jpg` art cropped from book page NNN.
+- `assets/pages/pNNN.jpg` full page scans, 1000px wide, for the "Show book page" toggle and the Page Viewer.
+
+## UI regions
+- `#title` overlay: cover art, version, build date. Skipped once per session (sessionStorage `in`) or when a hash is present. Logo click reopens it.
+- `header`: logo, search box (`/` focuses, Esc clears).
+- `nav`: Play (Quick Reference, Dice Roller), Rulebook chapters with collapsible heading lists, Browse (Art Gallery, Page Viewer).
+- `main`: one view at a time.
+
+## Routes (location.hash)
+| Hash | View |
+|---|---|
+| `#qr` or empty | Quick Reference (`<template id="qr">`) |
+| `#dice` | Dice roller (2D/1D/3D/4D/6D/D66, DM, target, Boon/Bane, Effect label, log) |
+| `#front` | Pages 0-2 |
+| `#c{i}` / `#c{i}/{anchorId}` | Chapter i, optionally scroll to heading id `p{page}-{n}` or page block `pg{page}` |
+| `#gallery` | All extracted art |
+| `#scan/{page}` | Page viewer with prev/next |
+
+## Behaviours
+- Links with class `pl` and `data-p` jump to a book page (`goPage`).
+- Search: whole-word-ish substring match over each page's plain text `t`; all terms must match; pages whose headings contain all terms rank +50. Top 80 shown. Clicking a result keeps terms highlighted with `<mark>` in the chapter view.
+- Images in `.arts`, `.gal`, `.scan` open the lightbox `#lb`.
+- Mobile (<900px): nav slides in via the hamburger.
+
+## Style
+Dark theme, orange `--or #f26a21` accents to match the book's chapter tabs, light-blue `--bl` for sub-headings.

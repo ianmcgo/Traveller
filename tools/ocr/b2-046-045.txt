@@ -1,0 +1,32 @@
+
+
+
+
+
+
+HULL CONFIGURATIONS
+
+
+
+
+
+
+
+
+Hull Configuration    Streamlined? Hull Points Cost
+Streamlined                  Yes                  —                 +20%
+
+
+
+Hull Configuration          Streamlined? Hull Points Cost
+Standard                       Partial              —                 —
+
+
+
+NOWONYLSNOD LaWdIIIVdS
+
+
+Hull Configuration    Streamlined? Hull Points Cost
+Dispersed Structure | No     -10%   -50%
+
+a7

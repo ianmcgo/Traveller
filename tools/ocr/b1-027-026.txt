@@ -1,0 +1,138 @@
+TRAVELLER CREATION
+
+(3) CITIZEN
+
+Individuals serving in a corporation, bureaucracy
+or industry, or who are making a new life on an
+
+untamed planet.
+
+Qualification: EDU 5+
+DM-1 for every previous career
+
+ASSIGNMENTS
+
+Choose one of the following:
+
+Corporate: You are an executive or manager in a
+
+large corporation.
+
+Worker: You are a blue collar worker on an
+
+industrial world.
+
+Colonist: You are building a new life on a recently
+settled world that still needs taming.
+
+Note: Use you assignment skill table for basic
+
+training, not service skills.
+
+ie)
+Lu
+wm
+—
+=
+i=)
+co
+&
+-—
+=<
+ig)
+=
+=
+=<
+cc
+
+1D PERSONAL DEVELOPMENT         SERVICE SKILL
+S Ges                              Drive
+—s 2        INT +1                                   Flyer
+= &       Carouse                             Streetwise
+= 4       Gambler                             Melee
+oe       Drive                                 Steward
+=   6       Jack-of-all-Trades                 Profession
+(Jem 1D CORPORATE                                          WORKER
+=   1       Advocate                            Drive
+<< @       Admin                                Mechanic
+i 3       Broker                               Electronics
+4       Electronics (computers)        Engineer
+5      Diplomat                       Profession
+6       Leadership                          Science
+
+RANK CORPORATE
+0             _
+
+{              _
+
+2              Manager
+
+3             =
+
+4           Senior Manz
+5          ——
+
+6              Director
+
+
+
+R A Vv         E         L         L         E         R
+———.S+$£
+CAREER PROGRESS
+
+SURVIVAL         ADVANCEMENT
+Corporate                    SOC 6+            INT 6+
+Worker                     END 4+          EDU 8+
+Colonist                     INT 7+            END 5+
+
+MUSTERING OUT BENEFITS
+
+D         CASH                BENEFITS
+Cr2000             Ship Share
+Cr5000             Ally
+
+Cr10000            INT +1
+
+Cr10000           Gun
+
+Cr10000          EDU +1
+
+Cr50000           Two Ship Shares
+Cr100000           TAS Membership
+
+=
+
+NOOB WN) =>
+
+S                       ADVANCED EDUCATION (MIN. EDU 10)
+Art
+
+Advocate
+
+Diplomat
+
+Language
+
+Electronics (computers)
+
+Medic
+
+COLONIST
+Animals
+
+Athletics
+Jack-of-all-Trades
+Drive
+
+Survival
+
+Recon
+
+SKILL OR BONUS
+
+Admin 1
+
+ager         Advocate 1
+
+SOC +1
+

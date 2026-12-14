@@ -1,0 +1,142 @@
+
+
+
+
+eS
+DOUBLE AND TRIPLE TURRETS
+
+Highly illegal in most areas of space, adding nuclear         Some spacecraft are fitted with double or triple turrets,
+warheads to missiles makes them devastatingly              which allow two or three weapons to be mounted in
+powerful, even with reduced blast effects in space.          the same turret. If these weapons are different (a pulse
+Each turret with one or more missile racks can hold 12      laser, missile rack and sandcaster in the same triple
+nuclear missiles and costs Cr450000 to refill all 12 if         turret, for example), then only one type may be used in
+
+leqallyv nurchaced                                                 a single combat round.
+
+
+Particle Barbette: Taking advantage of the increased
+
+
+However, if two or more weapons are of the same type,
+
+
+power efficiencies and space available to a barbette, this | they may be tired together. One attack roll is made for
+
+is a much larger weapon than those mounted in turrets.      all weapons being fired, but each additional weapon
+adds +1 per damage dice to the final damage total.
+
+
+Pulse Laser: Utilising capacitors to discharge its
+energy in a powerful blasts, the pulse laser is less
+
+
+For example, if a triple turret with three pulse lasers is
+
+
+accurate than its beam-based counterpart but is longer
+ranged and does more damage.
+
+Sandcaster: Although mounted in turrets and of
+use against boarders, the sandcaster is primarily a
+defensive weapon used to protect ships from laser
+weanone Fach tirret with one or more candcactere
+
+fired, it will only make one attack roll but will deal 2D+4
+damage (two additional pulse lasers each adding +1
+per damage dice).
+
+Sandcasters can also be linked in this way, granting
++1 to the damage negated by laser attacks for each
+additional sandcaster beyond the first.
+
+
+DTS A oa aA A ats SES SS sia GSA e aa aN               SIREN fn koe ow INE Ie RTA NN re SCAN SMS OR EN NAC
+
+holds 20 sand canisters and costs Cr25000 to refill.  It
+takes one round to reload a sandcaster (see page 171).
+
+
+Missiles are handled differently when in double or triple
+
+
+MOUNTING WEAPONS
+
+A spacecraft weapon can be attached to a fixed mount
+or a turret. Fixed mounts can only be fired directly
+forward and, where present, are noted in the Common
+Spacecraft chapter.
+
+Turrets are sometimes fitted to a spacecraft as
+standard but may be added to any ship that has a hull
+of 100 tons or more. Every 100 tons of the ship’s hull
+allows one turret to be installed so, for example, a 600
+ton ship could have up to six turrets installed.
+
+Turrets
+
+Mount                    TL Tons Cost
+Single Turret          7        1           MCr0.2
+Double Turret         8        1           MCr0.5
+Triple Turret            9        1           MCr1
+
+turrets, so do not get the bonus above. See page 172
+for missile combat.
+
+DAMAGING SPACECRAFT
+
+Once the total amount of damage a weapon is causing
+has been calculated, applying the Effect of the attack
+roll to the damage rolled as normal, the Armour of the
+spacecraft is deducted.
+
+The remaining damage is the total that is removed
+
+from the spacecraft’s Hull. Once a spacecraft has been
+reduced to zero Hull, it is wrecked and becomes totally
+inoperable and is beyond any economic repair (although
+see the guidelines for salvage on page 156). Those on
+board will find themselves without power or life support.
+
+CRITICAL HITS
+
+If an attack roll against a spacecraft has an Effect of
+6 or higher and it causes damage (rather than just
+bouncing off armour), a critical hit has been scored —
+some vital system has been damaged by the attack,
+reducing the effectiveness of the spacecraft.
+
+
+Spacecraft Scale Weapons
+Weapon                    TL         Ranae                       Damaae
+
+
+Tons                Cost                 Traits
+
+
+Beam Laser
+
+Medium
+
+1D
+
+MCr0.5
+
+10                                                                                       =
+Missile Rack         7       Special               4D                                MCr0.75       Smart
+Missile (nuclear) —|—       Special                  1DD                                   —                 Radiation, Smart
+Particle Barbette | 11       Very Long             4D*                                 MCr8            Radiation
+Pulse Laser          9       Long                  2D                                MCr1           =
+
+
+
+Sandcaster            |9        | Special                  | Special
+
+
+|MCr0.25 | —
+
+
+—      *After taking into account any armour, multiply all damage from a Particle Barbette by 3.
+
+
+
+

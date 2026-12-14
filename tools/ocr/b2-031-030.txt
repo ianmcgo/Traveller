@@ -1,0 +1,111 @@
+TRAVEL TIMES
+
+Spacecraft are extremely fast — however, space is very
+large and even with all their advanced technology, it still
+takes a long time to reach destinations. Worlds orbiting
+the same star are accessible by interplanetary travel,
+on ships operated by local entrepreneurs or with a
+variety of small craft.
+
+Interplanetary travel takes time. The travel formulae can
+determine time required (if distance and acceleration are
+known), acceleration required (if distance and time are
+known) and distance travelled (if time and acceleration
+are known). All of these formulae use metres and
+seconds and assume the ship is undertaking a journey
+from rest, that it accelerates continuously to midpoint of
+the trip, then decelerates to rest again. 1G is equal to
+approximately 10 metres per second per second.
+
+Transit Times
+Distance (km)        1G                     IG                     3G
+
+
+|   TRAVEL CALCULATIONS                               ,
+
+The following calculations can be used to work out
+specific travel times if required — you are going to
+need a calculator for this!
+
+Time Required: Time = 2 x Square Root of
+(Distance/Acceleration)
+Acceleration Required: Acceleration = (Distance
+
+x 4)/Time?
+Distance Travelled: Distance = (Acceleration x
+Time?)/4
+
+While some of you may be very comfortable with
+such formulae, we know others will not be and
+so many useful distances are summarised on the
+Transit Times table.
+
+4G                        5G                        6G
+
+
+7,000
+
+633 seconds
+
+447 seconds
+
+365 seconds
+
+316 seconds
+
+283 seconds
+
+258 seconds
+
+10,000             2,000 seconds | 1,414 seconds | 1,155 seconds | 1,000 seconds | 894 seconds_ | 816 seconds
+100,000           105 minutes | 74 minutes      61 minutes      53 minutes      47 minutes      42 minutes
+300,000            183 minutes    129 minutes    105 minutes |91 minutes      82 minutes      74 minutes
+(1 light second)
+
+400,000           211 minutes     149 minutes    122 minutes    106 minutes | 94 minutes      86 minutes
+1,000,000          333 minutes | 236 minutes     192 minutes     167 minutes     149 minutes     136 minutes
+10,000,000        17.6 hours      12.4 hours      10.1 hours      8.8 hours       7.9 hours       7.2 hours
+30,000,000        30.42 hours     21.5 hours       17.5 hours       15.2 hours       13.6 hours       12.4 hours
+45,000,000        37.3 hours      26.4 hours      21.5 hours       18.6 hours       16.7 hours       15.2 hours
+100,000,000       55.6 hours      39.3 hours      32.1 hours      27.8 hours      24.8 hours      22.7 hours
+150,000,000       68 hours        48.11             39.2 hours      34 hours        30.3 hours      27.8 hours
+(1 AU)
+
+255,000,000       88.7 hours      62.7 hours      51.2 hours      44.4 hours      39.7 hours      36.2 hours
+600,000,000       136.1 hours     96.2 hours      78.6 hours      68.0 hours      60.9 hours      55.6 hours
+900,000,000       166.7 hours     117.9 hours     96.2 hours      83.4 hours      74.5 hours      68.0 hours
+1,000,000,000_ |7.3 days         5.2 days         4.2 days         3.7 days         3.3 days         2.9 days
+
+
+
+Common Distances for Traders
+Obiect to Obiect                     Distance
+
+
+Time at1G
+
+Time at 2G
+
+d0
+
+
+World Surface to Orbit
+
+2,000 seconds
+
+1,414 seconds
+
+10,000km
+Orbiting Satellite                 400,000km                   211 minutes                  149 minutes
+Close Neighbour World         45,000,000km               37.3 hours                  26.4 hours
+Far Neighbour World             255,000,000km               88.7 hours                    62.7 hours
+Close Gas Giant                 600,000,000km              136.1 hours                  96.2 hours
+
+
+
+Far Gas Giant
+
+
+
+| 166.7 hours            | 117.9 hours                —
+

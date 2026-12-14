@@ -1,0 +1,128 @@
+
+
+
+
+class
+
+RANK — ENLISTED                  SKILL OR BONUS
+
+0          Crewman               —
+
+1         Able Spacehand      Mechanic 1
+
+7          Petty Officer, 3rd     Vacc Suit 1
+class
+
+3          Petty Officer, 2nd |—
+class
+
+4          Petty Officer, 1st      END +1
+
+RANK OFFICER                SKILL OR BONUS
+
+1         Ensign               Melee (blade) 1
+
+2        Sublieutenant        Leadership 1
+
+3         Lieutenant            —
+
+4        Commander         Tactics (naval) 1
+
+5         Captain               SOC 10 or SOC +1,
+whichever is higher
+
+6         Admiral               SOG 12 or SOG +1,
+
+
+8)          Chief Petty Officer |—
+6          Master Chief          —
+
+J Wien
+
+
+whichever is higher
+
+
+Severely injured in action (this is the same as a result of 2 on the Injury table). Alternatively, roll twice
+on the Injury table and take the lower result.
+
+Placed in the frozen watch (cryogenically stored on board ship) and revived improperly. Reduce STR,
+DEX or END by 1 due to muscle wastage. You are not ejected from this career.
+
+During a battle, defeat or victory depends on your actions. You must make an 8+ roll using a skill that
+depends on your branch: Electronics (sensors) or Gunner if you are crew, Mechanic or Vacc Suit if
+you are engineer/gunner and Pilot (small craft or spacecraft) or Tactics (naval) if you are flight. If you
+fail, the ship suffers severe damage and you are blamed for the disaster. You are court-martialled and
+discharged. If you succeed, your efforts ensure that you are honourably discharged. You still leave
+the career but may keep your Benefit roll from this term.
+
+You are blamed for an accident that causes the death of several crew members. If you were
+responsible, then you gain one free roll on the Skills and Training tables before you are ejected from
+this career as your guilt drives you to excel. If you were not, then gain the officer who blamed you as
+an Enemy but you keep your Benefit roll from this term.                                                         ;
+You are tormented by or quarrel with an officer or fellow crewman. Gain that character as a Rival, as
+
+
+they force you out of the Navy.
+Injured. Roll on the Injury table (see page 49).
+
+ff
+
+(ft SCOEVENT
+
+
+
+
+EVENTS
+
+2      Disaster! Roll on the Mishap table but you are not ejected from this career.
+
+3       You join a gambling circle on board. Gain Gambler 1 or Deception 1. If you wish, throw Gambler 8+. If you
+succeed, gain an extra Benefit roll from this career; if you fail, you lose one Benefit roll from this career.
+
+4      You are given a special assignment or duty on board ship. Gain DM+1 to any one Benefit roll.
+
+5      You are given advanced training in a specialist field. Roll EDU 8+ to gain one level in any skill you
+
+already have.
+
+Your vessel participates in a notable military engagement. Gain one of Electronics 1, Engineer 1,
+
+
+
+Gunner 1 or Pilot 1.
+
+Life Event. Roll on the Life Events table (see page 46).
+
+
+
+
+
+Your vessel participates in a diplomatic mission. Gain one of Recon 1, Diplomat 1, Steward 1 or a Contact.
+
+10
+
+You foil an attempted crime on board, such as mutiny, sabotage, smuggling or conspiracy. Gain an
+Enemy but also gain DM+2 to your next advancement roll in the Navy.
+
+You have the opportunity to abuse your position for profit. If you do so, gain an extra Benefit roll from
+this term. Refuse and you get DM+2 to your next advancement roll.
+
+Your commanding officer takes an interest in your career. Either gain Tactics (naval) 1 or DM+4 to
+your next advancement roll thanks to their aid.
+
+You display heroism in battle, saving the whole ship. You automatically pass your next promotion or
+
+co
+=~]
+ae
+|
+[om }
+-—
+
+
+
+commission roll.
+
+
+

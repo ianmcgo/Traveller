@@ -1,0 +1,110 @@
+ENCOUNTERS
+
+Space is unimaginably vast — on a galactic scale, stars
+are little wisps of hydrogen and gas giants are just
+specks of matter. If ships travelled through the whole of
+the space in a system, they would never encounter each
+other. However, spacecraft tend to flock to just a few
+places in any given system, such as the 100-diameter
+jump limit of colonised worlds, industrial belts in orbit,
+and gas giants and settled moons. Outside of these
+regions, the chance of an encounter is negligible.
+
+To generate a random encounter, roll 1D every day.
+On a 6, the ship has encountered something — roll D66
+(see page 5) on the Space Encounters table, applying
+the following DMs to the first dice rolled on the D66
+only (thus, Settled Space has a range of 21—76 and
+Wild Space has a range of 01-56).
+
+Space Encounters
+D66       Encounter
+
+
+Highport (DM+3): The space near an orbital starport
+High-Traffic Space (DM+2): The space near an
+industrial world with a high-class starport.
+
+Settled Space (DM+1): Most core worlds in settled or
+colonised space.
+
+Border Systems (DM+0): Outlying worlds near the
+border, such as the Spinward Marches.
+
+Wild Space (DM-1): Amber or Red Zone worlds.
+Empty Space (DM-4): Untravelled space or
+unexplored systems.
+
+Encounters in bold cannot be ignored — they are
+
+potentially hostile ships or encounters that will force the
+Travellers to respond.
+
+D66 + 3#Encounter
+
+
+01
+
+Alien Derelict (Possible Salvage)
+
+51
+
+Hostile Vessel (Roll Again for Type)
+02       Solar Flare (1D x 100 rads)                          52     Garbage Ejected From a Ship
+03      Asteroid (Empty Rock)                                O38)     Medical Ship or Hospital
+04        Ore-Bearing Asteroid                                       54      Lab Ship or Scout
+05      Alien Vessel (On a Mission)                         55     Patron
+06       Rock Hermit (Inhabited Rock)                         56     Police Ship
+11       Pirate                                                  61      Unusually Daring Pirate
+2       Derelict Vessel (Possible Salvage)                   62     Noble Yacht
+13      Space Station (1—4: Derelict, 5-6: Operational)     63     Warship
+14        Comet (May be Ancient Derelict at its Core)          64      Cargo Vessel
+15        Ore-Bearing Asteroid                                        65      Navigational Buoy or Beacon
+16      Ship in Distress (Roll Again for Type)                66     Unusual Ship
+21        Pirate                                                        71      Collision With Space Junk (Collision!)
+22        Free Trader                                                   (2      Automated Vessel
+23        Micrometeorite Storm (Collision!)                    73      Free Trader
+
+
+
+24        Hostile Vessel (Roll Again for Type)
+
+
+|"     Dumped Cargo Pod (Roll on Random Trade         =
+Goods)
+
+
+Police Vessel
+
+25       Mining Ship                                               US
+
+26       Scout Ship                                                76      Cargo Hauler
+
+31       Alien Vessel (1-3: Trader, 4-6: Explorer, 6: Spy) [81     Passenger Liner
+
+32       Space Junk (Possible Salvage)                       82     Orbital Factory (Roll on Random Trade Goods)
+33        Far Trader                                                     83      Orbital Habitat
+
+34       Derelict (Possible Salvage)                            84     Orbital Habitat
+
+35       Safari or Science Vessel                                  85      Communications Satellite
+36       Escape Pod                                               86      Defence Satellite
+
+41        Passenger Liner                                           91      Pleasure Craft
+
+42      Ship In Distress (Roll Again for Type)                92     Space Station
+
+43       Colony Ship or Passenger Liner                        93      Police Vessel
+
+44       Scout Ship                                                94      Cargo Hauler
+
+45       Space Station                                          95     System Defence Boat
+
+SNOIMWHId0 L4VHIII
+
+
+46        X-Boat Courier
+
+
+|96 |Grand Fleet Warship
+

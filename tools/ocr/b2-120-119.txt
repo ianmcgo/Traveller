@@ -1,0 +1,90 @@
+Population
+Population Inhabitants                        Range
+
+
+Description
+
+
+0                 None                             0                                       _—
+
+1                  Few                                Gt                                       A tiny farmstead or a single family
+2                Hundreds                      100+                               A village
+
+3                       Thousands                             1,000+                                          —_—
+
+4                Tens of thousands           10,000+                           Small town
+
+8)                Hundreds of thousands     100,000+                          Average city
+
+6                 Millions                          1,000,000+                          —
+
+7                Tens of millions               10,000,000+                       Large city
+
+8                Hundreds of millions         100,000,000+                    =
+
+¢)                Billions                         1,000,000,000+                  Present day Earth
+
+10 (A)          Tens of billions                10,000,000,000+                 _—
+
+11 (B)          Hundreds of billions          100,000,000,000+                Incredibly crowded world
+2a(G)           Trillions                           1,000,000,000,000+               World-city
+
+
+RAR A™TIQARAL
+
+
+
+
+—
+=
+—_—
+=<
+Lui
+cc
+roa)
+Lu
+Fe)
+cc
+ara
+=
+rc
+— )
+
+PFUFULALIIUN
+
+The Population code measures the planet's intelligent
+population. The Population code can be generalised as
+the number of zeroes following a one, so Population 6
+indicates a population in the millions (1,000,000).
+
+Population is generated with 2D—2. However, the
+referee may like to introduce extremely high population
+worlds (Population B or C) at their discretion.
+
+LOW-POPULATION WORLDS
+
+Planets with Population 3 or less are very small colonies
+and may differ considerably from the descriptions in
+
+the rest of this chapter. A world with Population 1 can
+change its Government code with an argument over
+dinner and is unlikely to bother with a worldwide network
+of communications satellites even at TL15.
+
+If a world has Population 0, it is uninhabited and so has
+a Government, Law Level and Technology Level of 0.
+
+GOVERNMENT
+
+The Government code indicates a range of possible
+ruling systems, determined by rolling 2D—7 and adding
+the planet’s Population code.
+
+The Common Contraband column on the Government
+table determines goods such a government is likely to
+restrict but should not be taken as a universal rule.
+
+
+
+
+

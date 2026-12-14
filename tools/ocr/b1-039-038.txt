@@ -1,0 +1,107 @@
+Individuals of the upper class who perform little
+consistent function but often have large amounts of
+ready money.
+
+Qualification: SOC 10+
+DM -1 for every previous career
+Automatic qualification if your SOC is 10 or higher
+
+ASSIGNMENTS
+
+Choose one of the following:
+
+Administrator: You serve in the planetary government
+or even ruled over a fiefdom or other domain.
+Diplomat: You are a diplomat or other state official.
+Dilettante: You are known for being known and have
+absolutely no useful function in society.
+
+1D __ PERSONAL DEVELOPMENT           SERVICE SK
+1 STR+1                                Admin
+2 DEX #1                               Advocate
+
+
+
+CAREER PROGRESS
+
+SURVIVAL         ADVANCEMENT
+Administrator              INT 4+             EDU 6+
+Diplomat                    INT 5+            SOC 7+
+Dilettante                   SOG 5+           INT 7+
+
+MUSTERING OUT BENEFITS
+
+1D         CASH                BENEFITS
+
+1             Cr10000             Ship Share
+
+2          Cr10000           Two Ship Shares
+
+o)          Cr50000           Blade
+
+4          Cr50000          SOC +1
+
+5            Cr100000           TAS Membership
+
+6          Cr100000         Yacht
+
+7         Cr200000        SOC +1 and Yacht
+ILLS                   ADVANCED EDUCATION (MIN. EDU 8)
+
+Science
+
+Advocate
+
+
+
+—.          END +1                                       Electronics                            Language
+ae 4     Gambler                   Diplomat                 Leadership
+Oe          Gun Combat                              Investigate                             Diplomat
+
+
+6        | Melee                                     Persuade
+1D  ADMINISTRATOR      DIPLOMAT
+1   Admin          Advocate
+2          ‘Advocate ssCarouse
+3  Broker          Electronics
+4  Diplomat         Steward
+%  Leadership        Diplomat
+pd     6  Persuade         Deception
+=
+—
+=r
+=              BPR RANK ADMINISTRATC
+i)              Lid 0)   Assistant
+ee              wm
+wr              —s 1   Clerk
+=       -
+—!              —y 2   Supervisor
+a |              co
+—              = 3   Manager
+=r              —a 4   Chief
+cc              (Jom 5   Director
+—                         <<         =
+——s 6   Minister
+4
+[=
+
+
+
+Art
+DILETTANTE
+Carouse
+Deception
+Flyer
+Streetwise
+Gambler
+
+Jack-of-all-Trades
+
+IR       SKILL OR BONUS
+
+Admin 1
+
+Advocate 1
+
+Leadership 1
+

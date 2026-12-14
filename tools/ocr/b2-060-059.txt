@@ -1,0 +1,77 @@
+SEEKER MINING SHIP
+
+
+TYPE: J
+
+
+A variation on the traditional scout/courier,
+
+the seeker is occasionally produced in this
+configuration by shipyards but it is far more
+common for it to be created by re-fitting an old
+
+Scout retired from active service.
+
+A seeker has fewer staterooms and a smaller fuel
+tank but its larger cargo bay and mining drones
+
+allow a single well-skilled prospector to scavenge
+asteroids and make a living looking for deposits of
+valuable minerals.
+
+Crew
+
+Hull: 40
+
+Running Costs
+
+TLI2                                                                     TONS COST (MCr)
+Hull                       100 tons, Streamlined                   —          6
+Armour                Crystaliron, Armour: 4                  5           1.2
+M-Drive               Thrust 2                                                 4
+J-Drive                  Jump-2                                          10          15}
+Power Plant        Fusion, Power 60                       4          4
+Fuel Tanks          J-2, 4 weeks operation                21         —
+Bridge                                                                        10         OD
+Computer            Computer/5bis                            =         0.045
+Sensors              Military Grade                             2.          4.1
+Weapons             Double Turret                             1           OD
+
+
+
+Systems           Fuel Scoop                         —       —_—
+Fuel Processors (20 tons/day) | 1        0.05
+Mining Drones x5                    10       1
+
+Software           Jump Control/2                       —       On
+
+Library
+Manoeuvre
+Intellect
+
+
+
+”      Power Requirements
+
+
+
+Staterooms
+
+Standard x2
+
+Cargo
+
+26
+
+Jump Drive
+20
+
+
+
+
+
+
+
+
+
+

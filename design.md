@@ -1,0 +1,15 @@
+# Traveller Solo Companion - Design Index
+
+Current version: 1.0.0 (2026-12-14). Read only the design/ file you need.
+
+| File | Read when |
+|---|---|
+| design/architecture.md | Changing page layout, routing, nav, search, title screen |
+| design/content-pipeline.md | Re-running OCR, fixing text/tables, art extraction, rebuilding index.html |
+| design/data-format.md | Touching the embedded book JSON or page/chapter numbering |
+| design/quick-reference.md | Editing the hand-curated Quick Reference tables |
+| design/known-issues.md | Bug hunting, OCR quality problems |
+| design/roadmap.md | Planning the next phase of the solo webapp |
+| design/changelog.md | Version history; add an entry on every update |
+
+Rules for every update: no comments in code; bump version in `tools/assemble.py` call (`python3 tools/assemble.py site X.Y.Z`); version + build time show on the title screen; copy new index.html to the project files folder; push to github.com/ianmcgo/Traveller.

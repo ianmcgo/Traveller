@@ -1,0 +1,80 @@
+A highly specialised vessel, the laboratory ship is
+built to transport scientists and their equipment
+across the stars in order to conduct research,
+usually in remote locations. The ship itself is fitted
+with highly advanced sensors, while a pinnace can
+carry an ATV down to a planets surface in order
+
+| £1 Ds 74s
+TLIZ
+
+
+TYPE: L
+
+to conduct field expeditions. A special feature of
+this ship is that it is built so internal gravity can be
+created by spinning the hull. This is done to permit
+
+experiments to be carried out that might otherwise
+be affected by the gravetic plates installed as
+standard on all ships.
+
+TONS COST (MCr               Crew
+
+
+
+Hull                  400 tons, Standard                   —_        20
+M-Drive                 Thrust 2                                         8            16
+J-Drive                Jump-2                                      25)        SS
+Power Plant        Fusion, Power 180                    12        |Z
+Fuel Tanks          J-2, 4 weeks operation                82        —
+Bridge                                                                 20        2
+Computer             Computer/10                                 —_—          0.16
+Sensors               Improved                                   3          4.3
+Weapons             aa                                             —        —
+
+Pilot, Astrogator,
+Engineer, Medic
+
+Hull: IBD
+
+MAINTENANCE COST
+Cr11365/month
+PURCHASE COST
+
+
+Systems
+
+Probe Drones x15
+Docking Space (40 tons)
+Pinnace
+
+Laboratories
+
+Docking Space (4 tons)
+Air/Raft
+
+ATV (stored in pinnace)
+
+Software
+
+Jump Control/2
+Library
+Manoeuvre
+Intellect
+
+
+Power Requirements
+
+
+
+Staterooms        Standard x20                         80
+Common Areas                                                    15
+Cargo                                                                         3
+
+VSIISVIS
+
+
+
+
+

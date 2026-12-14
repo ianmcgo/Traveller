@@ -1,0 +1,58 @@
+GIG
+
+
+SMALL CRAFT               i
+
+
+This Tech Level 12 Gig is an often encountered              Technically a vessel of the Imperial Navy, it is
+institution at starports throughout the Imperium.               crewed by local starport personnel and used to
+perform orbital inspections and other light duties.
+
+
+
+
+COST (MEr)
+
+
+Hull                 20 tons, Streamlined               —       122
+M-Drive               Thrust 7                                       4        2.8
+J-Drive               _                                         _        —_
+Power Plant        Fusion, Power 30                     2         2
+Fuel Tanks          4 weeks operation                      1          —_—
+Bridge                                                            3         OD
+Computer           Computer/5                                        0.03
+Sensors             Basic                                     —        —
+Weapons           Single Turret, Empty                 1         0.2
+
+Pilot
+
+MAINTENANCE COST
+Cr606/month
+PURCHASE COST
+MCr7_.272
+
+
+Systems            Cabin Space x2
+Fuel Scoops
+
+Software               Library
+Manoeuvre
+Intellect
+
+
+eo
+—                Power Requirements
+
+
+Cargo
+
+8.6
+
+Manoeuvre Drive
+
+
+1. Bridge
+2. Cargo Bay
+
+
+

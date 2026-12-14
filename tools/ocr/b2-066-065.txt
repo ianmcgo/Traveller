@@ -1,0 +1,106 @@
+SAFARI SHIP
+
+
+TYPE: K
+
+
+Although at first appearance uniquely specialised,
+the safari ship is relatively common thoughout the
+galaxy. It is primarily designed as an excursion
+vessel, capable of conducting trophy-taking
+expeditions (photographic or real) to distant worlds,
+all in a high degree of comfort. Indeed, some owners
+will outfit their safari ship to higher standards of
+
+Included within the hull are two holding tanks with
+variable environments for live specimens and a
+trophy lounge that makes for a very comfortable
+mess area for passengers and crew. While the ship
+is streamlined and can land planetside, a launch and
+ATV permit expeditions across a planets surface
+without requiring the whole vessel to leave orbit.
+
+
+luxury than many yachts.
+
+TLIZ
+
+
+
+
+Hull               200 tons, Streamlined             —       WZ
+M-Drive            Thrust 1                                       4
+J-Drive             Jump-2                              15       ZOeS
+Power Plant       Fusion, Power 105                 if        if
+Fuel Tanks          J-2, 4 weeks operation               41        —
+Bridge                                                    10       1
+Computer         Computer/5bis                      —       0.045
+Sensors           Civilian Grade                       1        8)
+Weapons             Double Turret                             1           (5)
+Systems           Docking Space (20 tons)           22       55
+Launch                              =       2.367
+Docking Space (4 tons)            5        1.25
+
+Pilot, Astrogator,
+Engineer, Medic,
+Steward
+
+MAINTENANCE COST
+Cr5128/month
+PURCHASE COST
+MCr61.5303
+
+
+Air/Raft
+Fuel Scoop
+
+
+|
+
+
+Fuel Processors (40 tons/day) | 2         0.1                         basic onip systems
+Multi-Environment Space            8         0.5                                      40
+Multi-Environment Space           8         OD                          Manoeuvre Drive
+
+ATV (on Launch)                     =       OSs)                                20
+
+
+
+Software           Jump Control/2
+Library
+Manoeuvre
+Intellect
+
+
+
+
+Staterooms
+
+Standard x11
+
+44
+
+5.5
+
+
+
+Common Areas |—
+Troohy Lounge
+
+
+
+
+Cargo
+
+14
+
+
+
+
+
+
+
+
+
+
+

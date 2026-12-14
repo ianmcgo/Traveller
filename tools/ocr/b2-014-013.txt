@@ -1,0 +1,104 @@
+G/BIKE                                          G/RACER
+
+
+
+
+Much like its ground based predecessors, the G/
+
+bike’ speed and size make it a favourite with many
+Travellers needing to make their own way around a
+strange planet. It is also the focus of many subcultures
+and gangs across Charted space.
+
+EQUIPMENT AND WEAPONS
+
+Communications system (improved), Navigation
+System (improved), Sensor System (improved).
+
+UiL                             12
+SKILL                     Flyer (grav)
+AGILITY                      77S)
+
+SPEED (CRUISE) | Very fast (fast)
+
+The natural extension of racing cars, G/racer sports
+can be found across Charted space, through every
+conceivable terrain type and with varying casualty
+rates. These vehicles are extremely fast but notoriously
+fragile as every ounce of weight is squeezed out in the
+persuit of massive speed. The model below features
+room for a navigator, although G/racers intended for
+endurance events will substitute the navigator for extra
+fuel, giving it a range of 2,500 (3,750). Other models
+have vaccum protection for racing in more extreme
+environments, at a cost of Cr30000.
+
+EQUIPMENT AND WEAPONS
+
+Communications System (improved), Computer/1,
+Sensor S ystem (basic).
+
+
+RANGE (CRUISE) | 3,000 (4,500)
+
+RMmPmial
+
+
+
+
+SKILL
+
+Flyer (grav)
+
+AGILITY
+
+2
+
+SPEED (CRUISE)
+
+Subsonic (very fast)
+
+RANGE (CRUISE)
+
+2,000 (3,000)
+
+PASSENGERS     =
+
+CARGO           =
+
+HULL              2
+
+SHIPPING              0.5 tons
+
+COST             Cr46000
+ARMOUR
+
+FRONT | 4          REAR |4         SIDES |4
+
+CREW
+
+PASSENGERS          1
+CARGO                      —
+HULL                  4
+SHIPPING             3 tons
+
+
+
+COST
+
+ARMOUR
+
+FRONT | 3
+
+
+
+| Cr300000
+
+REAR | 3       SIDES |3
+
+
+
+
+
+
+

@@ -1,0 +1,138 @@
+SHIP COMPUTERS
+
+
+SPACECRAFT SECURITY
+
+
+The computers installed on board ships to run their          Hijacking is one of the biggest threats faced by
+systems are a great deal more powerful than those           independent traders, especially those that carry
+
+
+commonly used planetside.
+
+SPECIALISED COMPUTERS
+
+
+passengers or travel to dangerous space. As the
+Travellers will likely face this threat (or be this threat at
+some point), it is worth looking at in some detail.
+
+
+Some ships, such as the Type-S scout, have very
+specialised computers that allow them to run jump
+software beyond their normal Processing score. These
+are noted as /bis computers (such as the computer/5bis
+installed within the Type-S) and can run Jump Control
+software as if their Rating was +5 higher.
+
+A Model 1/bis computer (normal Processing 5 but
+Processing 10 for Jump Control software) can therefore
+run Jump Control/2 (requiring Processing 10).
+
+CAMERAS & SENSORS
+
+Most vessels have security cameras in public areas,
+such as the galley, cargo bay and lounge but not in
+private staterooms (although these can be added).
+Cameras can be viewed from any terminal by an
+authorised person. Internal sensors on a ship are
+limited to environmental detectors like smoke alarms
+and most ships are not calibrated to, say, detect heat
+traces or life signs within their own hull. It is possible to
+
+
+SHIP SOFTWARE
+
+
+detect when a door Is opened or closed, although these
+sensors can easily be disabled.
+
+
+Ship software operates in exactly the same way as
+normal computer software but typically has a much          COMPUTERS
+higher bandwidth. Ship computers are fully capable of       The difficulty to hack into a ship’s computer depends
+
+
+running normal software as well.
+
+Ship Software
+
+
+on what is being accessed and from where. Few
+
+ships require anything less than Very Difficult (12+)
+Electronics (computers) checks to access critical
+systems from outside the ship but often the security
+system will apply only to these external connections
+and a hacker inside the ship will only face Average (8+)
+Electronics (computers) checks.
+
+
+Program   TL Bandwidth Cost(MCr) Effect
+
+Manoeuvre       8 {0             Included      Allows basic control of ship.
+Intellect            11 |0              Included      Allows a ship to understand and obey verbal commands.
+
+
+
+Jump Control/1 |9 |S                On
+Jump Control/2 |11 |10                   0.2
+Jump Control/3 |12 | 15                   Oe)
+Jump Control/4 |13 |20                 0.4
+Jump Control/5 |14 |25              0.5
+Jump Control/6 |15 |30                 0.6
+Evade/1               9 /|10                 1
+Evade/2                 al ss                  2
+Evade/3               18 25)                 3
+Fire Control/1 |9 |5              2
+Fire Control/2         10 |10                     4
+Fire Control/3 /|11 |15                      6
+Fire Control/4.  |12 |20                 8
+Fire Control/5 |13 |25                      10
+Auto-Repair/1 |10 |10                 5)
+Auto-Repair/2  |12 |20                 10
+Library                   8 |0                     Inclu
+
+
+
+Allows jumps of up to the specified number. Incorporates
+astrogation software and jump engine management.
+
+The computer reacts automatically to incoming fire, applying a
+negative DM equal to the Evade program’s score to all attacks.
+
+Allows the computer to fire a number of turrets per round equal
+to the listed number. Alternatively, it can give a positive DM to
+an attack equal to the listed number or any combination of the
+two. For example, a ship with Fire Control/2 could make two
+automated attacks, grant DM+2 to a gunner making an attack or
+make one automated attack with DM+1.
+
+Allows the computer to make a number of repair attempts per
+round equal to the listed number. Alternatively, it can give a
+positive DM to a repair attempt equal to the listed number or any
+combination of the two. Requires the ship to carry repair drones.
+
+ded
+
+Contains a wealth of data on numerous subjects.
+
+wm
+=]
+x
+)
+rm
+er)
+==)
+x=
+I
+a |
+(=)
+=]
+rm
+=
+—
+{ x }
+——a
+(oe)
+

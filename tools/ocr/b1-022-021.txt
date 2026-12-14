@@ -1,0 +1,87 @@
+Career Summary Table
+Career                      Assianment
+
+
+Qualification         Survival             Advancement       Page
+
+
+Law Enforcement                                   END 6+           INT 6+
+Intelligence                                                INT 7+              INT 5+
+Corporate                                                  INT 5+              INT 7+
+
+Army                                                     END 5+                                                         24
+Support                                             END 5+           EDU 7+
+Infantry                                               STR 6+           EDU 6+
+Cavalry                                                     DEX 7+             INT 5+
+
+Citizen                                               EDUIS#                                                     26
+Corporate                                                SOC 6+            INT 6+
+Worker                                                END 4+           EDU 8+
+Colonist                                                INT 7+             END 5+
+
+Drifter                                                        Automatic                                                           28
+Barbarian                                               END 7+           SIR (67
+Wanderer                                                END 7+            INT 7+
+Scavenger                                             DEX 7+            END 7+
+
+Entertainer                                                      DEX or INT 5+                                                         30
+Artist                                                         SOC 6+            INT 6+
+Journalist                                               EDU 7+           INT 5+
+Performer                                                  INT 5+              DEX 7+
+
+Marine                                                   END 6+                                                         32
+Support                                             END 5+           EDU 7+
+Star Marine                                         END 6+           EDU 6+
+Ground Assault                                    END 7+           [EID)U) See
+
+Merchant                                                              INT 4+                                                                            34
+Merchant Marine                                      EDU 5+           INT 7+
+Free Trader                                               DEX 6+            INT 6+
+Broker                                                  EDU 5+           INT 7+
+
+Navy                                                              INT 6+                                                                     36
+Line/Crew                                            INT 5+            EDU 7+
+Engineer/Gunner                                    INT 6+            EDU 6+
+Flight                                                  DEX 7+           EDUDS
+
+Noble                                             SOC 10+                                                38
+Administrator                                          INT 4+             EDU 6+
+Diplomat                                               INT 5+             SOC 7+
+Dilettante                                                 SOCos            INT 7+
+
+Rogue                                                            DEX 6+                                                                   40
+Thief                                                         INT 6+              DEX 6+
+Enforcer                                                  END 6+            STR 6+
+Pirate                                                        DEX 6+             INT 6+
+
+Scholar                                                           INT 6+                                                                     42
+Field Researcher                                  END 6+           INT 6+
+Scientist                                                  EDU 4+            INT 8+
+Physician                                           EDU 4+           EDU 8+
+
+Scout                                                              INT 5+                                                                     44
+Courier                                              END 5+           EDU 9+
+Surveyor                                                 END 6+            INT 8+
+
+|
+=
+=
+| |
+re
+re
+rm
+==]
+(op)
+=~]
+=
+—
+[om }
+-—
+
+
+| Explorer
+
+
+
+|END 7+        |EDU 7+
+

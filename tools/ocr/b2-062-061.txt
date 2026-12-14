@@ -1,0 +1,101 @@
+FREE TRADER
+
+
+TYPE: A
+
+
+Using a 200-ton hull, the free trader is an elementary
+interstellar merchant ship designed to ply the
+
+space lanes while carrying a mixture of cargo and
+passengers. It is the archetypal tramp freighter
+
+weapons and other 'special' modifications. As such,
+actual specifications can vary wildly, often being
+proportional to the age of the ship but the free
+trader presented here is typical of a vessel fresh out
+
+
+and common among adventuring groups and                 of a shipyard.
+mercenary bands, often retrofitted with turrets,
+
+
+
+
+TLI2
+
+TONS COST (MCr)
+
+Hull               200 tons, Streamlined             —       2
+Armour            Crystaliron, Armour: 2              5        1.2
+M-Drive            Thrust 1                             72        4
+J-Drive             Jump-1                              10       15
+Power Plant       Fusion, Power 75                   5        5)
+Fuel Tanks         J-1, 4 weeks operation              2A       —
+Bridge                                                    10       1
+Computer         Computer/5                         —       0.03
+Sensors           Civilian Grade                       1        3
+Weapons          -                                    —_—       —
+
+Pilot, Astrogator,
+Engineer, Medic,
+Steward
+
+MAINTENANCE COST
+Cr3861/month
+PURCHASE COST
+
+
+Systems
+
+Fuel Scoop
+Fuel Processors (20 tons/day)
+Cargo Crane
+
+= |
+
+0.05
+
+Software
+
+Jump Control/1
+Library
+Manoeuvre
+Intellect
+
+Staterooms
+
+Standard x10
+Low Berths x20
+
+40
+10
+
+
+
+:      Power Requirements
+
+
+Common Areas
+
+11
+
+Cargo
+
+81
+
+eee oe eee
+
+20
+
+Sensors
+
+
+
+
+
+
+
+
+
+

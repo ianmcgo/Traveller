@@ -1,0 +1,109 @@
+SKILLS AND TASKS
+
+,    CALLING FOR TASK CHECKS
+
+Often, if the Travellers have the requisite skills
+the referee can just assume they succeed. For
+example, if the Travellers are trying to find an
+informant in a city you could keep calling for
+Streetwise or Carouse checks until they succeed
+but that is dull; you will just have the Traveller
+rolling dice until they can move on. However,
+
+if failure carries a consequence — say, a failed
+check will result in the Travellers picking up a
+false rumour — then it is a good time to call fora
+skill check.
+
+WHICH CHARACTERISTIC?
+
+The characteristic that applies to a skill check
+
+will be obvious in most cases — balancing atop a
+wall is blatantly a DEX-based check, while using
+brute force to disable a mechanism is governed
+by STR. The main area of overlap is between
+INT and EDU. The former covers inspiration,
+improvisation and pure reasoning, while the latter
+is for trained responses and known solutions.
+
+For example, a brilliant but unschooled mechanic
+might fix a ship using Engineer and INT, while a
+trained mechanic might follow the procedure in
+the book using Engineer and EDU. Some checks
+can be attempted with either characteristic but no
+amount of EDU will help you deal with a totally
+unfamiliar problem and no amount of INT will let
+a Traveller know some piece of trivia or technical
+information unless they learned it beforehand.
+
+TASK DIFFICULTIES
+
+Some tasks are easier or harder to complete than
+others and so far we have just looked at Average
+checks that need 8+ to succeed. When the referee
+decides a task should be either easier or harder, they
+may change the target number needed for the check.
+
+Simple tasks are trivial for everyone. A Simple task
+might be requesting weather data from a standard
+tourist computer system, ordering a meal in a language
+you know well or sneaking up on a drugged guard.
+Simple tasks require a 2 or more to be rolled for the
+check if, indeed, they are rolled for at all.
+
+
+
+Easy tasks are trivial for a trained professional and
+simple for an amateur. An Easy task might be hiking
+cross-country for a few hours, holding a ship in
+perfectly level flight, or activating an unfamiliar device
+that has a clear and simple interface. Easy tasks
+require a 4 or more to be rolled for the check.
+
+A Routine task is trivial for a trained professional and
+relatively easy even for an amateur. A Routine task
+might be hitting a prone victim in melee, landing a
+ship in optimum conditions with computer assistance,
+translating a newspaper and so on. Routine tasks
+require a 6 or more to be rolled for the check.
+
+An Average task is a moderate obstacle to a trained
+professional. Shooting a gun accurately at range,
+plotting the jump calculations for a starship, repairing
+
+a damaged circuit board or finding a buyer for a cargo
+bay full of machine parts on an industrial world are all
+examples of Average tasks, which require the normal 8
+or more to be rolled for the check.
+
+A Difficult task is tough even for a trained professional.
+Examples might be making an accurate shot in the
+middle of a ferocious storm, defending a client in court
+when they are clearly guilty, hacking into a secure
+computer network or spotting the flash of sunlight
+reflecting off a sniper’s scope. Difficult tasks require a
+10 or more to be rolled for the check.
+
+Very Difficult tasks are hard for a trained professional
+and nearly impossible for an amateur. They require a
+12 or more to be rolled for the check.
+
+Formidable tasks are exceptionally hard, such as
+performing surgery on an alien of radically different
+biology, hacking a military-grade computer network,
+disarming a terrorist bomb or convincing a city of
+superstitious natives that you are a peaceful trader
+and not a demon from the outer darkness when you do
+not speak a word of their language. Formidable tasks
+require a 14 or more to be rolled for the check.
+
+Impossible tasks require near-miracles to pull off,
+such reconstructing alien DNA, rebuilding a worldwide
+military-grade computer network from scratch or
+
+flying a starship through an area of space filled with
+treacherous stellar phenomena in record-beating time.
+Impossible tasks require a 16 or more to be rolled for
+the check.
+

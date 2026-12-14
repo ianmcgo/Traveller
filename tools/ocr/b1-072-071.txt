@@ -1,0 +1,136 @@
+Recon
+
+A Traveller trained in Recon is able to scout out
+dangers and spot threats, unusual objects or out of
+place people.
+
+Working Out the Routine of a Trio of Guard Patrols:
+Average (8+) Recon check (1D x 10 minutes, INT).
+Spotting the Sniper Before they Shoot You: Recon
+check (1D x 10 seconds, INT) opposed by Stealth
+(DEX) check.
+
+Science
+
+The Science skill covers not just knowledge but also
+practical application of that knowledge where such
+practical application is possible. There are a large
+range of specialities.
+
+Specialities
+
+e Archaeology: The study of ancient civilisations,
+including the previous Imperiums and Ancients. It also
+covers techniques of investigation and excavations.
+
+e Astronomy: The study of stars and celestial
+phenomena.
+
+e Biology: The study of living organisms.
+Chemistry: The study of matter at the atomic,
+molecular and macromolecular levels.
+
+e Cosmology: The study of the universe and its
+creation.
+
+e Cybernetics: The study of blending living and
+synthetic life.
+
+e Economics: The study of trade and markets.
+Genetics: The study of genetic codes and
+engineering.
+
+e History: The study of the past, as seen through
+
+documents and records as opposed to physical
+
+artefacts.
+
+Linguistics: The study of languages.
+
+Philosophy: The study of beliefs and religions.
+
+Physics: The study of the fundamental forces.
+
+Planetology: The study of planet formation and
+
+evolution.
+
+e Psionicology: The study of psionic powers and
+phenomena.
+
+Psychology: The study of thought and society.
+Robotics: The study of robot construction and use.
+Sophontology: The study of intelligent living
+creatures.
+
+e Xenology: The study of alien life forms.
+
+Remembering a Commonly Known Fact: Routine (6+)
+Science check (1D minutes, EDU).
+
+Researching a Problem Related to a Field of Science:
+Average (8+) Science check (1D days, INT).
+
+
+
+Seafarer
+
+The Seafarer skill covers all manner of watercraft and
+ocean travel.
+
+Specialities
+
+e Ocean Ships: For motorised sea-going vessels.
+
+e Personal: Used for very small waterborne craft
+such as canoes and rowboats.
+
+e = Sail: This skill is for wind-driven watercraft.
+
+e Submarine: For vehicles that travel underwater.
+
+Controlling a Canoe in a Violent Storm: Formidable
+(14+) Seafarer (personal) check (1D hours, END).
+
+Stealth
+
+A Traveller trained in the Stealth skill is adept at staying
+unseen, unheard and unnoticed.
+
+Sneaking Past a Guard: Stealth check (1D x 10
+seconds, DEX) opposed by Recon (INT) check.
+Avoiding Detection by a Security Patrol: Stealth check
+(1D minutes, DEX) opposed by Recon (INT) check.
+
+Steward
+
+The Steward skill allows the Traveller to serve and
+care for nobles and high-class passengers. It covers
+everything from proper address and behaviour to
+cooking and tailoring, as well as basic management
+skills. A Traveller with the Steward skill is necessary on
+any ship offering high passage.
+
+Cooking a Fine Meal: Average (8+) Steward check (1D
+hours, EDU).
+
+Calming Down an Angry Duke who has Just Been Told
+he Will not be Jumping to his Destination on Time:
+Difficult (10+) Steward check (1D minutes, SOC).
+
+Streetwise
+
+A Traveller with the Streetwise skill understands the urban
+environment and the power structures in society. On their
+homeworld, and in related systems, they know criminal
+contacts and fixers. On other worlds, they can quickly
+intuit power structures and fit into local underworlds.
+
+Finding a Dealer in Illegal Materials or Technologies:
+Average (8+) Streetwise check (1D x 10 hours, INT).
+Evading a Police Search: Streetwise check (1D x 10
+minutes, INT) opposed by Recon (INT) check.
+
+SISWL ONY STIS
+

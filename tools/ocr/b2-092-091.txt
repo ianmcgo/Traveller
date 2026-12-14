@@ -1,0 +1,73 @@
+SLOW PINNACE
+
+
+SMALL CRAFT                i
+
+
+Like the slow boat, the slow pinnace trades
+speed and raw performance for increased
+cargo space, although this craft is based on the
+traditional pinnace.
+
+As a larger hull, it provides even more cargo
+carrying capacity than a slow boat and many are
+customised to become troop or vehicle transports,
+or to serve as fuel skimmers for larger ships.
+
+
+
+
+
+
+TLI2                                                      TONS COST (MCr)                           ;
+
+Hull                 40 tons, Streamlined               =       24                               Pilot
+M-Drive               Thrust 3                                     2.4        12
+
+J-Drive             —                                    =       =
+
+Power Plant        Fusion, Power 20                     2         1
+
+Fuel Tanks         4 weeks operation                   1         —
+
+Bridge                                                   3        0.5                    MAINTENANCE COST
+Computer         Computer/5                         —       0.03                         Cr482/month
+Sensors           =                              ae io                      PURCHASE COST
+Weapons          Fixed Mount                       =      On                           MCr5.787
+Systems           —                                    —       —
+
+
+
+Software               Library
+Manoeuvre
+Intellect
+
+
+ot    Power Requirements
+
+
+Cargo
+
+32.8
+
+
+
+
+
+Manoeuvre Drive
+12
+
+
+
+
+
+
+
+
+1. Bridge
+2. Cargo Bay
+
+
+
+
+

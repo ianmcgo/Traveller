@@ -1,0 +1,100 @@
+;   ILLEGAL GOODS                                           J
+
+Some goods are illegal throughout the Imperium.
+These are marked as illegal in the Trade Goods
+tables. Other goods are illegal only on particular
+worlds (see Law Level, page 255).
+
+Trade in illegal goods is highly profitable but
+risky. Universally illegal goods have high Sale
+DMs. For other banned goods, their Sale DM is
+the difference between the Law Level they are
+banned at and the Law Level of the world. For
+example, Military Weapons are banned at Law
+Level 3. If a trader smuggles any weapons onto
+a Law Level 9 world, the weapons have Sale
+DM+6 (if a type of goods is both universally and
+locally illegal, use whichever Sale DM is higher).
+
+The downside of smuggling is that if the trader
+is caught, they face fines or imprisonment. See
+Law Levels, page 255.
+
+Electronics, Advanced Machine Parts, Advanced
+Manufactured Goods, Advanced Weapons, Advanced
+Vehicles, Polymers & Robots, as all those goods are
+Common or Industrial. The referee can now generate
+an additional number of goods equal to the world’s
+Population code to reflect the random items the
+supplier has.
+
+DETERMINE PURCHASE PRICE
+To determine the purchase price, roll 3D and apply the
+following modifiers:
+
++The Traveller’s Broker skill (or the local broker’s skill)
+t+any DM from the Purchase DM column
+
+—any DM from the Sale DM column
+
+—the supplier’s Broker skill (this is assumed to be
+Broker 2, but may vary)
+
+In cases where multiple Purchase or Sale DMs apply,
+use only the largest from each column.
+
+Next, consult the Purchase column of the Modified
+Price table. The trader does not have to accept this
+price but if they reject the deal, they cannot deal with
+that supplier again for at least a month.
+
+
+Purchase and Sale Prices are calculated as a
+percentage of the Base Price.
+
+Modified Price
+
+Result           Purchase Price           Sale Price
+-3 or less       300%                      10%
+-2                 250%                      20%
+-1                 200%                      30%
+0                  175%                      40%
+1                  150%                      45%
+2                  135%                      50%
+3                  125%                      55%
+4                  120%                      60%
+5                  115%                      65%
+6                  110%                      70%
+7                  105%                      75%
+8                  100%                      80%
+9                  95%                        85%
+10                90%                        90%
+11                 85%                        100%
+12                80%                        105%
+183                75%                        110%
+14                70%                        115%
+15                65%                        120%
+16                60%                        125%
+AiG                55%                        130%
+18                50%                        140%
+19                45%                        150%
+20                40%                        160%
+Z|                35%                        175%
+22                30%                        200%
+23                25%                        250%
+24                20%                        300%
+Zod               15%                        400%
+SELLING GOODS
+
+Selling goods works just like purchasing goods, with
+the following changes. A Traveller must find a buyer,
+instead of a supplier. The same rules apply.
+
+When selling goods, add the Sale DMs for the world’s
+Trade codes and subtract the Purchase DMs. Deduct
+the purchaser's Broker skill (this is assumed to be
+Broker 2, but may vary).
+
+If a Traveller does not accept the price offered for their
+goods, they must find another buyer or wait a month.
+

@@ -1,0 +1,129 @@
+nr“
+
+——
+=
+—
+(a)
+—)
+cc
+—
+(“e)
+—
+
+Note that these are the crew levels a ship should have.
+When Travellers get their hands on a ship, they may
+want to do things a little differently.
+
+SMALL CRAFT
+
+Ships of 100 tons or less that do not possess a jump
+drive typically have only a single pilot. The journeys
+undertaken by such ships are generally short and it is
+assumed regular maintenance will remove any need for
+mid-voyage engineering.
+
+Specialised small craft, such as those engaged in
+scientific work or with separate weapon stations may
+function more efficiently with more crew positions but they
+are not strictly necessary to the operation of the ship.
+
+SMALL STAR SHIPS
+
+Spacecraft in the hands of small-time traders or
+adventurers usually run with the barest minimum of
+crew, with personnel often fulfilling more than one
+
+role as situations demand. For example, it is very
+common on a smaller ship for the pilot to also act as
+the astrogator or a steward to have basic medical skills.
+This keeps the monthly salary bill low and increases
+what may otherwise be very slim profits.
+
+Ships of less than 1,000 tons can, in theory, be run by
+just one or two multi-skilled people but the ship will be
+at a serious disadvantage in high-stress situations such
+as combat. The crewman acting as pilot will likely be
+kept busy in the cockpit, actually flying the ship, while the
+other will find their attention split between engineering,
+damage control and the weapon systems — a quick
+
+look at the Crew Duties section on page 164 will quickly
+demonstrate how inefficient this will prove to be.
+
+Crew Requirements
+Position            Skills             Salary Commercial
+
+
+(
+STEP 11: INSTALL STATEROOMS
+
+Staterooms represent the living space for both crew
+and passengers on ships. A single stateroom contains
+living and sleeping facilities, including a bed, fresher
+and a very basic kitchen.
+
+Each stateroom consumes four tons and costs MCr0.5.
+Most ships will allocate one person to each stateroom.
+
+DOUBLE OCCUPANCY
+
+Some ships have bunks in their staterooms rather than
+single beds, allowing two people to share the same
+stateroom. This is called double occupancy and is often
+done on exploratory ships, privately-owned vessels
+and, especially, military ships.
+
+Employing double occupancy on a ship does not cost
+anything (which is why many commercial captains
+
+insist on it) but lack of privacy for extended periods of
+time can quickly wear on crew who are not used to it.
+
+LOW BERTHS
+
+A low berth provides suspended animation facilities
+for emergencies and low-paying passengers. They
+are not always safe to use (see page 158) but take up
+relatively little space or power.
+
+A low berth can hold one low passenger. It consumes
+half a ton and costs Cr50000. Low berths require 1
+Power for every 10 berths or part of.
+
+COMMON AREAS AND LIVING SPACE
+
+It is common practice to assign an additional amount
+of tonnage, perhaps equal to a quarter of that used for
+staterooms, as common areas or general living space.
+These will typically be recreation area such as a mess,
+canteen or lounge and can provide facilities such as
+parks, pools, theatres and so on, for the amusement
+and entertainment of visiting crew and passengers.
+
+Military
+
+
+PACECRAFT CC
+
+Cr6000
+
+Pilot              Pilot                        1                                            3
+
+Astrogator      Astrogation | Cr5000 | 1 if jump drive installed               1 if jump drive installed
+
+Engineer         Engineer       Cr4000 | 1 per 35 tons of drives and power _ | 1 per 35 tons of drives and power
+plant                                       plant
+
+Medic            Medic         Cr4000 | 1 per 120 crew and passengers       1 per 120 crew
+
+Gunner         Gunner       Cr2000 | 1 per turret                          2 per turret
+
+Steward         Steward       Cr2000 | 1 per 10 High or 100 Middle           1 per 10 High or 100 Middle
+
+
+passengers
+
+
+
+passengers
+

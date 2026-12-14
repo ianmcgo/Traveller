@@ -1,0 +1,75 @@
+
+
+
+
+Equipment & Traits: Any included
+equipment or special rules that are
+applied to the vehicle.
+
+TL: The lowest Tech Level the vehicle                          GROUND CAR
+
+BASIE Dek                                                       Aconventional wheeled automobile.
+
+The example shown here represents the next
+generation our own world can expect to see in the small
+Skill: Which skill is used to drive or                            economy range. It provides cheap, practical motoring.
+
+pilot the vehicle.
+EQUIPMENT AND WEAPONS
+
+Agility: How easy the vehicle is to drive                     Entertainment system, Navigation system (basic)
+
+or pilot. This is applied as a DM to all
+checks made to control the vehicle.
+
+TL        8
+
+Speed: The maximum Speed Band                           SKILL                Drive (wheel)
+
+the vehicle is capable of travelling.          ~~  AGILITY               +0
+SPEED (CRUISE) | Medium (slow)
+
+Range: The maximum distance the      ee RANGE (CRUISE) | 400 (600)
+vehicle can travel without refuelling.                                 CREW                   1
+
+PASSENGERS     3
+
+CARGO               0.5 tons
+Crew: How many crew members the
+
+vehicle requires.                                                      HULL                   12
+SHIPPING               3 tons
+COST                  Cr6500
+Passengers: How many additional
+assengers can be carried.
+saa:                                                              ARMOUR
+FRONT | 2          REAR | 2         SIDES |2
+Cargo: How much cargo the vehicle
+can carry, in tons.
+Hull: A measure of how much damage                                                ~                          —
+
+the vehicle can sustain before it is
+destroyed or rendered inoperable.
+
+Shipping: How much space the vehicle                  y
+will require for transport on a spacecraft.
+
+Cost: How much it costs to purchase
+the vehicle.
+
+Armour: Similar to the armour worn
+by Travellers, this is how well the
+vehicle can resist damage.
+
+—
+rm
+=
+i)
+re
+rm
+~
+
+
+
+
+

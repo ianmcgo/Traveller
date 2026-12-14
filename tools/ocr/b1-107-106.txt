@@ -1,0 +1,118 @@
+
+
+
+
+
+
+
+
+While technology is capable of significantly altering and
+improving the body, obvious cybernetic, genetic or surgical
+
+Pea EEA MRE ECL Ug SURURE ROR aniaRS Al eRmRARRS ERE Perm esemnaegeeiymess (ON iE ORE ANT CISL GARRET oA OR
+
+
+eek ERR SG Oe 2 t ES Se eee SRO eee eee ee ee eee eRe, Bs Oe ee ee ee
+
+While humans can be altered to survive on hostile worlds
+
+— denizens of a waterworld might be given gills and finger-
+webbing, while those living on a world with dangerous native
+micro-organisms might have their immune and digestive
+systems altered to compensate — unnecessary augmentation
+is seen as unpleasant and even perverse in many cultures.
+There are some worlds where genetic alteration or cybernetics
+are widespread or even mandatory, just as there are worlds
+where they are strictly forbidden.
+
+Most of the items in this category can be cybernetic
+(mechanical or electronic implants and prostheses) or
+biological (genetic engineering and surgical alternation)
+or both (a more common solution) but the general term of
+‘augment’ is used for all of them.
+
+AUGMENTS
+
+THE CORE COLLECTION
+
+Cybernetic Eye
+
+IMPROVEMENTS
+
+
+Cognitive Augmentation            INT +1_
+Cognitive Augmentation            INT +2
+
+Cognitive Augmentation            INT +3
+
+Dexterity Auamentation             DEX +1
+
+
+12               _Crs00000
+14              MCr1
+16              MCr5
+
+11
+
+Cr500000
+
+
+Dexterity Augmentation             DEX +2                                                            12                 MCr1
+
+Dexterity Augmentation               DEX +3                                                                   15                   MCr5
+
+Endurance Augmentation              END +1                                                                               11                       Cr500000
+
+
+
+Endurance Augmentation          END +2
+Endurance Augmentation          END +3
+
+
+
+MCr1
+
+15
+
+MCr5
+
+
+
+Enhanced Vision                 Binoculars, IR/Light Intensification                13            _Cr25000
+Neural Comm                              Audio only                                                              10                   Cr1000
+Neural Comm                       Audio and visual, Computer/0                       12              Cr5000
+Neural Comm                       Multiple forms of data, Computer/1                 14              Cr20000
+Skill Augmentation                    Skill DM+1                                                      12                Cr50000
+Strength Augmentation              STR +1                                                             11                  Cr500000
+Strength Augmentation              STR +2                                                            |2                 MCr1
+
+
+
+Strength Augmentation             STR +3
+
+Subdermal Armour                Protection +1
+
+Subdermal Armour               Protection +3
+
+
+
+15
+
+MCrs
+
+10
+
+Cr50000
+
+11
+
+“Cr100000
+
+
+Wafer Jack                                       Capacity Bandwidth/4                                                 2                     Cr10000
+
+Wafer Jack                                       Capacity Bandwidth/8                                                 183                     Cr15000
+
+
+
+

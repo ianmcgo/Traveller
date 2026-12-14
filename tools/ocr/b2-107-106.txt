@@ -1,0 +1,118 @@
+Passage and Freight
+Parsecs Travelled §Hiah Passaqae     Middle Passaae
+
+
+Basic Passaqge      Low Passaae         Freight (ner Ton)
+
+
+Cr9000
+
+Cr6500
+
+Cr2000
+
+Cr700
+
+Cri 000
+
+1
+
+2                               Cr14000              Cr10000                 Cr3000                  Cr1300                  Cr1600
+3                               Cr21000              Cr14000                 Cr5000                  Cr2200                  Cr2600
+4                                  Cr34000                Cr23000                   Cr8000                   Cr3900                    Cr4400
+5                               Cr60000              Cr40000                 Cr14000                Cr7200                  Cr8500
+6                               Cr210000            Cr130000               Cr55000                Cr27000                Cr32000
+
+
+SEEKING PASSENGERS
+
+Having enough staterooms (or low berths) on board a
+spacecraft is one thing — but Travellers looking to make
+money from bringing passengers on board must find
+them first.
+
+The number of potential passengers seeking passage
+to any given destination varies depending on a number
+of factors. When looking to see how many passengers
+are available, roll 2D on the Passenger Traffic table
+four times, once each for Low, Basic, Middle and High
+passengers and apply the following modifiers:
+
+The Effect of an Average (8+) Broker, Carouse or
+Streetwise check
+
+Chief Steward                                   DM+ highest
+Steward skill on ship
+
+Rolling for High Passengers                DM-4
+Rolling for Low Passengers                 DM+1
+
+For both source and destination worlds, apply these
+DMs:
+
+World Population 1 or less               DM-4
+World Population 6—7                      DM+1
+World Population 8 or more                DM+3
+Starport A                                                DM+2
+Starport B                                        DM+1
+Starport E                                        DM-1
+
+Starport X                                                DM-3
+Amber Zone                                             DM+1
+Red Zone                                        DM-4
+
+Each parsec of destination past the first DM-1
+
+The referee may add their own modifiers as they see
+fit, factoring in a war that might induce people to leave
+a world, for example, or a tourist attraction or booming
+economy drawing people to a planet.
+
+
+
+Passenger Traffic
+
+2D                          Passengers
+1 or less             0
+2                            1D
+3                            1D
+4                            2D
+5                            2D
+6                            2D
+7                            3D
+8                            3D
+9                            3D
+10                          3D
+11                          4D
+12                          4D
+13                          4D
+14                          5D
+15)                          5D
+16                          6D
+17                          7D
+18                          8D
+19                          9D
+20 or more                10D
+
+Passengers pay an amount for their passage
+depending on the distance travelled and degree of
+luxury as shown on the Passage and Freight table.
+
+More details on passengers can be found on page
+240. The number of passengers available cannot
+usually exceed the number of people resident on a
+planet, except in unusual circumstances. For example,
+a passenger liner might break down in a nearly
+uninhabited system, so a planet with a population of
+only a few dozen might have hundreds of passengers
+clamouring for transport out.
+
+FREIGHT
+
+Travellers not wishing to risk speculative trade can go for
+the safer option of shipping freight. Freight shipments pay
+a fixed rate as shown on the Passage and Freight table.
+
+Freight lots must be transported in their entirety and
+come in three sizes.
+

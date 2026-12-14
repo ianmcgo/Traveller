@@ -1,0 +1,82 @@
+SCOUT/COURIER
+
+
+TYPE: §
+
+
+The scout ship is built for exploration, survey and
+courier duties, with many thousands in service
+throughout Charted space. Despite the small 100
+ton hull, the scout is faster than most merchant ships
+and can jump further too.
+
+While multiple crew positions are technically
+required, it is standard practice for a scout to
+be crewed by just one or two highly skilled
+
+individuals who understand the requirements
+needed for self-sufficiency.
+
+TONS COST (MCr)                      Crew
+
+Hull: 40
+
+Running Costs
+
+TLIZ
+
+Hull                    100 tons, Streamlined                 —_—        6
+Armour                Crystaliron, Armour: 4                  6)           12
+M-Drive               Thrust 2                                     2          4
+J-Drive                  Jump-2                                          10          15)
+Power Plant        Fusion, Power 60                       4          4
+Fuel Tanks          J-2, 12 weeks operation             23        —
+Bridge                                                                        10         Or
+Computer            Computer/5bis                            =         0.045
+Sensors              Military Grade                             2.          4.1
+Weapons             Double Turret                             1           05)
+
+
+
+Systems            Fuel Scoop                           —_—       —_—
+Fuel Processors (40 tons/day) | 2        0.1
+Probe Drones x10                    2         1
+Docking Space (4 tons)            is)        1.25
+Air Raft                                   —        0.25
+Workshop                             6         OY)
+
+Software           Jump Control/2                                 0.2
+Library                                 —       —
+Manoeuvre                           —       —
+
+Intellect
+
+
+
+Power Requirements
+
+
+
+Staterooms
+
+Standard x4
+
+16
+
+Cargo
+
+12
+
+VESISVIS
+
+2
+
+
+
+
+
+
+
+
+
+

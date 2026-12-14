@@ -1,0 +1,126 @@
+Weapons: The Weapons and Power table summarises
+the requirements for various spacecraft armaments
+included in this book.
+
+Weapons and Power
+
+System                        Power Required
+Beam Laser
+Missile Rack
+Particle Beam
+Pulse Laser
+Sandcaster
+Turret
+
+-|/O;R/@O;O;#
+
+RUNNING OUT OF POWER
+
+So long as a ship’s power plant is producing enough
+Power to run all systems, the spacecraft can operate
+normally. If, for any reason, the amount of Power
+available drops below this, the crew need to make
+some tough decisions, shutting down various systems
+so they are no longer a drain on the power plant.
+
+The consequences of shutting down various systems
+are detailed here. See the Space Combat chapter for
+ways a crew can shut down systems in battle and,
+potentially, increase the output of the power plant.
+
+Basic Ship Systems: Basic ship systems cover
+essentials such as life support, the ship’s computer and
+the gravitic systems providing artificial gravity, which
+are absolutely vital to the continued running of a ship.
+However, there are many non-essential systems that
+can be shut down on a temporary basis (the chicken
+soup dispenser on deck C is unlikely to be needed in
+battle, for example), which will halve the amount of
+Power needed for basic ship systems.
+
+Manoeuvre Drive: The manoeuvre drive can be
+throttled back or shut off altogether. This will save
+an amount of Power equal to 10% of the ship’s total
+tonnage multiplied by the Thrust being deducted.
+
+Jump Drive: The jump drive does not ordinarily drain
+any Power until it is used — however, it is when a crisis
+has developed that has reduced a ship’s Power that the
+crew usually want to jump, so it will be more common
+for other systems to be shut down in order to allow the
+jump drive to function!
+
+Weapons and Systems: Individual weapons and
+systems can be switched off on a temporary basis,
+regaining the amount of Power listed on the Weapons
+and Systems table.
+
+
+
+SKIPPING ON DEBTS
+
+Ship captains hoping to avoid crippling
+repayments on multi-million Credit loans may
+
+be tempted to skip out on repayments, jumping
+to distant systems to make a new life for
+themselves. If the Travellers do so, they may
+
+be chased by ship tracers (bounty hunters)
+employed by the bank or logged as criminals in
+the Imperial database and hunted down by naval
+vessels. For each new system, roll 2D and apply
+the modifiers here. If the result is an 8+, the
+Travellers will be hunted for their crimes.
+
+Per parsec distant: -1, reset every time the
+Travellers are discovered
+
+Changes to the ship (repainting, altering
+transponders, refits and so on): -1 to -6
+
+Per MCr10 of value of ship stolen: +1
+
+If the Travellers have visited this system more
+than once in the past three months: +2
+Payment is less than four weeks overdue: -4
+Payment is 4-24 weeks overdue: +4
+
+Payment is 25 weeks to one year overdue: +2
+Payment is more than one year overdue: +0
+Add local Law Level -5
+
+RUNNING COSTS
+AND MAINTENANCE
+
+A starship operator faces many costs every four weeks,
+which must be paid in order to carry on flying. This four
+week ‘block’ is often known as a Maintenance Period.
+
+Commercial starships usually make two jumps per
+Maintenance Period. They spend one week in jump,
+followed by one week in the star system, travelling from
+the jump point to the local world, refuelling, marketing
+cargo, finding passengers, leaving the starport and
+proceeding to a jump point again. The week in the
+system usually provides some time for crew recreation
+and exploring the planet.
+
+B
+»—]
+(oe)
+rm
+(=p)
+aw
+x=
+=k"
+eel
+(==)
+=]
+rm
+=
+—
+(== )
+—
+wm
+

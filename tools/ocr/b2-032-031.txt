@@ -1,0 +1,113 @@
+
+
+
+
+
+
+Clashes between spacecraft in Traveller can involve
+small, faster craft, zipping between asteroids as they
+snap laser blasts off at one another or battles taking
+place over distances of thousands of kilometres,
+sometimes over long hours. These battles are slow,
+calculated affairs, with spears of brilliant light lancing
+out into the darkness across relativistic distances,
+aimed at where the enemy is predicted to be.
+
+The former type of battle takes place at short range,
+often close enough for crews to visually sight their
+enemy through a viewport. This kind of close ranged
+‘knife fight’ uses rules very similar to those used
+between vehicles and is summarised on page 138. It
+can be likened to swirling aerial dogfights where pilots
+are flying by the seat of their pants in order to get a
+shot at the enemy.
+
+Most space combat, however, will take place at
+ranges far beyond the visual, where distances are so
+great that even weapons that function at the speed
+of light have to adjust for relative motion. This kind
+
+of battle can be likened to submarine warfare, where
+decisions have to be weighed and the environment is
+both methodical and claustrophobic.
+
+COMBAT ROUNDS
+
+Combat between spacecraft is similar to that between
+Travellers or vehicles but uses a six minute combat
+round (rather than six seconds). Each Traveller on
+board can take up a particular position or duty on
+board, such as pilot, gunner or engineer. In each round,
+every Traveller will have the opportunity to perform
+actions or move between positions.
+
+When spacecraft are involved in combat against
+Travellers or vehicles directly or against other
+spacecraft at Close range (10km or less) use the
+Dogfighting rules on page 174.
+
+COMBAT STEPS
+
+When spacecraft fight, instead of one ship completing all
+of its actions before you move onto the next, as happens
+in combat between Travellers and vehicles, you instead
+go through the following steps in every combat round.
+
+all
+
+
+1. Manoeuvre Step: In order of Initiative, each ship
+manoeuvres based on its Thrust.
+
+2. Attack Step: In order of Initiative, each ship can
+attack, using weapons or conducting boarding actions.
+3. Actions Step: In order of Initiative, ships can
+perform other, miscellaneous actions, such as repairing
+damaged systems, jumping out of the system or
+launching craft.
+
+Once the Actions Step is complete, the combat round
+ends and if there are still ships fighting, a new combat
+round begins with the Manoeuvre Step.
+
+CREW DUTIES
+
+Every Traveller on board a ship who intends to take
+part in a battle must be assigned to one of the following
+duties. There can only be one pilot and one captain but
+other duties may have multiple Travellers performing
+them and Travellers can move between different duties
+during the battle.
+
+Pilot: Flies the ship, responsible for changing course
+and making evasive manoeuvres.
+
+Captain: Commands the ship and can use Leadership
+and Tactics skills.
+
+Engineer: Engineers can be assigned to the power
+plant and manoeuvre and jump drives, or handle
+general damage control.
+
+Sensor Operator: This position engages in electronic
+warfare and keeps track of enemy spacecraft.
+
+Turret Gunner: Each turret has its own gunner. A
+Traveller must choose which turret they are controlling
+at the start of the combat.
+
+Bay Gunner: Each bay weapon has its own gunner.
+Marine: Prepares to repel boarders or to board
+enemy ships.
+
+Passenger: Passengers are all Travellers who are
+not assigned a duty and are assumed to be waiting in
+their staterooms.
+
+A list of possible actions related to each duty can be
+found on page 171.
+
+AUTOMATED DUTIES
+
+A ship’s computer can cover several duties if it is
+running the appropriate software.
