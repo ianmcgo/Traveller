@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0 - 2026-12-14
+- Lore Wiki replaces the under-construction page: 9 illustrated topics (Charted Space, Aliens, Psionics, Starships and Jump, Ship Classes, Vehicles, Worlds/Starports/Law, Creatures, People and Society) with previous/next links.
+- Yacht (21 tons) and lab ship (3 tons) cargo added to the ship benefits; quirk Military 2 is -1 Hull as printed.
+
 ## 1.6.0 - 2026-12-14
 - Introduction (4 sections), Psionics (9 incl. Psion career), Trade (6 incl. full D66 trade goods and price tables) and World and Universe Creation (13 incl. government, culture, law, sentencing, starports, tech level, trade codes) rewritten as summaries. All 14 chapters are now summaries.
 - OCR page text removed from index.html (file 1.9 MB to 0.55 MB) and tools/ocr removed from the repo. Front Matter link removed.
