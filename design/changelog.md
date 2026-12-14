@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.0 - 2026-12-14
+- Introduction (4 sections), Psionics (9 incl. Psion career), Trade (6 incl. full D66 trade goods and price tables) and World and Universe Creation (13 incl. government, culture, law, sentencing, starports, tech level, trade codes) rewritten as summaries. All 14 chapters are now summaries.
+- OCR page text removed from index.html (file 1.9 MB to 0.55 MB) and tools/ocr removed from the repo. Front Matter link removed.
+- Lore saved to tools/lore/setting.md.
+
 ## 1.5.1 - 2026-12-14
 - Spacecraft Construction (7 sections) and Common Spacecraft (18 sections: shipyards, outdated ships and quirks, comparison tables, a page per starship with art, small craft) rewritten as summaries.
 - Spacecraft quirk 2 (Military) corrected to -1 Hull.

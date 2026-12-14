@@ -191,7 +191,7 @@ $('#hver').textContent='v'+VERSION+' · '+fmt;
 $('#home').onclick=()=>{location.hash='home'};$('#homebtn').onclick=()=>{location.hash='home'};
 function chEnd(i){return i+1<CH.length?CH[i+1][0]-1:PG[PG.length-1].p}
 function buildNav(){let h='<a class="it navhome" href="#home">&#8962; Main Menu</a><div class="grp">Rules</div><a class="it" href="#qr">Quick Reference</a><div class="grp">Rulebook</div>';
-h+='<a class="it" href="#front">Front Matter</a>';
+
 CH.forEach(([s,n],i)=>{h+=`<a class="it" data-c="${i}" href="#c${i}">${n}</a><div class="sub" id="sub${i}">`;
 if(WIKI[i])WIKI[i].forEach(s=>h+=`<a href="#c${i}/${s.id}">${s.t}</a>`);else PG.filter(p=>p.c===i).forEach(p=>p.hd.forEach(([k,t,id])=>h+=`<a href="#c${i}/${id}">${t}</a>`));h+='</div>'});
 h+='<div class="grp">Browse</div><a class="it" href="#gallery">Art Gallery</a>';
@@ -213,7 +213,7 @@ function showFront(){main.innerHTML='<h2 class="ch">Front Matter</h2>'+PG.filter
 function setOn(sel){document.querySelectorAll('nav .it').forEach(e=>e.classList.remove('on'));const e=nav.querySelector(sel);if(e)e.classList.add('on');nav.classList.remove('open')}
 function wikiAt(n){const p=byP[n];if(!p||p.c===null||!WIKI[p.c])return null;const ss=WIKI[p.c];for(const s of ss){for(const part of s.src.split(',')){const [a,b]=part.trim().split('-').map(Number);if(n>=a&&n<=(b||a))return s}}return null}
 function secName(p){const w=wikiAt(p.p);if(w)return w.t;for(let n=p.p;n>=0;n--){const q=byP[n];if(q&&q.hd.length)return n===p.p?q.hd[0][1]:q.hd[q.hd.length-1][1]}return p.c===null?'Front Matter':CH[p.c][1]}
-function goPage(n){const p=byP[n];if(!p)return;const w=wikiAt(n);if(w){location.hash=`c${p.c}/${w.id}`;return}location.hash=p.c===null?'front':`c${p.c}/pg${n}`}
+function goPage(n){const p=byP[n];if(!p)return;const w=wikiAt(n);if(w){location.hash=`c${p.c}/${w.id}`;return}location.hash=p.c===null?'rules':`c${p.c}/pg${n}`}
 
 function showHome(){main.innerHTML=`<div class="home"><div class="hlogo">TRAVELLER</div><div class="hsub">Solo Companion</div><div class="hgrid">
 <a class="hbtn" href="#chargen"><span class="hi">&#9737;</span><b>Character Generator</b><small>Roll up a Traveller, term by term</small></a>

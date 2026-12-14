@@ -1,6 +1,6 @@
 import sys,json,datetime
 site,ver=sys.argv[1],sys.argv[2]
-book=open(site+'/book.json').read().replace('</','<\\/')
+B0=json.load(open(site+'/book.json'));B0['pages']=[{'p':x['p'],'c':x['c'],'a':x['a'],'t':'','h':'','hd':[]} for x in B0['pages']];book=json.dumps(B0).replace('</','<\\/')
 qr=open(__import__('os').path.join(__import__('os').path.dirname(__file__),'qr.html')).read()
 built=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 t=open(__import__('os').path.join(__import__('os').path.dirname(__file__),'template.html')).read()
